@@ -1,183 +1,131 @@
 {
- "schema": "studyhub.today.v1",
- "date": "2026-11-28",
- "slot": "weekend_test",
- "tracks": [
-  "english",
-  "cantonese",
-  "japanese",
-  "korean"
- ],
- "minutes": 30,
- "new_cards_limit": 0,
- "note": "Weekly test (每周测验), Hard-first, no new EN/JP/KR cards; minimum version = Hard cards only (~15 min). 事 si6 ×3 → English Hard + recap → Cantonese Hard + recap → Japanese Hard kana → Korean Hard + recap → 60-sec wrap → 8-Q quiz. Skip freely if travelling. 加油！",
- "tasks": [
-  {
-   "id": "t0",
-   "type": "speaking",
-   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, and not falling like 時 si4. Stay on it until three are clean.",
-   "seconds": 30,
-   "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
-  },
-  {
-   "id": "t1",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "sat28a"
-   ]
-  },
-  {
-   "id": "t2",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "sat28r"
-   ]
-  },
-  {
-   "id": "t3",
-   "type": "cards",
-   "deck": "cantonese",
-   "tags": [
-    "sat28y"
-   ]
-  },
-  {
-   "id": "t4",
-   "type": "cards",
-   "deck": "cantonese",
-   "tags": [
-    "sat28ry"
-   ]
-  },
-  {
-   "id": "t5",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "sat28j"
-   ]
-  },
-  {
-   "id": "t6",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "sat28j2"
-   ]
-  },
-  {
-   "id": "t7",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "sat28k"
-   ]
-  },
-  {
-   "id": "t8",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "sat28rk"
-   ]
-  },
-  {
-   "id": "t9",
-   "type": "speaking",
-   "prompt": "60 seconds, workplace English: give a short end-of-week wrap. Point → reason → example. Say it aloud before opening the script.",
-   "seconds": 60,
-   "script": "This week I joined online work and learned the daily rhythm. The reason I'm telling you is that I want to flag early where things may slip. For example, I'll recap what I finished, name one risk, and confirm next week's priorities. Just to confirm I've got this right: is that the order you prefer?"
-  },
-  {
-   "id": "t10",
-   "type": "quiz",
-   "questions": [
+  "schema": "studyhub.today.v1",
+  "date": "2026-11-30",
+  "slot": "morning",
+  "tracks": [
+    "english"
+  ],
+  "minutes": 20,
+  "new_cards_limit": 0,
+  "note": "Monday A, workplace English（职场英语）: 事 si6 ×3, then BBC 6 Minute English “Why are we all so stressed?” (~6 min). Hard recall first (en-0185, 0186, 0189, 0191, 0193): say each aloud before flipping, then a from-memory run-through. Recap correlation / emerging (en-0192, 0194). No new cards (Saturday results still pending; Hard still sticky). Then a 30–60 sec Monday standup: last week / this week / any blocker (point → reason → example). 5-Q quiz if time. 加油！",
+  "tasks": [
     {
-     "id": "q1",
-     "type": "tone",
-     "q": "Tone number for 事 in 有咩事呀？",
-     "answer": 6,
-     "explain": "事 si6, low flat. Not 試 si3 (mid) and not 時 si4 (falling)."
+      "id": "t0",
+      "type": "speaking",
+      "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
+      "seconds": 30,
+      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
     },
     {
-     "id": "q2",
-     "type": "mc",
-     "q": "面試 uses which syllable?",
-     "options": [
-      "試 si3 (mid)",
-      "事 si6 (low flat)",
-      "時 si4 (falling)"
-     ],
-     "answer": 0,
-     "explain": "面試 min6 si3. 事 si6 is the low flat one in 有咩事呀."
+      "id": "t1",
+      "type": "link",
+      "title": "BBC 6 Minute English: “Why are we all so stressed?” (listen ~6 min; notice burnout / to-do list / one-size-fits-all)",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260423",
+      "minutes": 6
     },
     {
-     "id": "q3",
-     "type": "typed",
-     "q": "Jyutping for 我傳咗俾你啦 (spaces between syllables).",
-     "answer": [
-      "ngo5 cyun4 zo2 bei2 nei5 laa1",
-      "ngo5cyun4zo2bei2nei5laa1"
-     ],
-     "explain": "我 ngo5 傳 cyun4 咗 zo2 俾 bei2 你 nei5 啦 laa1. This was Wednesday's Hard line."
+      "id": "t2",
+      "type": "cards",
+      "deck": "english",
+      "tags": [
+        "hard30a"
+      ]
     },
     {
-     "id": "q4",
-     "type": "mc",
-     "q": "Best way to flag a delay at work?",
-     "options": [
-      "Say nothing until asked",
-      "“I want to flag early that this may slip to Thursday.”",
-      "Blame the other team"
-     ],
-     "answer": 1,
-     "explain": "Early, calm, specific (en-0181)."
+      "id": "t3",
+      "type": "cards",
+      "deck": "english",
+      "tags": [
+        "hard30b"
+      ]
     },
     {
-     "id": "q5",
-     "type": "mc",
-     "q": "“The done thing” means…",
-     "options": [
-      "a task you have already finished",
-      "what you are expected to do in a particular social situation",
-      "an unpleasant or difficult experience"
-     ],
-     "answer": 1,
-     "explain": "the done thing = the expected custom. A mare is the unpleasant experience; miffed is slightly annoyed."
+      "id": "t4",
+      "type": "speaking",
+      "prompt": "From memory: run through both Hard sets again. For the check-back, say it in 3 beats (point / reason / example). For the words, say the word and its meaning. No peeking first, then check the script.",
+      "seconds": 90,
+      "script": "off your plate — pass a task or problem from your workload to someone else\nfrazzled — tired, nervous or anxious because you have too many things at once\nmiffed — slightly annoyed by how someone treated you\n\nPoint: Just to confirm I've got this right.\nReason: I want to check I've understood the process.\nExample: [one-line summary]. Is that correct?\n\nquantified — measured and given a number or a value"
     },
     {
-     "id": "q6",
-     "type": "typed",
-     "q": "Romanise ざ (dakuten row).",
-     "answer": [
-      "za"
-     ],
-     "explain": "さ sa → ざ za with two dots."
+      "id": "t5",
+      "type": "cards",
+      "deck": "english",
+      "tags": [
+        "recap30"
+      ]
     },
     {
-     "id": "q7",
-     "type": "typed",
-     "q": "Romanise じかん.",
-     "answer": [
-      "jikan"
-     ],
-     "explain": "じ ji · か ka · ん n → jikan (time)."
+      "id": "t6",
+      "type": "speaking",
+      "prompt": "Workplace output, 30–60 sec: Monday standup. Cover last week / this week / any blocker. Point → reason → example. Say it aloud before opening the script.",
+      "seconds": 60,
+      "script": "Point: Here's my Monday update: last week is closed, and this week I'll start with the current task on my list.\nReason: I want you to know where things stand, and to flag any blocker early.\nExample: If I need access or a bit of context on a task, I'll ask this morning rather than wait."
     },
     {
-     "id": "q8",
-     "type": "mc",
-     "q": "How do you say “six, please” with 개?",
-     "options": [
-      "여 개 주세요 (shortened, like 네)",
-      "여섯 개 주세요 (여섯 stays the same)",
-      "여섯개요 without 주세요"
-     ],
-     "answer": 1,
-     "explain": "From 다섯 onward the native number stays the same before 개. ㅅ at the bottom of 섯 still sounds as t: yeoseot. 영수증 주세요 is “the receipt, please.”"
+      "id": "t7",
+      "type": "quiz",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mc",
+          "q": "Which tone is 事 si6?",
+          "options": [
+            "Mid level (3)",
+            "Low flat (6)",
+            "Falling (4)"
+          ],
+          "answer": 1,
+          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+        },
+        {
+          "id": "q2",
+          "type": "mc",
+          "q": "BBC: which activity is thought to be the most restful?",
+          "options": [
+            "reading for pleasure",
+            "walking in nature",
+            "listening to music"
+          ],
+          "answer": 0,
+          "explain": "The answer in the episode is a) reading for pleasure. Neil guessed walking in nature."
+        },
+        {
+          "id": "q3",
+          "type": "mc",
+          "q": "BBC: “burnout” means…",
+          "options": [
+            "a short burst of nerves before a meeting",
+            "physical or mental exhaustion caused by working too hard",
+            "a to-do list that never ends"
+          ],
+          "answer": 1,
+          "explain": "burnout = 过劳耗尽。chronic = lasting a long time; a to-do list is just the list of tasks."
+        },
+        {
+          "id": "q4",
+          "type": "mc",
+          "q": "A Monday standup should cover…",
+          "options": [
+            "last week, this week, and any blocker",
+            "only your weekend plans in detail",
+            "a full recap of last month"
+          ],
+          "answer": 0,
+          "explain": "上周 / 本周 / 卡住的地方。Keep it short."
+        },
+        {
+          "id": "q5",
+          "type": "mc",
+          "q": "Best order for the standup?",
+          "options": [
+            "Example → Reason → Point",
+            "Point → Reason → Example",
+            "Reason → Point"
+          ],
+          "answer": 1,
+          "explain": "先说重点，再讲原因，最后举例。"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
