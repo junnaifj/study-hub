@@ -2591,7 +2591,8 @@
     "hard26a",
     "hard27a",
     "hard27b",
-    "sat28a"
+    "sat28a",
+    "hard30a"
    ]
   },
   {
@@ -2614,7 +2615,8 @@
     "hard26a",
     "hard27a",
     "hard27b",
-    "sat28a"
+    "sat28a",
+    "hard30a"
    ]
   },
   {
@@ -2669,7 +2671,8 @@
     "hard26b",
     "hard27a",
     "hard27c",
-    "sat28a"
+    "sat28a",
+    "hard30a"
    ]
   },
   {
@@ -2702,7 +2705,8 @@
     "recap25",
     "hard27a",
     "hard27c",
-    "sat28a"
+    "sat28a",
+    "hard30b"
    ]
   },
   {
@@ -2718,7 +2722,8 @@
     "bbc",
     "workplace",
     "recap27m",
-    "sat28r"
+    "sat28r",
+    "recap30"
    ]
   },
   {
@@ -2735,7 +2740,8 @@
     "workplace",
     "hard27a",
     "hard27c",
-    "sat28a"
+    "sat28a",
+    "hard30b"
    ]
   },
   {
@@ -2751,7 +2757,8 @@
     "bbc",
     "workplace",
     "recap27m",
-    "sat28r"
+    "sat28r",
+    "recap30"
    ]
   }
  ]
