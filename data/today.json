@@ -1,13 +1,13 @@
 {
   "schema": "studyhub.today.v1",
   "date": "2026-11-30",
-  "slot": "morning",
+  "slot": "evening",
   "tracks": [
-    "english"
+    "japanese"
   ],
   "minutes": 20,
   "new_cards_limit": 0,
-  "note": "Monday A, workplace English（职场英语）: 事 si6 ×3, then BBC 6 Minute English “Why are we all so stressed?” (~6 min). Hard recall first (en-0185, 0186, 0189, 0191, 0193): say each aloud before flipping, then a from-memory run-through. Recap correlation / emerging (en-0192, 0194). No new cards (Saturday results still pending; Hard still sticky). Then a 30–60 sec Monday standup: last week / this week / any blocker (point → reason → example). 5-Q quiz if time. 加油！",
+  "note": "Monday B, Japanese light maintenance（日语轻维护）. Hard-first after 事 si6 ×3: ぎ げ やま よる ひがし (still Hard as of Fri 27) — say each aloud before flipping. Then the second Hard set ざ ず ぞ かぜ. Recap かぎ じ ぜ じかん あじ (Good on Fri 27). No new cards; だ行 still waits. 5-Q quiz, then the first Hard set again. 先难后新，加油！",
   "tasks": [
     {
       "id": "t0",
@@ -18,113 +18,134 @@
     },
     {
       "id": "t1",
-      "type": "link",
-      "title": "BBC 6 Minute English: “Why are we all so stressed?” (listen ~6 min; notice burnout / to-do list / one-size-fits-all)",
-      "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260423",
-      "minutes": 6
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "hard30j"
+      ]
     },
     {
       "id": "t2",
       "type": "cards",
-      "deck": "english",
+      "deck": "japanese",
       "tags": [
-        "hard30a"
+        "hard30jb"
       ]
     },
     {
       "id": "t3",
       "type": "cards",
-      "deck": "english",
+      "deck": "japanese",
       "tags": [
-        "hard30b"
+        "recap30j"
       ]
     },
     {
       "id": "t4",
-      "type": "speaking",
-      "prompt": "From memory: run through both Hard sets again. For the check-back, say it in 3 beats (point / reason / example). For the words, say the word and its meaning. No peeking first, then check the script.",
-      "seconds": 90,
-      "script": "off your plate — pass a task or problem from your workload to someone else\nfrazzled — tired, nervous or anxious because you have too many things at once\nmiffed — slightly annoyed by how someone treated you\n\nPoint: Just to confirm I've got this right.\nReason: I want to check I've understood the process.\nExample: [one-line summary]. Is that correct?\n\nquantified — measured and given a number or a value"
-    },
-    {
-      "id": "t5",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "recap30"
+      "type": "reading",
+      "title": "Read without romaji first (only kana you know)",
+      "lang": "ja-JP",
+      "lines": [
+        {
+          "text": "かぎ",
+          "gloss": "kagi",
+          "translation": "key · 钥匙"
+        },
+        {
+          "text": "ひがし",
+          "gloss": "higashi",
+          "translation": "east · 东"
+        },
+        {
+          "text": "よる の やま",
+          "gloss": "yoru no yama",
+          "translation": "the mountain at night · 夜晚的山"
+        },
+        {
+          "text": "かぜ が つよい",
+          "gloss": "kaze ga tsuyoi",
+          "translation": "the wind is strong · 风很大"
+        },
+        {
+          "text": "じかん が ない",
+          "gloss": "jikan ga nai",
+          "translation": "there's no time · 没有时间"
+        }
       ]
     },
     {
-      "id": "t6",
+      "id": "t5",
       "type": "speaking",
-      "prompt": "Workplace output, 30–60 sec: Monday standup. Cover last week / this week / any blocker. Point → reason → example. Say it aloud before opening the script.",
-      "seconds": 60,
-      "script": "Point: Here's my Monday update: last week is closed, and this week I'll start with the current task on my list.\nReason: I want you to know where things stand, and to flag any blocker early.\nExample: If I need access or a bit of context on a task, I'll ask this morning rather than wait."
+      "prompt": "Write the first Hard set once each, saying each aloud (~2 min): ぎ げ やま よる ひがし. Then the second Hard set: ざ ず ぞ かぜ. Then read the 5 lines twice, slow then normal speed. Watch the two dots on ぎ げ ざ ず ぞ. If you say one line as a sentence, give the point first (what it means), then the kana.",
+      "seconds": 180,
+      "script": "ぎ gi · げ ge · やま yama · よる yoru · ひがし higashi\nざ za · ず zu · ぞ zo · かぜ kaze\nかぎ (kagi)\nひがし (higashi)\nよる の やま (yoru no yama)\nかぜ が つよい (kaze ga tsuyoi)\nじかん が ない (jikan ga nai)"
     },
     {
-      "id": "t7",
+      "id": "t6",
       "type": "quiz",
       "questions": [
         {
           "id": "q1",
           "type": "mc",
-          "q": "Which tone is 事 si6?",
+          "q": "Which one is ge?",
           "options": [
-            "Mid level (3)",
-            "Low flat (6)",
-            "Falling (4)"
+            "け",
+            "ぎ",
+            "げ"
           ],
-          "answer": 1,
-          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+          "answer": 2,
+          "explain": "げ = け plus two dots (dakuten). ぎ is gi."
         },
         {
           "id": "q2",
           "type": "mc",
-          "q": "BBC: which activity is thought to be the most restful?",
+          "q": "よる means…",
           "options": [
-            "reading for pleasure",
-            "walking in nature",
-            "listening to music"
+            "night 夜",
+            "mountain 山",
+            "key 钥匙"
           ],
           "answer": 0,
-          "explain": "The answer in the episode is a) reading for pleasure. Neil guessed walking in nature."
+          "explain": "よる yoru = night 夜. やま is mountain; かぎ is key."
         },
         {
           "id": "q3",
-          "type": "mc",
-          "q": "BBC: “burnout” means…",
-          "options": [
-            "a short burst of nerves before a meeting",
-            "physical or mental exhaustion caused by working too hard",
-            "a to-do list that never ends"
+          "type": "typed",
+          "q": "Write east (higashi) in hiragana.",
+          "answer": [
+            "ひがし"
           ],
-          "answer": 1,
-          "explain": "burnout = 过劳耗尽。chronic = lasting a long time; a to-do list is just the list of tasks."
+          "explain": "ひ hi + が ga + し shi = ひがし. Watch the two dots on が."
         },
         {
           "id": "q4",
           "type": "mc",
-          "q": "A Monday standup should cover…",
+          "q": "Which one is zo?",
           "options": [
-            "last week, this week, and any blocker",
-            "only your weekend plans in detail",
-            "a full recap of last month"
+            "そ",
+            "ぞ",
+            "ざ"
           ],
-          "answer": 0,
-          "explain": "上周 / 本周 / 卡住的地方。Keep it short."
+          "answer": 1,
+          "explain": "ぞ = そ plus two dots. ざ is za."
         },
         {
           "id": "q5",
-          "type": "mc",
-          "q": "Best order for the standup?",
-          "options": [
-            "Example → Reason → Point",
-            "Point → Reason → Example",
-            "Reason → Point"
+          "type": "typed",
+          "q": "Write wind (kaze) in hiragana.",
+          "answer": [
+            "かぜ"
           ],
-          "answer": 1,
-          "explain": "先说重点，再讲原因，最后举例。"
+          "explain": "か ka + ぜ ze = かぜ. ぜ is せ plus two dots."
         }
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "hard30j"
       ]
     }
   ]
