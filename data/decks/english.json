@@ -655,17 +655,18 @@
     "hard02"
    ]
   },
-  {
+    {
    "id": "en-0055",
-   "front": "“derive insights from”",
-   "back": "‘I derive insights from street-level imagery.’ derive = get from (formal)",
+   "front": "Say the formal line: you get findings from street-level imagery. Cues: derive / insights",
+   "back": "I derive insights from street-level imagery. derive = get from (formal)",
    "gloss": "从…中得出洞见",
    "lang": "en-GB",
    "tags": [
     "tue27",
     "recap28",
     "recap29",
-    "recap30"
+    "recap30",
+    "hard01a"
    ]
   },
   {
@@ -681,17 +682,18 @@
     "recap30"
    ]
   },
-  {
+    {
    "id": "en-0057",
-   "front": "“I'd describe myself as…”",
-   "back": "‘…detail-oriented and curious.’ Then PROVE it with one example.",
+   "front": "How would you describe yourself? Cues: I'd describe… / d______-oriented / c______",
+   "back": "I'd describe myself as detail-oriented and curious. Then PROVE it with one example.",
    "gloss": "我会形容自己是… (后面要有例子)",
    "lang": "en-GB",
    "tags": [
     "tue27",
     "recap28",
     "recap29",
-    "recap30"
+    "recap30",
+    "hard01a"
    ]
   },
   {
@@ -705,30 +707,32 @@
     "STAR"
    ]
   },
-  {
+    {
    "id": "en-0059",
-   "front": "Action, step 2: “Then I mapped where older residents were active compared with MTR stations.”",
-   "back": "‘compared with’ links two things. Keep the steps in order: First → Then.",
+   "front": "STAR Action, step 2: you compared older residents with MTR stations. Cues: Then I mapped / compared with",
+   "back": "Then I mapped where older residents were active compared with MTR stations. 'compared with' links two things. Keep the steps in order: First → Then.",
    "gloss": "第二步：画图对比 MTR 站",
    "lang": "en-GB",
    "tags": [
     "wed28",
     "STAR",
     "recap29",
-    "recap30"
+    "recap30",
+    "hard01a"
    ]
   },
-  {
+    {
    "id": "en-0060",
-   "front": "Action, insight: “I noticed a clear pattern: most activity happened within two to three MTR stations.”",
-   "back": "‘I noticed a clear pattern:’ + colon + the finding. This is your hook.",
+   "front": "STAR Action, the insight hook. Cues: noticed / clear pattern / two to three",
+   "back": "I noticed a clear pattern: most activity happened within two to three MTR stations. 'I noticed a clear pattern:' + colon + the finding. This is your hook.",
    "gloss": "发现规律",
    "lang": "en-GB",
    "tags": [
     "wed28",
     "STAR",
     "recap29",
-    "recap30"
+    "recap30",
+    "hard01a"
    ]
   },
   {
@@ -744,17 +748,18 @@
     "recap30"
    ]
   },
-  {
+    {
    "id": "en-0062",
-   "front": "Action, initiative: “I took the initiative to flag this to the team and suggest a narrower buffer.”",
-   "back": "‘took the initiative to + verb’ = did it without being asked.",
+   "front": "STAR Action: you raised it without being asked. Cues: took the initiative / flag / narrower buffer",
+   "back": "I took the initiative to flag this to the team and suggest a narrower buffer. 'took the initiative to + verb' = did it without being asked.",
    "gloss": "主动提出",
    "lang": "en-GB",
    "tags": [
     "wed28",
     "STAR",
     "recap29",
-    "recap30"
+    "recap30",
+    "hard01b"
    ]
   },
   {
@@ -2571,7 +2576,7 @@
     "recap26"
    ]
   },
-  {
+    {
    "id": "en-0185",
    "front": "Workplace: pass a task from your workload to someone else.",
    "back": "get something off your plate — pass a task or problem from your workload to someone else for them to deal with",
@@ -2592,12 +2597,13 @@
     "hard27a",
     "hard27b",
     "sat28a",
-    "hard30a"
+    "hard30a",
+    "recap01"
    ]
   },
-  {
+    {
    "id": "en-0186",
-   "front": "Workplace: tired and anxious because you have too many things at once.",
+   "front": "Workplace: tired and anxious because you have too many things at once. Cue: fr______",
    "back": "frazzled — tired, nervous or anxious because you have to do too many things at the same time",
    "gloss": "事情太多，又累又烦躁。忙的时候邮件更容易不礼貌。BBC ep-260702.",
    "lang": "en-GB",
@@ -2616,7 +2622,8 @@
     "hard27a",
     "hard27b",
     "sat28a",
-    "hard30a"
+    "hard30a",
+    "hard01b"
    ]
   },
   {
@@ -2653,7 +2660,7 @@
     "hard27b"
    ]
   },
-  {
+    {
    "id": "en-0189",
    "front": "Workplace: slightly annoyed by how someone treated you.",
    "back": "miffed — slightly annoyed by someone's behaviour towards you",
@@ -2672,7 +2679,8 @@
     "hard27a",
     "hard27c",
     "sat28a",
-    "hard30a"
+    "hard30a",
+    "recap01"
    ]
   },
   {
@@ -2691,7 +2699,7 @@
     "recap25"
    ]
   },
-  {
+    {
    "id": "en-0191",
    "front": "Check-back after you hear a process. Cue: confirm",
    "back": "Just to confirm I've got this right: [one-line summary of the process]. Is that correct?",
@@ -2706,10 +2714,11 @@
     "hard27a",
     "hard27c",
     "sat28a",
-    "hard30b"
+    "hard30b",
+    "recap01"
    ]
   },
-  {
+    {
    "id": "en-0192",
    "front": "Workplace / research word: a link or relationship between two things · cue: c________",
    "back": "correlation — a relationship between two or more things",
@@ -2723,10 +2732,11 @@
     "workplace",
     "recap27m",
     "sat28r",
-    "recap30"
+    "recap30",
+    "hard01b"
    ]
   },
-  {
+    {
    "id": "en-0193",
    "front": "Workplace / research word: measured and given a number · cue: q________",
    "back": "quantified — measured and given a number or a value",
@@ -2741,10 +2751,11 @@
     "hard27a",
     "hard27c",
     "sat28a",
-    "hard30b"
+    "hard30b",
+    "recap01"
    ]
   },
-  {
+    {
    "id": "en-0194",
    "front": "Workplace / research word: starting to become visible or better understood · cue: e________",
    "back": "emerging — coming into view after being hidden, allowing a better understanding or development",
@@ -2758,7 +2769,8 @@
     "workplace",
     "recap27m",
     "sat28r",
-    "recap30"
+    "recap30",
+    "hard01b"
    ]
   }
  ]
