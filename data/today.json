@@ -1,147 +1,252 @@
 {
- "schema": "studyhub.today.v1",
- "date": "2026-12-01",
- "slot": "evening",
- "tracks": [
-  "korean"
- ],
- "minutes": 20,
- "new_cards_limit": 0,
- "note": "Tuesday B, Korean light maintenance（韩语轻维护）. Short session is enough. 事 si6 ×3, then 3 Hard café cards — say each aloud before flipping: 영수증 주세요, 얼음, 일곱. Recap 따뜻한 걸로 주세요 / 다섯 / 다섯 개 주세요 / 여기요 / 여섯 (Good on Fri 27). No new cards (Saturday test results still pending). Write ×3 the Hard words. Watch ㅅ→t in 여섯 (same as 다섯). 5-Q quiz; finish on the Hard three. 加油！",
- "tasks": [
-  {
-   "id": "t0",
-   "type": "speaking",
-   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
-   "seconds": 30,
-   "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
-  },
-  {
-   "id": "t1",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "hard01k"
-   ]
-  },
-  {
-   "id": "t2",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "recap01k"
-   ]
-  },
-  {
-   "id": "t3",
-   "type": "reading",
-   "title": "Read aloud: café lines (Hangul first, then check the gloss)",
-   "lang": "ko-KR",
-   "lines": [
+  "schema": "studyhub.today.v1",
+  "date": "2026-12-01",
+  "slot": "evening",
+  "tracks": [
+    "english",
+    "korean"
+  ],
+  "minutes": 40,
+  "new_cards_limit": 0,
+  "note": "Tuesday combined A+B at Junnai's request: workplace English then Korean. 事 si6 ×3 once. EN Hard-first (hard01a/hard01b), from-memory, recap01, Tuesday standup, EN quiz. Then KR Hard-first (hard01k), recap01k, café reading, write×3 + script, KR quiz, Hard three again. No new cards. 加油！",
+  "tasks": [
     {
-     "text": "여기요. 따뜻한 걸로 주세요.",
-     "gloss": "yeogiyo. ttatteuthan geollo juseyo.",
-     "translation": "Excuse me. The hot one, please. · 喂，请来热的。"
+      "id": "t0",
+      "type": "speaking",
+      "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
+      "seconds": 30,
+      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
     },
     {
-     "text": "얼음 주세요.",
-     "gloss": "eoreum juseyo.",
-     "translation": "Ice, please. · 请加冰。"
+      "id": "t1",
+      "type": "cards",
+      "deck": "english",
+      "tags": [
+        "hard01a"
+      ]
     },
     {
-     "text": "다섯 개 주세요.",
-     "gloss": "daseot gae juseyo.",
-     "translation": "Five, please. · 请给我五个。"
+      "id": "t2",
+      "type": "cards",
+      "deck": "english",
+      "tags": [
+        "hard01b"
+      ]
     },
     {
-     "text": "여섯 개 주세요. 영수증 주세요.",
-     "gloss": "yeoseot gae juseyo. yeongsujeung juseyo.",
-     "translation": "Six, please. The receipt, please. · 请给我六个。请给我收据。"
+      "id": "t3",
+      "type": "speaking",
+      "prompt": "From memory: run through both Hard sets again. For the initiative line, say it in 3 beats (point / reason / example). For the words, say the word and its meaning. No peeking first, then check the script.",
+      "seconds": 90,
+      "script": "I derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nThen I mapped where older residents were active compared with MTR stations.\nI noticed a clear pattern: most activity happened within two to three MTR stations.\n\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer.\n\nfrazzled — tired, nervous or anxious because you have to do too many things at the same time\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development"
     },
     {
-     "text": "일곱 개 주세요.",
-     "gloss": "ilgop gae juseyo.",
-     "translation": "Seven, please. · 请给我七个。"
+      "id": "t4",
+      "type": "cards",
+      "deck": "english",
+      "tags": [
+        "recap01"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "speaking",
+      "prompt": "Workplace output, 30–60 sec: Tuesday standup. Cover yesterday / today / any blocker. Point → reason → example. Say it aloud before opening the script.",
+      "seconds": 60,
+      "script": "Point: Here's my Tuesday update: yesterday I closed the task I had in progress, and today I'll start the next one on my list.\nReason: I want you to know where things stand, and to flag any blocker early.\nExample: If anything is blocking me, I'll raise it now rather than wait."
+    },
+    {
+      "id": "t6",
+      "type": "quiz",
+      "questions": [
+        {
+          "id": "en-q1",
+          "type": "mc",
+          "q": "Which tone is 事 si6?",
+          "options": [
+            "Mid level (3)",
+            "Low flat (6)",
+            "Falling (4)"
+          ],
+          "answer": 1,
+          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+        },
+        {
+          "id": "en-q2",
+          "type": "mc",
+          "q": "A Tuesday standup should cover…",
+          "options": [
+            "yesterday, today, and any blocker",
+            "only your weekend plans in detail",
+            "a full recap of last month"
+          ],
+          "answer": 0,
+          "explain": "昨天 / 今天 / 卡住的地方。Keep it short."
+        },
+        {
+          "id": "en-q3",
+          "type": "mc",
+          "q": "Best order for the standup?",
+          "options": [
+            "Example → Reason → Point",
+            "Point → Reason → Example",
+            "Reason → Point"
+          ],
+          "answer": 1,
+          "explain": "先说重点，再讲原因，最后举例。"
+        },
+        {
+          "id": "en-q4",
+          "type": "mc",
+          "q": "“I took the initiative to…” means…",
+          "options": [
+            "someone asked you to do it first",
+            "you did it without being asked",
+            "you waited until the end of the week"
+          ],
+          "answer": 1,
+          "explain": "took the initiative to + verb = 主动做，没有等人安排。"
+        },
+        {
+          "id": "en-q5",
+          "type": "mc",
+          "q": "“frazzled” means…",
+          "options": [
+            "slightly annoyed by how someone treated you",
+            "tired, nervous or anxious because you have too many things at once",
+            "a link or relationship between two things"
+          ],
+          "answer": 1,
+          "explain": "frazzled = 又累又烦躁，事情太多。miffed is slightly annoyed; correlation is a relationship."
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "cards",
+      "deck": "korean",
+      "tags": [
+        "hard01k"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "cards",
+      "deck": "korean",
+      "tags": [
+        "recap01k"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "reading",
+      "title": "Read aloud: café lines (Hangul first, then check the gloss)",
+      "lang": "ko-KR",
+      "lines": [
+        {
+          "text": "여기요. 따뜻한 걸로 주세요.",
+          "gloss": "yeogiyo. ttatteuthan geollo juseyo.",
+          "translation": "Excuse me. The hot one, please. · 喂，请来热的。"
+        },
+        {
+          "text": "얼음 주세요.",
+          "gloss": "eoreum juseyo.",
+          "translation": "Ice, please. · 请加冰。"
+        },
+        {
+          "text": "다섯 개 주세요.",
+          "gloss": "daseot gae juseyo.",
+          "translation": "Five, please. · 请给我五个。"
+        },
+        {
+          "text": "여섯 개 주세요. 영수증 주세요.",
+          "gloss": "yeoseot gae juseyo. yeongsujeung juseyo.",
+          "translation": "Six, please. The receipt, please. · 请给我六个。请给我收据。"
+        },
+        {
+          "text": "일곱 개 주세요.",
+          "gloss": "ilgop gae juseyo.",
+          "translation": "Seven, please. · 请给我七个。"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "speaking",
+      "prompt": "Write ×3 then say the Hard three: 영수증 주세요 · 얼음 · 일곱. Then read the café lines twice, slow then normal. Watch ㅅ→t in 여섯 (same as 다섯). If you have a minute, one breath: Point → Reason → Example on why 여섯 and 다섯 both end in a t sound.",
+      "seconds": 180,
+      "script": "Writing: 영수증 주세요 ×3 · 얼음 ×3 · 일곱 ×3.\nLines: 여기요. 따뜻한 걸로 주세요. / 얼음 주세요. / 다섯 개 주세요. / 여섯 개 주세요. 영수증 주세요. / 일곱 개 주세요.\nExplanation: Point: 여섯 and 다섯 both end in a t sound. Reason: ㅅ at the bottom of a block (batchim) is pronounced t, not s. Example: 다섯 = daseot, 여섯 = yeoseot — same rule as 옷 and 셋."
+    },
+    {
+      "id": "t11",
+      "type": "quiz",
+      "questions": [
+        {
+          "id": "ko-q1",
+          "type": "mc",
+          "q": "일곱 means…",
+          "options": [
+            "seven",
+            "six",
+            "ice"
+          ],
+          "answer": 0,
+          "explain": "일곱 ilgop = seven 七. Final ㅂ → p, same as 밥 and 컵. 여섯 is six; 얼음 is ice."
+        },
+        {
+          "id": "ko-q2",
+          "type": "mc",
+          "q": "The final sound in 여섯 and 다섯 is…",
+          "options": [
+            "s",
+            "t",
+            "n"
+          ],
+          "answer": 1,
+          "explain": "ㅅ at the bottom of a block sounds like t: 다섯 = daseot, 여섯 = yeoseot. Same rule as 옷 and 셋."
+        },
+        {
+          "id": "ko-q3",
+          "type": "typed",
+          "q": "Write 'the receipt, please' in Hangul.",
+          "answer": [
+            "영수증 주세요"
+          ],
+          "explain": "영수증 주세요 yeongsujeung juseyo = the receipt, please. 请给我收据。"
+        },
+        {
+          "id": "ko-q4",
+          "type": "mc",
+          "q": "얼음 means…",
+          "options": [
+            "the hot one, please",
+            "ice",
+            "excuse me (to call staff)"
+          ],
+          "answer": 1,
+          "explain": "얼음 eoreum = ice 冰. Final ㅁ → m. 따뜻한 걸로 주세요 is the hot one; 여기요 calls the staff over."
+        },
+        {
+          "id": "ko-q5",
+          "type": "mc",
+          "q": "여기요 means…",
+          "options": [
+            "five, please",
+            "the receipt, please",
+            "excuse me (to call staff)"
+          ],
+          "answer": 2,
+          "explain": "여기요 = excuse me / over here, to call staff. 다섯 개 주세요 is five, please; 영수증 주세요 is the receipt."
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "cards",
+      "deck": "korean",
+      "tags": [
+        "hard01k"
+      ]
     }
-   ]
-  },
-  {
-   "id": "t4",
-   "type": "speaking",
-   "prompt": "Write ×3 then say the Hard three: 영수증 주세요 · 얼음 · 일곱. Then read the café lines twice, slow then normal. Watch ㅅ→t in 여섯 (same as 다섯). If you have a minute, one breath: Point → Reason → Example on why 여섯 and 다섯 both end in a t sound.",
-   "seconds": 180,
-   "script": "Writing: 영수증 주세요 ×3 · 얼음 ×3 · 일곱 ×3.\nLines: 여기요. 따뜻한 걸로 주세요. / 얼음 주세요. / 다섯 개 주세요. / 여섯 개 주세요. 영수증 주세요. / 일곱 개 주세요.\nExplanation: Point: 여섯 and 다섯 both end in a t sound. Reason: ㅅ at the bottom of a block (batchim) is pronounced t, not s. Example: 다섯 = daseot, 여섯 = yeoseot — same rule as 옷 and 셋."
-  },
-  {
-   "id": "t5",
-   "type": "quiz",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "mc",
-     "q": "일곱 means…",
-     "options": [
-      "seven",
-      "six",
-      "ice"
-     ],
-     "answer": 0,
-     "explain": "일곱 ilgop = seven 七. Final ㅂ → p, same as 밥 and 컵. 여섯 is six; 얼음 is ice."
-    },
-    {
-     "id": "q2",
-     "type": "mc",
-     "q": "The final sound in 여섯 and 다섯 is…",
-     "options": [
-      "s",
-      "t",
-      "n"
-     ],
-     "answer": 1,
-     "explain": "ㅅ at the bottom of a block sounds like t: 다섯 = daseot, 여섯 = yeoseot. Same rule as 옷 and 셋."
-    },
-    {
-     "id": "q3",
-     "type": "typed",
-     "q": "Write 'the receipt, please' in Hangul.",
-     "answer": [
-      "영수증 주세요"
-     ],
-     "explain": "영수증 주세요 yeongsujeung juseyo = the receipt, please. 请给我收据。"
-    },
-    {
-     "id": "q4",
-     "type": "mc",
-     "q": "얼음 means…",
-     "options": [
-      "the hot one, please",
-      "ice",
-      "excuse me (to call staff)"
-     ],
-     "answer": 1,
-     "explain": "얼음 eoreum = ice 冰. Final ㅁ → m. 따뜻한 걸로 주세요 is the hot one; 여기요 calls the staff over."
-    },
-    {
-     "id": "q5",
-     "type": "mc",
-     "q": "여기요 means…",
-     "options": [
-      "five, please",
-      "the receipt, please",
-      "excuse me (to call staff)"
-     ],
-     "answer": 2,
-     "explain": "여기요 = excuse me / over here, to call staff. 다섯 개 주세요 is five, please; 영수증 주세요 is the receipt."
-    }
-   ]
-  },
-  {
-   "id": "t6",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "hard01k"
-   ]
-  }
- ]
+  ]
 }
