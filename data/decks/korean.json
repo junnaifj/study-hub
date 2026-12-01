@@ -1292,7 +1292,8 @@
     "sat21k",
     "tue24k",
     "hard27k",
-    "sat28k"
+    "sat28k",
+    "hard01k"
    ]
   },
   {
@@ -1310,7 +1311,8 @@
     "sat21k",
     "tue24k",
     "hard27k",
-    "sat28rk"
+    "sat28rk",
+    "recap01k"
    ]
   },
   {
@@ -1432,7 +1434,8 @@
     "recap17k",
     "sat21rk",
     "fri27rk",
-    "sat28rk"
+    "sat28rk",
+    "recap01k"
    ]
   },
   {
@@ -1464,7 +1467,8 @@
     "recap17k",
     "sat21rk",
     "fri27rk",
-    "sat28rk"
+    "sat28rk",
+    "recap01k"
    ]
   },
   {
@@ -1513,7 +1517,8 @@
     "sat21k",
     "tue24k",
     "hard27k",
-    "sat28k"
+    "sat28k",
+    "hard01k"
    ]
   },
   {
@@ -1530,7 +1535,8 @@
     "recap17k",
     "sat21rk",
     "fri27rk",
-    "sat28rk"
+    "sat28rk",
+    "recap01k"
    ]
   },
   {
@@ -1547,7 +1553,8 @@
     "sat21k2",
     "tue24k",
     "hard27k",
-    "sat28rk"
+    "sat28rk",
+    "recap01k"
    ]
   },
   {
@@ -1563,7 +1570,8 @@
     "words",
     "sat21rk",
     "fri27rk",
-    "sat28k"
+    "sat28k",
+    "hard01k"
    ]
   },
   {
