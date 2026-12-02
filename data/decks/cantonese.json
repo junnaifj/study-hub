@@ -1,1025 +1,1065 @@
 {
- "schema": "studyhub.deck.v1",
- "track": "cantonese",
- "cards": [
-  {
-   "id": "yue-0001",
-   "front": "詩",
-   "back": "si1 · poem",
-   "gloss": "高平調 · high level · tone 1",
-   "lang": "yue-HK",
-   "tags": [
-    "tones"
-   ]
-  },
-  {
-   "id": "yue-0002",
-   "front": "史",
-   "back": "si2 · history",
-   "gloss": "高升調 · high rising · tone 2",
-   "lang": "yue-HK",
-   "tags": [
-    "tones"
-   ]
-  },
-  {
-   "id": "yue-0003",
-   "front": "試",
-   "back": "si3 · try / test",
-   "gloss": "中平調 · mid level · tone 3",
-   "lang": "yue-HK",
-   "tags": [
-    "tones",
-    "recap27",
-    "recap28y"
-   ]
-  },
-  {
-   "id": "yue-0004",
-   "front": "時",
-   "back": "si4 · time",
-   "gloss": "低降調 · low falling · tone 4",
-   "lang": "yue-HK",
-   "tags": [
-    "tones"
-   ]
-  },
-  {
-   "id": "yue-0005",
-   "front": "市",
-   "back": "si5 · market / city",
-   "gloss": "低升調 · low rising · tone 5",
-   "lang": "yue-HK",
-   "tags": [
-    "tones"
-   ]
-  },
-  {
-   "id": "yue-0006",
-   "front": "事",
-   "back": "si6 · matter / event",
-   "gloss": "低平調 · low level · tone 6",
-   "lang": "yue-HK",
-   "tags": [
-    "tones",
-    "recap27",
-    "recap28y",
-    "recap30y",
-    "sat31",
-    "recap03y",
-    "recap04y",
-    "recycle05y"
-   ]
-  },
-  {
-   "id": "yue-0007",
-   "front": "你好",
-   "back": "nei5 hou2 · hello",
-   "gloss": "A simple greeting.",
-   "lang": "yue-HK",
-   "tags": [
-    "introductions"
-   ]
-  },
-  {
-   "id": "yue-0008",
-   "front": "面試",
-   "back": "min6 si3 · interview",
-   "gloss": "Watch the two tones: 6, then 3.",
-   "lang": "yue-HK",
-   "tags": [
-    "workplace",
-    "tones",
-    "recap27",
-    "recap28y"
-   ]
-  },
-  {
-   "id": "yue-0009",
-   "front": "我叫阿佳。",
-   "back": "ngo5 giu3 aa3 gaai1 · My name is Jia.",
-   "gloss": "我叫… means My name is…",
-   "lang": "yue-HK",
-   "tags": [
-    "introductions"
-   ]
-  },
-  {
-   "id": "yue-0010",
-   "front": "多謝",
-   "back": "do1 ze6 · thank you",
-   "gloss": "Often used when receiving a gift.",
-   "lang": "yue-HK",
-   "tags": [
-    "introductions",
-    "recap27",
-    "recap28y"
-   ]
-  },
-  {
-   "id": "yue-0011",
-   "front": "唔該",
-   "back": "m4 goi1 · thanks (for a service) / excuse me",
-   "gloss": "Use with shop staff and waiters; 多謝 is for gifts.",
-   "lang": "yue-HK",
-   "tags": [
-    "introductions",
-    "phrases",
-    "recap27",
-    "recap28y"
-   ]
-  },
-  {
-   "id": "yue-0012",
-   "front": "我叫…",
-   "back": "ngo5 giu3 … · My name is…",
-   "gloss": "Add your name after 叫.",
-   "lang": "yue-HK",
-   "tags": [
-    "introductions"
-   ]
-  },
-  {
-   "id": "yue-0013",
-   "front": "工作經驗",
-   "back": "gung1 zok3 ging1 jim6 · work experience",
-   "gloss": "Useful in interviews.",
-   "lang": "yue-HK",
-   "tags": [
-    "workplace"
-   ]
-  },
-  {
-   "id": "yue-0014",
-   "front": "面試 (trap tones)",
-   "back": "min6 si3 · interview",
-   "gloss": "NOT min6 si1 / si2. Second syllable is tone 3 (試).",
-   "lang": "yue-HK",
-   "tags": [
-    "tones",
-    "phrase",
-    "recap27",
-    "recap28y"
-   ]
-  },
-  {
-   "id": "yue-0015",
-   "front": "工作經驗",
-   "back": "gung1 zok3 ging1 jim6 · work experience",
-   "gloss": "Four tones: 1-3-1-6. Say each number in your head once.",
-   "lang": "yue-HK",
-   "tags": [
-    "tones",
-    "phrase"
-   ]
-  },
-  {
-   "id": "yue-0016",
-   "front": "我嚟面試",
-   "back": "ngo5 lai4 min6 si3 · I’ve come for the interview / I’m here for an interview.",
-   "gloss": "嚟 = lai4 (spoken). Full phrase for the door.",
-   "lang": "yue-HK",
-   "tags": [
-    "tones",
-    "phrase"
-   ]
-  },
-  {
-   "id": "yue-0017",
-   "front": "試 si3 vs 事 si6",
-   "back": "試 si3 = try/test (in 面試). 事 si6 = matter/affair. Mid level vs low level.",
-   "gloss": "面试用 試 (3)，不是 事 (6)。",
-   "lang": "yue-HK",
-   "tags": [
-    "tones",
-    "phrase",
-    "recap27",
-    "recap28y"
-   ]
-  },
-  {
-   "id": "yue-0018",
-   "front": "嚟 lai4 (spoken) vs 來",
-   "back": "Spoken Cantonese prefers 嚟 lai4; 來 is the written form. Same meaning: come.",
-   "gloss": "口語用嚟，書面用來。Say: ngo5 lai4…",
-   "lang": "yue-HK",
-   "tags": [
-    "tones",
-    "phrase"
-   ]
-  },
-  {
-   "id": "yue-0019",
-   "front": "我叫傅佳。",
-   "back": "ngo5 giu3 Fu6 Gaai1 · My name is Fu Jia.",
-   "gloss": "我叫傅佳。叫 giu3 = 叫做",
-   "lang": "yue-HK",
-   "tags": [
-    "tue27",
-    "recap28y"
-   ]
-  },
-  {
-   "id": "yue-0020",
-   "front": "我喺港大讀咗城市分析。",
-   "back": "ngo5 hai2 Gong2 Daai6 duk6 zo2 sing4 si5 fan1 sik1 · I studied urban analytics at HKU.",
-   "gloss": "喺 hai2 = 在; 咗 zo2 = 了",
-   "lang": "yue-HK",
-   "tags": [
-    "tue27",
-    "recap28y",
-    "recap29y"
-   ]
-  },
-  {
-   "id": "yue-0021",
-   "front": "我鍾意數據分析。",
-   "back": "ngo5 zung1 ji3 sou3 geoi3 fan1 sik1 · I like data analysis.",
-   "gloss": "鍾意 = 喜欢",
-   "lang": "yue-HK",
-   "tags": [
-    "tue27",
-    "recap28y",
-    "recap29y"
-   ]
-  },
-  {
-   "id": "yue-0022",
-   "front": "我好想加入你哋嘅團隊。",
-   "back": "ngo5 hou2 soeng2 gaa1 jap6 nei5 dei6 ge3 tyun4 deoi6 · I'd really like to join your team.",
-   "gloss": "你哋 = 你们; 嘅 = 的",
-   "lang": "yue-HK",
-   "tags": [
-    "tue27"
-   ]
-  },
-  {
-   "id": "yue-0023",
-   "front": "時間",
-   "back": "si4 gaan3 · time (多謝你嘅時間 = thanks for your time)",
-   "gloss": "si4 low-falling — not si3!",
-   "lang": "yue-HK",
-   "tags": [
-    "tue27",
-    "recap28y",
-    "recycle05y"
-   ]
-  },
-  {
-   "id": "yue-0024",
-   "front": "城市",
-   "back": "sing4 si5 · city",
-   "gloss": "市 si5 low-rising. 試 si3 / 時 si4 / 市 si5 / 事 si6",
-   "lang": "yue-HK",
-   "tags": [
-    "tue27"
-   ]
-  },
-  {
-   "id": "yue-0025",
-   "front": "數據",
-   "back": "sou3 geoi3 · data",
-   "gloss": "数据",
-   "lang": "yue-HK",
-   "tags": [
-    "tue27"
-   ]
-  },
-  {
-   "id": "yue-0026",
-   "front": "團隊",
-   "back": "tyun4 deoi6 · team",
-   "gloss": "团队",
-   "lang": "yue-HK",
-   "tags": [
-    "tue27"
-   ]
-  },
-  {
-   "id": "yue-0027",
-   "front": "我想做呢份工，因為我鍾意用數據幫城市規劃。",
-   "back": "ngo5 soeng2 zou6 ni1 fan6 gung1, jan1 wai6 ngo5 zung1 ji3 jung6 sou3 geoi3 bong1 sing4 si5 kwai1 waak6 · I want this job because I like using data to help city planning.",
-   "gloss": "呢份工 = 这份工作; 規劃 = 规划",
-   "lang": "yue-HK",
-   "tags": [
-    "wed28y",
-    "interview",
-    "recap29y",
-    "recap30y",
-    "sat31r",
-    "hard10y",
-    "hard11y",
-    "hard12y"
-   ]
-  },
-  {
-   "id": "yue-0028",
-   "front": "我有地理空間數據分析嘅經驗。",
-   "back": "ngo5 jau5 dei6 lei5 hung1 gaan1 sou3 geoi3 fan1 sik1 ge3 ging1 jim6 · I have experience in geospatial data analysis.",
-   "gloss": "嘅經驗 = 的经验 (ging1 jim6, 1-6)",
-   "lang": "yue-HK",
-   "tags": [
-    "wed28y",
-    "interview",
-    "recap29y",
-    "recap30y",
-    "sat31r",
-    "hard03",
-    "hard04y",
-    "hard10y",
-    "hard11y",
-    "hard12y",
-    "sat14y"
-   ]
-  },
-  {
-   "id": "yue-0029",
-   "front": "我學嘢好快，亦都鍾意團隊合作。",
-   "back": "ngo5 hok6 je5 hou2 faai3, jik6 dou1 zung1 ji3 tyun4 deoi6 hap6 zok3 · I learn fast, and I also enjoy teamwork.",
-   "gloss": "學嘢 = 学东西; 亦都 = 也",
-   "lang": "yue-HK",
-   "tags": [
-    "wed28y",
-    "interview",
-    "recap29y",
-    "recap30y",
-    "sat31r",
-    "hard03",
-    "hard04y",
-    "recycle05y",
-    "hard10y",
-    "hard11y",
-    "hard12y"
-   ]
-  },
-  {
-   "id": "yue-0030",
-   "front": "我覺得呢個職位好適合我。",
-   "back": "ngo5 gok3 dak1 ni1 go3 zik1 wai6 hou2 sik1 hap6 ngo5 · I think this role suits me well.",
-   "gloss": "覺得 = 觉得; 適合 = 适合",
-   "lang": "yue-HK",
-   "tags": [
-    "wed28y",
-    "interview",
-    "recap29y",
-    "recap30y",
-    "sat31r",
-    "hard03",
-    "hard04y",
-    "hard10y",
-    "hard11y",
-    "hard12y",
-    "sat14y"
-   ]
-  },
-  {
-   "id": "yue-0031",
-   "front": "因為",
-   "back": "jan1 wai6 · because",
-   "gloss": "因为 — both syllables: 1 then 6",
-   "lang": "yue-HK",
-   "tags": [
-    "wed28y",
-    "interview",
-    "recap29y",
-    "recap30y",
-    "sat31r",
-    "hard03",
-    "hard04y",
-    "recycle05y",
-    "hard10y",
-    "hard11y",
-    "hard12y"
-   ]
-  },
-  {
-   "id": "yue-0032",
-   "front": "職位",
-   "back": "zik1 wai6 · position / role",
-   "gloss": "职位 — 位 wai6 low level, like 事 si6",
-   "lang": "yue-HK",
-   "tags": [
-    "wed28y",
-    "interview",
-    "recap29y",
-    "recap30y",
-    "sat31r",
-    "hard03",
-    "hard04y",
-    "hard10y",
-    "hard11y",
-    "hard12y"
-   ]
-  },
-  {
-   "id": "yue-0033",
-   "front": "合作",
-   "back": "hap6 zok3 · cooperate / teamwork",
-   "gloss": "合作 — 作 zok3 same as 工作",
-   "lang": "yue-HK",
-   "tags": [
-    "wed28y",
-    "interview",
-    "recap30y",
-    "sat31",
-    "recap03y",
-    "recap04y",
-    "recycle05y"
-   ]
-  },
-  {
-   "id": "yue-0034",
-   "front": "唔該，一杯凍檸茶。",
-   "back": "m4 goi1, jat1 bui1 dung3 ning4 caa4 · One iced lemon tea, please.",
-   "gloss": "唔該 = please (asking for service)",
-   "lang": "yue-HK",
-   "tags": [
-    "fri30y",
-    "cafe",
-    "sat31",
-    "recap03y",
-    "recap04y"
-   ]
-  },
-  {
-   "id": "yue-0035",
-   "front": "走冰，少甜。",
-   "back": "zau2 bing1, siu2 tim4 · No ice, less sweet.",
-   "gloss": "走 = leave out",
-   "lang": "yue-HK",
-   "tags": [
-    "fri30y",
-    "cafe",
-    "sat31",
-    "recap03y",
-    "recap04y"
-   ]
-  },
-  {
-   "id": "yue-0036",
-   "front": "幾多錢呀？",
-   "back": "gei2 do1 cin2 aa3 · How much is it?",
-   "gloss": "錢 cin2 (changed tone)",
-   "lang": "yue-HK",
-   "tags": [
-    "fri30y",
-    "cafe",
-    "recap03y",
-    "recap04y"
-   ]
-  },
-  {
-   "id": "yue-0037",
-   "front": "可唔可以畀八達通？",
-   "back": "ho2 m4 ho2 ji5 bei2 baat3 daat6 tung1 · Can I pay by Octopus?",
-   "gloss": "畀 bei2 = give/pay",
-   "lang": "yue-HK",
-   "tags": [
-    "fri30y",
-    "cafe",
-    "recap03y",
-    "recap04y"
-   ]
-  },
-  {
-   "id": "yue-0038",
-   "front": "有咩事呀？",
-   "back": "jau5 me1 si6 aa3 · What's up? / What's the matter?",
-   "gloss": "事 si6 = LOW level tone (≠ 試 si3 mid)",
-   "lang": "yue-HK",
-   "tags": [
-    "sat31new",
-    "tones",
-    "recap03y"
-   ]
-  },
-  {
-   "id": "yue-0039",
-   "front": "考試",
-   "back": "haau2 si3 · exam",
-   "gloss": "試 si3 = MID level tone (面試 min6 si3 也是 si3)",
-   "lang": "yue-HK",
-   "tags": [
-    "sat31new",
-    "tones",
-    "recap03y"
-   ]
-  },
-  {
-   "id": "yue-0040",
-   "front": "合作愉快！",
-   "back": "hap6 zok3 jyu4 faai3 · Happy to work together!",
-   "gloss": "合作 hap6 zok3：低-中 · end-of-interview line",
-   "lang": "yue-HK",
-   "tags": [
-    "sat31new",
-    "interview",
-    "recap03y",
-    "recycle05y"
-   ]
-  },
-  {
-   "id": "yue-0041",
-   "front": "堂食，唔該。",
-   "back": "tong4 sik6, m4 goi1 · Eat in, please.",
-   "gloss": "堂食 tong4 sik6：低降-低平",
-   "lang": "yue-HK",
-   "tags": [
-    "tue03y",
-    "cafe",
-    "recap04y"
-   ]
-  },
-  {
-   "id": "yue-0042",
-   "front": "可唔可以加多個蛋撻？",
-   "back": "ho2 m4 ho2 ji5 gaa1 do1 go3 daan6 taat1 · Can I add one more egg tart?",
-   "gloss": "蛋撻 daan6 taat1",
-   "lang": "yue-HK",
-   "tags": [
-    "tue03y",
-    "cafe",
-    "recap04y"
-   ]
-  },
-  {
-   "id": "yue-0043",
-   "front": "埋單，唔該。",
-   "back": "maai4 daan1, m4 goi1 · The bill, please.",
-   "gloss": "埋單 maai4 daan1 = 买单",
-   "lang": "yue-HK",
-   "tags": [
-    "tue03y",
-    "cafe",
-    "recap04y"
-   ]
-  },
-  {
-   "id": "yue-0044",
-   "front": "我好期待同你哋合作。",
-   "back": "ngo5 hou2 kei4 doi6 tung4 nei5 dei6 hap6 zok3 · I look forward to working with you.",
-   "gloss": "合作 hap6 zok3：低-中 · 期待 kei4 doi6",
-   "lang": "yue-HK",
-   "tags": [
-    "tue03y",
-    "interview",
-    "recap04y",
-    "recycle05y"
-   ]
-  },
-  {
-   "id": "yue-0045",
-   "front": "我喺港大做過老齡化友善城市嘅研究。",
-   "back": "ngo5 hai2 Gong2 Daai6 zou6 gwo3 lou5 ling4 faa3 jau5 sin6 sing4 si5 ge3 jin4 gau3 · I did ageing-friendly city research at HKU.",
-   "gloss": "研究 jin4 gau3：低升-高平 · 老齡化 lou5 ling4 faa3",
-   "lang": "yue-HK",
-   "tags": [
-    "wed04y",
-    "interview",
-    "intro",
-    "recycle05y"
-   ]
-  },
-  {
-   "id": "yue-0046",
-   "front": "我嘅強項係數據分析同解決問題。",
-   "back": "ngo5 ge3 koeng4 hong6 hai6 sou3 geoi3 fan1 sik1 tung4 gaai2 kyut3 man6 tai4 · My strengths are data analysis and problem-solving.",
-   "gloss": "強項 koeng4 hong6：低升-低降 · 解決 gaai2 kyut3",
-   "lang": "yue-HK",
-   "tags": [
-    "wed04y",
-    "interview",
-    "intro"
-   ]
-  },
-  {
-   "id": "yue-0047",
-   "front": "有，我想問吓團隊而家最重要嘅研究課題係咩。",
-   "back": "jau5, ngo5 soeng2 man6 haa5 tyun4 deoi6 ji4 gaa1 zeoi3 zung6 jiu3 ge3 jin4 gau3 fo1 tai4 hai6 me1 · Yes — I'd like to ask what the team's most important research topic is right now.",
-   "gloss": "Reply to 有冇問題問我哋 · 課題 fo1 tai4：高平-低升",
-   "lang": "yue-HK",
-   "tags": [
-    "wed04y",
-    "interview",
-    "recycle05y"
-   ]
-  },
-  {
-   "id": "yue-0048",
-   "front": "多謝你哋今日嘅時間，我好期待有機會加入。",
-   "back": "do1 ze6 nei5 dei6 gam1 jat6 ge3 si4 gaan3, ngo5 hou2 kei4 doi6 jau5 gei1 wui6 gaa1 jap6 · Thank you for your time today; I look forward to a chance to join.",
-   "gloss": "時間 si4 gaan3（時 = tone 4）· 加入 gaa1 jap6",
-   "lang": "yue-HK",
-   "tags": [
-    "wed04y",
-    "interview",
-    "intro",
-    "recycle05y"
-   ]
-  },
-  {
-   "id": "yue-0049",
-   "front": "走冰，少甜，唔該。",
-   "back": "zau2 bing1, siu2 tim4, m4 goi1 · No ice, less sugar, please.",
-   "gloss": "咖啡收尾点单：冰/甜口味。",
-   "lang": "yue-HK",
-   "tags": [
-    "thu05y",
-    "cafe"
-   ]
-  },
-  {
-   "id": "yue-0050",
-   "front": "唔該，打包。",
-   "back": "m4 goi1, daa2 baau1 · Takeaway, please. / Pack it to go, please.",
-   "gloss": "堂食对面：打包离开。",
-   "lang": "yue-HK",
-   "tags": [
-    "thu05y",
-    "cafe"
-   ]
-  },
-  {
-   "id": "yue-0051",
-   "front": "請問而家幾點？我冇時間。",
-   "back": "cing2 man6 ji4 gaa1 gei2 dim2? ngo5 mou5 si4 gaan3 · Excuse me, what time is it? I don't have time.",
-   "gloss": "時間 si4 gaan3（時=si4，勿说 si3）。",
-   "lang": "yue-HK",
-   "tags": [
-    "thu05y",
-    "cafe",
-    "tones"
-   ]
-  },
-  {
-   "id": "yue-0052",
-   "front": "合作",
-   "back": "hap6 zok3 · cooperate / collaboration (作 = zok3, same as 工作)",
-   "gloss": "Wed B 错点：合作 hap6 zok3，勿混声调。",
-   "lang": "yue-HK",
-   "tags": [
-    "fri06y",
-    "tones",
-    "interview"
-   ]
-  },
-  {
-   "id": "yue-0053",
-   "front": "時間",
-   "back": "si4 gaan3 · time (時 = si4 low falling — not si3, not si6)",
-   "gloss": "時間 si4 gaan3；對比 試 si3 / 事 si6。",
-   "lang": "yue-HK",
-   "tags": [
-    "fri06y",
-    "tones"
-   ]
-  },
-  {
-   "id": "yue-0054",
-   "front": "多謝你嘅時間，希望有機會再合作。",
-   "back": "do1 ze6 nei5 ge3 si4 gaan3, hei1 mong6 jau5 gei1 wui6 zoi3 hap6 zok3 · Thank you for your time; I hope we get to work together again.",
-   "gloss": "收尾句：時間 si4 gaan3 + 合作 hap6 zok3。",
-   "lang": "yue-HK",
-   "tags": [
-    "fri06y",
-    "interview",
-    "closing",
-    "tones"
-   ]
-  },
-  {
-   "id": "yue-0055",
-   "front": "唔該，有冇位呀？",
-   "back": "m4 goi1, jau5 mou5 wai2 aa3 · Excuse me, is there a seat?",
-   "gloss": "位本调 wai6，这里变调成 wai2。有冇 = have or not.",
-   "lang": "yue-HK",
-   "tags": [
-    "sat07",
-    "cafe",
-    "recap11y"
-   ]
-  },
-  {
-   "id": "yue-0056",
-   "front": "唔該，要熱嘅。",
-   "back": "m4 goi1, jiu3 jit6 ge3 · The hot one, please.",
-   "gloss": "熱 jit6（入声）。对比 凍 dung3。",
-   "lang": "yue-HK",
-   "tags": [
-    "sat07",
-    "cafe",
-    "recap11y"
-   ]
-  },
-  {
-   "id": "yue-0057",
-   "front": "唔該，要紙巾。",
-   "back": "m4 goi1, jiu3 zi2 gan1 · A napkin / tissue, please.",
-   "gloss": "紙巾 zi2 gan1。咖啡馆常用短句。",
-   "lang": "yue-HK",
-   "tags": [
-    "sat07",
-    "cafe",
-    "recap11y",
-    "hard12y",
-    "recap13y",
-    "sat14y"
-   ]
-  },
-  {
-   "id": "yue-0058",
-   "front": "我嚟面試，請多多指教。",
-   "back": "ngo5 lai4 min6 si3, cing2 do1 do1 zi2 gaau3 · I'm here for the interview, please guide me.",
-   "gloss": "面試 si3；事 si6 对比。",
-   "lang": "yue-HK",
-   "tags": [
-    "tue10y",
-    "interview",
-    "hard11y",
-    "hard12y",
-    "recap13y",
-    "sat14y"
-   ]
-  },
-  {
-   "id": "yue-0059",
-   "front": "多謝你哋俾機會我。",
-   "back": "do1 ze6 nei5 dei6 bei2 gei1 wui6 ngo5 · Thanks for giving me the chance.",
-   "gloss": "機會 gei1 wui6。",
-   "lang": "yue-HK",
-   "tags": [
-    "tue10y",
-    "interview",
-    "hard11y",
-    "hard12y",
-    "recap13y",
-    "sat14y"
-   ]
-  },
-  {
-   "id": "yue-0060",
-   "front": "我可以再講一次嗎？",
-   "back": "ngo5 ho2 ji5 zoi3 gong2 jat1 ci3 maa3 · Could I say that again?",
-   "gloss": "面试里重说一遍很有用。",
-   "lang": "yue-HK",
-   "tags": [
-    "tue10y",
-    "interview",
-    "hard11y",
-    "hard12y",
-    "recap13y",
-    "sat14y"
-   ]
-  },
-  {
-   "id": "yue-0061",
-   "front": "期待收到你哋嘅消息。",
-   "back": "kei4 doi6 sau1 dou2 nei5 dei6 ge3 siu1 sik1 · Looking forward to hearing from you.",
-   "gloss": "消息 siu1 sik1。",
-   "lang": "yue-HK",
-   "tags": [
-    "tue10y",
-    "interview",
-    "hard11y",
-    "hard12y",
-    "recap13y",
-    "sat14y"
-   ]
-  },
-  {
-   "id": "yue-0062",
-   "front": "我可以再講一次嗎？",
-   "back": "ngo5 ho2 ji5 zoi3 gong2 jat1 ci3 maa3 · Can I say that again?",
-   "gloss": "再 zoi3 = 再一次; 嗎 maa3 句尾助词。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed11y",
-    "interview",
-    "hard12y",
-    "recap13y",
-    "sat14y"
-   ]
-  },
-  {
-   "id": "yue-0063",
-   "front": "呢個問題好好，等我諗一諗。",
-   "back": "ni1 go3 man6 tai4 hou2 hou2, dang2 ngo5 nam2 jat1 nam2 · Good question, let me think for a moment.",
-   "gloss": "問題 man6 tai4; 諗 nam2 = 想。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed11y",
-    "interview"
-   ]
-  },
-  {
-   "id": "yue-0064",
-   "front": "我嘅強項係分析數據。",
-   "back": "ngo5 ge3 koeng4 hong6 hai6 fan1 sik1 sou3 geoi3 · My strength is analysing data.",
-   "gloss": "強項 koeng4 hong6 = 强项; 係 hai6 = 是。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed11y",
-    "interview"
-   ]
-  },
-  {
-   "id": "yue-0065",
-   "front": "多謝你哋俾機會我。",
-   "back": "do1 ze6 nei5 dei6 bei2 gei1 wui6 ngo5 · Thank you for giving me the chance.",
-   "gloss": "俾 bei2 = 给; 機會 gei1 wui6。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed11y",
-    "interview"
-   ]
-  },
-  {
-   "id": "yue-0066",
-   "front": "我下個禮拜開始返工。",
-   "back": "ngo5 haa6 go3 lai5 baai3 hoi1 ci2 faan1 gung1 · I start work next week.",
-   "gloss": "返工 faan1 gung1 = 上班; 禮拜 lai5 baai3 = 星期。",
-   "lang": "yue-HK",
-   "tags": [
-    "thu12y",
-    "interview",
-    "sat14ry"
-   ]
-  },
-  {
-   "id": "yue-0067",
-   "front": "可唔可以講慢少少？",
-   "back": "ho2 m4 ho2 ji5 gong2 maan6 siu2 siu2 · Could you speak a bit more slowly?",
-   "gloss": "慢 maan6; 少少 siu2 siu2 = 一点点。",
-   "lang": "yue-HK",
-   "tags": [
-    "thu12y",
-    "interview",
-    "sat14ry"
-   ]
-  },
-  {
-   "id": "yue-0068",
-   "front": "我會盡力做好。",
-   "back": "ngo5 wui5 zeon6 lik6 zou6 hou2 · I'll do my best.",
-   "gloss": "盡力 zeon6 lik6 = 尽力; 做好 zou6 hou2。",
-   "lang": "yue-HK",
-   "tags": [
-    "thu12y",
-    "interview",
-    "sat14ry"
-   ]
-  },
-  {
-   "id": "yue-0069",
-   "front": "我係新嚟嘅。",
-   "back": "ngo5 hai6 san1 lai4 ge3 · I'm new here.",
-   "gloss": "新嚟 san1 lai4 = newly arrived / 新来的。第一日打招呼。",
-   "lang": "yue-HK",
-   "tags": [
-    "fri13y",
-    "workplace",
-    "sat14ry",
-    "recap18y"
-   ]
-  },
-  {
-   "id": "yue-0070",
-   "front": "唔好意思，我聽唔清楚。",
-   "back": "m4 hou2 ji3 si3, ngo5 teng1 m4 cing1 co2 · Sorry, I didn't catch that.",
-   "gloss": "聽唔清楚 teng1 m4 cing1 co2 = didn't hear clearly. 听不清时用。",
-   "lang": "yue-HK",
-   "tags": [
-    "fri13y",
-    "workplace",
-    "sat14ry",
-    "recap18y"
-   ]
-  },
-  {
-   "id": "yue-0071",
-   "front": "有冇嘢我可以幫手？",
-   "back": "jau5 mou5 je5 ngo5 ho2 ji5 bong1 sau2 · Is there anything I can help with?",
-   "gloss": "有冇嘢 jau5 mou5 je5 = is there anything; 幫手 bong1 sau2 = help. 主动帮忙。",
-   "lang": "yue-HK",
-   "tags": [
-    "fri13y",
-    "workplace",
-    "sat14ry",
-    "recap18y"
-   ]
-  },
-  {
-   "id": "yue-0072",
-   "front": "你而家方便嗎？",
-   "back": "nei5 ji4 gaa1 fong1 bin6 maa3 · Are you free now?",
-   "gloss": "而家 ji4 gaa1 = now; 方便 fong1 bin6 = free / convenient. 问对方现在方不方便。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed18y",
-    "workplace",
-    "sat21ry"
-   ]
-  },
-  {
-   "id": "yue-0073",
-   "front": "我傳咗俾你啦。",
-   "back": "ngo5 cyun4 zo2 bei2 nei5 laa1 · I've sent it over to you.",
-   "gloss": "傳咗 cyun4 zo2 = have sent / forwarded; 俾 bei2 = to. 已经发给你了。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed18y",
-    "workplace",
-    "sat21y",
-    "hard25y",
-    "sat28y"
-   ]
-  },
-  {
-   "id": "yue-0074",
-   "front": "唔該晒，幫咗大忙。",
-   "back": "m4 goi1 saai3, bong1 zo2 daai6 mong4 · Thanks so much, that was a big help.",
-   "gloss": "唔該晒 m4 goi1 saai3 = thanks a lot; 幫咗大忙 bong1 zo2 daai6 mong4 = helped a lot. 感谢帮忙。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed18y",
-    "workplace",
-    "sat21ry"
-   ]
-  },
-  {
-   "id": "yue-0075",
-   "front": "遲啲再覆你。",
-   "back": "ci4 di1 zoi3 fuk1 nei5 · I'll get back to you later.",
-   "gloss": "遲啲 ci4 di1 = later; 覆 fuk1 = reply. 稍后再回复你。",
-   "lang": "yue-HK",
-   "tags": [
-    "sat21new",
-    "workplace",
-    "recap25y",
-    "sat28ry"
-   ]
-  },
-  {
-   "id": "yue-0076",
-   "front": "等我睇清楚先。",
-   "back": "dang2 ngo5 tai2 cing1 co2 sin1 · Let me check it carefully first.",
-   "gloss": "睇清楚 tai2 cing1 co2 = look over carefully; 先 sin1 = first. 让我先看清楚。",
-   "lang": "yue-HK",
-   "tags": [
-    "sat21new",
-    "workplace",
-    "recap25y",
-    "sat28ry"
-   ]
-  },
-  {
-   "id": "yue-0077",
-   "front": "可唔可以一齊對吓？",
-   "back": "ho2 m4 ho2 ji5 jat1 cai4 deoi3 haa5 · Can we check this together?",
-   "gloss": "一齊 jat1 cai4 = together; 對吓 deoi3 haa5 = check / go over. 可不可以一起对一下？",
-   "lang": "yue-HK",
-   "tags": [
-    "sat21new",
-    "workplace",
-    "recap25y",
-    "sat28ry"
-   ]
-  },
-  {
-   "id": "yue-0078",
-   "front": "我同你確認吓。",
-   "back": "ngo5 tung4 nei5 kok3 jing6 haa5 · I'll confirm with you.",
-   "gloss": "確認 kok3 jing6 = confirm; 吓 haa5 softens it. 我跟你确认一下。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed25y",
-    "workplace",
-    "sat28ry"
-   ]
-  },
-  {
-   "id": "yue-0079",
-   "front": "我今日搞掂佢。",
-   "back": "ngo5 gam1 jat6 gaau2 dim6 keoi5 · I'll get it done today.",
-   "gloss": "搞掂 gaau2 dim6 = get it sorted; 佢 keoi5 = it/him/her. 我今天搞定它。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed25y",
-    "workplace",
-    "sat28ry"
-   ]
-  },
-  {
-   "id": "yue-0080",
-   "front": "有咩問題隨時搵我。",
-   "back": "jau5 me1 man6 tai4 ceoi4 si4 wan2 ngo5 · Find me anytime if there is any problem.",
-   "gloss": "隨時 ceoi4 si4 = anytime; 搵 wan2 = look for. 有问题随时找我。",
-   "lang": "yue-HK",
-   "tags": [
-    "wed25y",
-    "workplace",
-    "sat28ry"
-   ]
-  }
- ]
+  "schema": "studyhub.deck.v1",
+  "track": "cantonese",
+  "cards": [
+    {
+      "id": "yue-0001",
+      "front": "詩",
+      "back": "si1 · poem",
+      "gloss": "高平調 · high level · tone 1",
+      "lang": "yue-HK",
+      "tags": [
+        "tones"
+      ]
+    },
+    {
+      "id": "yue-0002",
+      "front": "史",
+      "back": "si2 · history",
+      "gloss": "高升調 · high rising · tone 2",
+      "lang": "yue-HK",
+      "tags": [
+        "tones"
+      ]
+    },
+    {
+      "id": "yue-0003",
+      "front": "試",
+      "back": "si3 · try / test",
+      "gloss": "中平調 · mid level · tone 3",
+      "lang": "yue-HK",
+      "tags": [
+        "tones",
+        "recap27",
+        "recap28y"
+      ]
+    },
+    {
+      "id": "yue-0004",
+      "front": "時",
+      "back": "si4 · time",
+      "gloss": "低降調 · low falling · tone 4",
+      "lang": "yue-HK",
+      "tags": [
+        "tones"
+      ]
+    },
+    {
+      "id": "yue-0005",
+      "front": "市",
+      "back": "si5 · market / city",
+      "gloss": "低升調 · low rising · tone 5",
+      "lang": "yue-HK",
+      "tags": [
+        "tones"
+      ]
+    },
+    {
+      "id": "yue-0006",
+      "front": "事",
+      "back": "si6 · matter / event",
+      "gloss": "低平調 · low level · tone 6",
+      "lang": "yue-HK",
+      "tags": [
+        "tones",
+        "recap27",
+        "recap28y",
+        "recap30y",
+        "sat31",
+        "recap03y",
+        "recap04y",
+        "recycle05y"
+      ]
+    },
+    {
+      "id": "yue-0007",
+      "front": "你好",
+      "back": "nei5 hou2 · hello",
+      "gloss": "A simple greeting.",
+      "lang": "yue-HK",
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "yue-0008",
+      "front": "面試",
+      "back": "min6 si3 · interview",
+      "gloss": "Watch the two tones: 6, then 3.",
+      "lang": "yue-HK",
+      "tags": [
+        "workplace",
+        "tones",
+        "recap27",
+        "recap28y"
+      ]
+    },
+    {
+      "id": "yue-0009",
+      "front": "我叫阿佳。",
+      "back": "ngo5 giu3 aa3 gaai1 · My name is Jia.",
+      "gloss": "我叫… means My name is…",
+      "lang": "yue-HK",
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "yue-0010",
+      "front": "多謝",
+      "back": "do1 ze6 · thank you",
+      "gloss": "Often used when receiving a gift.",
+      "lang": "yue-HK",
+      "tags": [
+        "introductions",
+        "recap27",
+        "recap28y"
+      ]
+    },
+    {
+      "id": "yue-0011",
+      "front": "唔該",
+      "back": "m4 goi1 · thanks (for a service) / excuse me",
+      "gloss": "Use with shop staff and waiters; 多謝 is for gifts.",
+      "lang": "yue-HK",
+      "tags": [
+        "introductions",
+        "phrases",
+        "recap27",
+        "recap28y"
+      ]
+    },
+    {
+      "id": "yue-0012",
+      "front": "我叫…",
+      "back": "ngo5 giu3 … · My name is…",
+      "gloss": "Add your name after 叫.",
+      "lang": "yue-HK",
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "yue-0013",
+      "front": "工作經驗",
+      "back": "gung1 zok3 ging1 jim6 · work experience",
+      "gloss": "Useful in interviews.",
+      "lang": "yue-HK",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "yue-0014",
+      "front": "面試 (trap tones)",
+      "back": "min6 si3 · interview",
+      "gloss": "NOT min6 si1 / si2. Second syllable is tone 3 (試).",
+      "lang": "yue-HK",
+      "tags": [
+        "tones",
+        "phrase",
+        "recap27",
+        "recap28y"
+      ]
+    },
+    {
+      "id": "yue-0015",
+      "front": "工作經驗",
+      "back": "gung1 zok3 ging1 jim6 · work experience",
+      "gloss": "Four tones: 1-3-1-6. Say each number in your head once.",
+      "lang": "yue-HK",
+      "tags": [
+        "tones",
+        "phrase"
+      ]
+    },
+    {
+      "id": "yue-0016",
+      "front": "我嚟面試",
+      "back": "ngo5 lai4 min6 si3 · I’ve come for the interview / I’m here for an interview.",
+      "gloss": "嚟 = lai4 (spoken). Full phrase for the door.",
+      "lang": "yue-HK",
+      "tags": [
+        "tones",
+        "phrase"
+      ]
+    },
+    {
+      "id": "yue-0017",
+      "front": "試 si3 vs 事 si6",
+      "back": "試 si3 = try/test (in 面試). 事 si6 = matter/affair. Mid level vs low level.",
+      "gloss": "面试用 試 (3)，不是 事 (6)。",
+      "lang": "yue-HK",
+      "tags": [
+        "tones",
+        "phrase",
+        "recap27",
+        "recap28y"
+      ]
+    },
+    {
+      "id": "yue-0018",
+      "front": "嚟 lai4 (spoken) vs 來",
+      "back": "Spoken Cantonese prefers 嚟 lai4; 來 is the written form. Same meaning: come.",
+      "gloss": "口語用嚟，書面用來。Say: ngo5 lai4…",
+      "lang": "yue-HK",
+      "tags": [
+        "tones",
+        "phrase"
+      ]
+    },
+    {
+      "id": "yue-0019",
+      "front": "我叫傅佳。",
+      "back": "ngo5 giu3 Fu6 Gaai1 · My name is Fu Jia.",
+      "gloss": "我叫傅佳。叫 giu3 = 叫做",
+      "lang": "yue-HK",
+      "tags": [
+        "tue27",
+        "recap28y"
+      ]
+    },
+    {
+      "id": "yue-0020",
+      "front": "我喺港大讀咗城市分析。",
+      "back": "ngo5 hai2 Gong2 Daai6 duk6 zo2 sing4 si5 fan1 sik1 · I studied urban analytics at HKU.",
+      "gloss": "喺 hai2 = 在; 咗 zo2 = 了",
+      "lang": "yue-HK",
+      "tags": [
+        "tue27",
+        "recap28y",
+        "recap29y"
+      ]
+    },
+    {
+      "id": "yue-0021",
+      "front": "我鍾意數據分析。",
+      "back": "ngo5 zung1 ji3 sou3 geoi3 fan1 sik1 · I like data analysis.",
+      "gloss": "鍾意 = 喜欢",
+      "lang": "yue-HK",
+      "tags": [
+        "tue27",
+        "recap28y",
+        "recap29y"
+      ]
+    },
+    {
+      "id": "yue-0022",
+      "front": "我好想加入你哋嘅團隊。",
+      "back": "ngo5 hou2 soeng2 gaa1 jap6 nei5 dei6 ge3 tyun4 deoi6 · I'd really like to join your team.",
+      "gloss": "你哋 = 你们; 嘅 = 的",
+      "lang": "yue-HK",
+      "tags": [
+        "tue27"
+      ]
+    },
+    {
+      "id": "yue-0023",
+      "front": "時間",
+      "back": "si4 gaan3 · time (多謝你嘅時間 = thanks for your time)",
+      "gloss": "si4 low-falling — not si3!",
+      "lang": "yue-HK",
+      "tags": [
+        "tue27",
+        "recap28y",
+        "recycle05y"
+      ]
+    },
+    {
+      "id": "yue-0024",
+      "front": "城市",
+      "back": "sing4 si5 · city",
+      "gloss": "市 si5 low-rising. 試 si3 / 時 si4 / 市 si5 / 事 si6",
+      "lang": "yue-HK",
+      "tags": [
+        "tue27"
+      ]
+    },
+    {
+      "id": "yue-0025",
+      "front": "數據",
+      "back": "sou3 geoi3 · data",
+      "gloss": "数据",
+      "lang": "yue-HK",
+      "tags": [
+        "tue27"
+      ]
+    },
+    {
+      "id": "yue-0026",
+      "front": "團隊",
+      "back": "tyun4 deoi6 · team",
+      "gloss": "团队",
+      "lang": "yue-HK",
+      "tags": [
+        "tue27"
+      ]
+    },
+    {
+      "id": "yue-0027",
+      "front": "我想做呢份工，因為我鍾意用數據幫城市規劃。",
+      "back": "ngo5 soeng2 zou6 ni1 fan6 gung1, jan1 wai6 ngo5 zung1 ji3 jung6 sou3 geoi3 bong1 sing4 si5 kwai1 waak6 · I want this job because I like using data to help city planning.",
+      "gloss": "呢份工 = 这份工作; 規劃 = 规划",
+      "lang": "yue-HK",
+      "tags": [
+        "wed28y",
+        "interview",
+        "recap29y",
+        "recap30y",
+        "sat31r",
+        "hard10y",
+        "hard11y",
+        "hard12y"
+      ]
+    },
+    {
+      "id": "yue-0028",
+      "front": "我有地理空間數據分析嘅經驗。",
+      "back": "ngo5 jau5 dei6 lei5 hung1 gaan1 sou3 geoi3 fan1 sik1 ge3 ging1 jim6 · I have experience in geospatial data analysis.",
+      "gloss": "嘅經驗 = 的经验 (ging1 jim6, 1-6)",
+      "lang": "yue-HK",
+      "tags": [
+        "wed28y",
+        "interview",
+        "recap29y",
+        "recap30y",
+        "sat31r",
+        "hard03",
+        "hard04y",
+        "hard10y",
+        "hard11y",
+        "hard12y",
+        "sat14y"
+      ]
+    },
+    {
+      "id": "yue-0029",
+      "front": "我學嘢好快，亦都鍾意團隊合作。",
+      "back": "ngo5 hok6 je5 hou2 faai3, jik6 dou1 zung1 ji3 tyun4 deoi6 hap6 zok3 · I learn fast, and I also enjoy teamwork.",
+      "gloss": "學嘢 = 学东西; 亦都 = 也",
+      "lang": "yue-HK",
+      "tags": [
+        "wed28y",
+        "interview",
+        "recap29y",
+        "recap30y",
+        "sat31r",
+        "hard03",
+        "hard04y",
+        "recycle05y",
+        "hard10y",
+        "hard11y",
+        "hard12y"
+      ]
+    },
+    {
+      "id": "yue-0030",
+      "front": "我覺得呢個職位好適合我。",
+      "back": "ngo5 gok3 dak1 ni1 go3 zik1 wai6 hou2 sik1 hap6 ngo5 · I think this role suits me well.",
+      "gloss": "覺得 = 觉得; 適合 = 适合",
+      "lang": "yue-HK",
+      "tags": [
+        "wed28y",
+        "interview",
+        "recap29y",
+        "recap30y",
+        "sat31r",
+        "hard03",
+        "hard04y",
+        "hard10y",
+        "hard11y",
+        "hard12y",
+        "sat14y"
+      ]
+    },
+    {
+      "id": "yue-0031",
+      "front": "因為",
+      "back": "jan1 wai6 · because",
+      "gloss": "因为 — both syllables: 1 then 6",
+      "lang": "yue-HK",
+      "tags": [
+        "wed28y",
+        "interview",
+        "recap29y",
+        "recap30y",
+        "sat31r",
+        "hard03",
+        "hard04y",
+        "recycle05y",
+        "hard10y",
+        "hard11y",
+        "hard12y"
+      ]
+    },
+    {
+      "id": "yue-0032",
+      "front": "職位",
+      "back": "zik1 wai6 · position / role",
+      "gloss": "职位 — 位 wai6 low level, like 事 si6",
+      "lang": "yue-HK",
+      "tags": [
+        "wed28y",
+        "interview",
+        "recap29y",
+        "recap30y",
+        "sat31r",
+        "hard03",
+        "hard04y",
+        "hard10y",
+        "hard11y",
+        "hard12y"
+      ]
+    },
+    {
+      "id": "yue-0033",
+      "front": "合作",
+      "back": "hap6 zok3 · cooperate / teamwork",
+      "gloss": "合作 — 作 zok3 same as 工作",
+      "lang": "yue-HK",
+      "tags": [
+        "wed28y",
+        "interview",
+        "recap30y",
+        "sat31",
+        "recap03y",
+        "recap04y",
+        "recycle05y"
+      ]
+    },
+    {
+      "id": "yue-0034",
+      "front": "唔該，一杯凍檸茶。",
+      "back": "m4 goi1, jat1 bui1 dung3 ning4 caa4 · One iced lemon tea, please.",
+      "gloss": "唔該 = please (asking for service)",
+      "lang": "yue-HK",
+      "tags": [
+        "fri30y",
+        "cafe",
+        "sat31",
+        "recap03y",
+        "recap04y"
+      ]
+    },
+    {
+      "id": "yue-0035",
+      "front": "走冰，少甜。",
+      "back": "zau2 bing1, siu2 tim4 · No ice, less sweet.",
+      "gloss": "走 = leave out",
+      "lang": "yue-HK",
+      "tags": [
+        "fri30y",
+        "cafe",
+        "sat31",
+        "recap03y",
+        "recap04y"
+      ]
+    },
+    {
+      "id": "yue-0036",
+      "front": "幾多錢呀？",
+      "back": "gei2 do1 cin2 aa3 · How much is it?",
+      "gloss": "錢 cin2 (changed tone)",
+      "lang": "yue-HK",
+      "tags": [
+        "fri30y",
+        "cafe",
+        "recap03y",
+        "recap04y"
+      ]
+    },
+    {
+      "id": "yue-0037",
+      "front": "可唔可以畀八達通？",
+      "back": "ho2 m4 ho2 ji5 bei2 baat3 daat6 tung1 · Can I pay by Octopus?",
+      "gloss": "畀 bei2 = give/pay",
+      "lang": "yue-HK",
+      "tags": [
+        "fri30y",
+        "cafe",
+        "recap03y",
+        "recap04y"
+      ]
+    },
+    {
+      "id": "yue-0038",
+      "front": "有咩事呀？",
+      "back": "jau5 me1 si6 aa3 · What's up? / What's the matter?",
+      "gloss": "事 si6 = LOW level tone (≠ 試 si3 mid)",
+      "lang": "yue-HK",
+      "tags": [
+        "sat31new",
+        "tones",
+        "recap03y"
+      ]
+    },
+    {
+      "id": "yue-0039",
+      "front": "考試",
+      "back": "haau2 si3 · exam",
+      "gloss": "試 si3 = MID level tone (面試 min6 si3 也是 si3)",
+      "lang": "yue-HK",
+      "tags": [
+        "sat31new",
+        "tones",
+        "recap03y"
+      ]
+    },
+    {
+      "id": "yue-0040",
+      "front": "合作愉快！",
+      "back": "hap6 zok3 jyu4 faai3 · Happy to work together!",
+      "gloss": "合作 hap6 zok3：低-中 · end-of-interview line",
+      "lang": "yue-HK",
+      "tags": [
+        "sat31new",
+        "interview",
+        "recap03y",
+        "recycle05y"
+      ]
+    },
+    {
+      "id": "yue-0041",
+      "front": "堂食，唔該。",
+      "back": "tong4 sik6, m4 goi1 · Eat in, please.",
+      "gloss": "堂食 tong4 sik6：低降-低平",
+      "lang": "yue-HK",
+      "tags": [
+        "tue03y",
+        "cafe",
+        "recap04y"
+      ]
+    },
+    {
+      "id": "yue-0042",
+      "front": "可唔可以加多個蛋撻？",
+      "back": "ho2 m4 ho2 ji5 gaa1 do1 go3 daan6 taat1 · Can I add one more egg tart?",
+      "gloss": "蛋撻 daan6 taat1",
+      "lang": "yue-HK",
+      "tags": [
+        "tue03y",
+        "cafe",
+        "recap04y"
+      ]
+    },
+    {
+      "id": "yue-0043",
+      "front": "埋單，唔該。",
+      "back": "maai4 daan1, m4 goi1 · The bill, please.",
+      "gloss": "埋單 maai4 daan1 = 买单",
+      "lang": "yue-HK",
+      "tags": [
+        "tue03y",
+        "cafe",
+        "recap04y"
+      ]
+    },
+    {
+      "id": "yue-0044",
+      "front": "我好期待同你哋合作。",
+      "back": "ngo5 hou2 kei4 doi6 tung4 nei5 dei6 hap6 zok3 · I look forward to working with you.",
+      "gloss": "合作 hap6 zok3：低-中 · 期待 kei4 doi6",
+      "lang": "yue-HK",
+      "tags": [
+        "tue03y",
+        "interview",
+        "recap04y",
+        "recycle05y"
+      ]
+    },
+    {
+      "id": "yue-0045",
+      "front": "我喺港大做過老齡化友善城市嘅研究。",
+      "back": "ngo5 hai2 Gong2 Daai6 zou6 gwo3 lou5 ling4 faa3 jau5 sin6 sing4 si5 ge3 jin4 gau3 · I did ageing-friendly city research at HKU.",
+      "gloss": "研究 jin4 gau3：低升-高平 · 老齡化 lou5 ling4 faa3",
+      "lang": "yue-HK",
+      "tags": [
+        "wed04y",
+        "interview",
+        "intro",
+        "recycle05y"
+      ]
+    },
+    {
+      "id": "yue-0046",
+      "front": "我嘅強項係數據分析同解決問題。",
+      "back": "ngo5 ge3 koeng4 hong6 hai6 sou3 geoi3 fan1 sik1 tung4 gaai2 kyut3 man6 tai4 · My strengths are data analysis and problem-solving.",
+      "gloss": "強項 koeng4 hong6：低升-低降 · 解決 gaai2 kyut3",
+      "lang": "yue-HK",
+      "tags": [
+        "wed04y",
+        "interview",
+        "intro"
+      ]
+    },
+    {
+      "id": "yue-0047",
+      "front": "有，我想問吓團隊而家最重要嘅研究課題係咩。",
+      "back": "jau5, ngo5 soeng2 man6 haa5 tyun4 deoi6 ji4 gaa1 zeoi3 zung6 jiu3 ge3 jin4 gau3 fo1 tai4 hai6 me1 · Yes — I'd like to ask what the team's most important research topic is right now.",
+      "gloss": "Reply to 有冇問題問我哋 · 課題 fo1 tai4：高平-低升",
+      "lang": "yue-HK",
+      "tags": [
+        "wed04y",
+        "interview",
+        "recycle05y"
+      ]
+    },
+    {
+      "id": "yue-0048",
+      "front": "多謝你哋今日嘅時間，我好期待有機會加入。",
+      "back": "do1 ze6 nei5 dei6 gam1 jat6 ge3 si4 gaan3, ngo5 hou2 kei4 doi6 jau5 gei1 wui6 gaa1 jap6 · Thank you for your time today; I look forward to a chance to join.",
+      "gloss": "時間 si4 gaan3（時 = tone 4）· 加入 gaa1 jap6",
+      "lang": "yue-HK",
+      "tags": [
+        "wed04y",
+        "interview",
+        "intro",
+        "recycle05y"
+      ]
+    },
+    {
+      "id": "yue-0049",
+      "front": "走冰，少甜，唔該。",
+      "back": "zau2 bing1, siu2 tim4, m4 goi1 · No ice, less sugar, please.",
+      "gloss": "咖啡收尾点单：冰/甜口味。",
+      "lang": "yue-HK",
+      "tags": [
+        "thu05y",
+        "cafe"
+      ]
+    },
+    {
+      "id": "yue-0050",
+      "front": "唔該，打包。",
+      "back": "m4 goi1, daa2 baau1 · Takeaway, please. / Pack it to go, please.",
+      "gloss": "堂食对面：打包离开。",
+      "lang": "yue-HK",
+      "tags": [
+        "thu05y",
+        "cafe"
+      ]
+    },
+    {
+      "id": "yue-0051",
+      "front": "請問而家幾點？我冇時間。",
+      "back": "cing2 man6 ji4 gaa1 gei2 dim2? ngo5 mou5 si4 gaan3 · Excuse me, what time is it? I don't have time.",
+      "gloss": "時間 si4 gaan3（時=si4，勿说 si3）。",
+      "lang": "yue-HK",
+      "tags": [
+        "thu05y",
+        "cafe",
+        "tones"
+      ]
+    },
+    {
+      "id": "yue-0052",
+      "front": "合作",
+      "back": "hap6 zok3 · cooperate / collaboration (作 = zok3, same as 工作)",
+      "gloss": "Wed B 错点：合作 hap6 zok3，勿混声调。",
+      "lang": "yue-HK",
+      "tags": [
+        "fri06y",
+        "tones",
+        "interview"
+      ]
+    },
+    {
+      "id": "yue-0053",
+      "front": "時間",
+      "back": "si4 gaan3 · time (時 = si4 low falling — not si3, not si6)",
+      "gloss": "時間 si4 gaan3；對比 試 si3 / 事 si6。",
+      "lang": "yue-HK",
+      "tags": [
+        "fri06y",
+        "tones"
+      ]
+    },
+    {
+      "id": "yue-0054",
+      "front": "多謝你嘅時間，希望有機會再合作。",
+      "back": "do1 ze6 nei5 ge3 si4 gaan3, hei1 mong6 jau5 gei1 wui6 zoi3 hap6 zok3 · Thank you for your time; I hope we get to work together again.",
+      "gloss": "收尾句：時間 si4 gaan3 + 合作 hap6 zok3。",
+      "lang": "yue-HK",
+      "tags": [
+        "fri06y",
+        "interview",
+        "closing",
+        "tones"
+      ]
+    },
+    {
+      "id": "yue-0055",
+      "front": "唔該，有冇位呀？",
+      "back": "m4 goi1, jau5 mou5 wai2 aa3 · Excuse me, is there a seat?",
+      "gloss": "位本调 wai6，这里变调成 wai2。有冇 = have or not.",
+      "lang": "yue-HK",
+      "tags": [
+        "sat07",
+        "cafe",
+        "recap11y"
+      ]
+    },
+    {
+      "id": "yue-0056",
+      "front": "唔該，要熱嘅。",
+      "back": "m4 goi1, jiu3 jit6 ge3 · The hot one, please.",
+      "gloss": "熱 jit6（入声）。对比 凍 dung3。",
+      "lang": "yue-HK",
+      "tags": [
+        "sat07",
+        "cafe",
+        "recap11y"
+      ]
+    },
+    {
+      "id": "yue-0057",
+      "front": "唔該，要紙巾。",
+      "back": "m4 goi1, jiu3 zi2 gan1 · A napkin / tissue, please.",
+      "gloss": "紙巾 zi2 gan1。咖啡馆常用短句。",
+      "lang": "yue-HK",
+      "tags": [
+        "sat07",
+        "cafe",
+        "recap11y",
+        "hard12y",
+        "recap13y",
+        "sat14y"
+      ]
+    },
+    {
+      "id": "yue-0058",
+      "front": "我嚟面試，請多多指教。",
+      "back": "ngo5 lai4 min6 si3, cing2 do1 do1 zi2 gaau3 · I'm here for the interview, please guide me.",
+      "gloss": "面試 si3；事 si6 对比。",
+      "lang": "yue-HK",
+      "tags": [
+        "tue10y",
+        "interview",
+        "hard11y",
+        "hard12y",
+        "recap13y",
+        "sat14y"
+      ]
+    },
+    {
+      "id": "yue-0059",
+      "front": "多謝你哋俾機會我。",
+      "back": "do1 ze6 nei5 dei6 bei2 gei1 wui6 ngo5 · Thanks for giving me the chance.",
+      "gloss": "機會 gei1 wui6。",
+      "lang": "yue-HK",
+      "tags": [
+        "tue10y",
+        "interview",
+        "hard11y",
+        "hard12y",
+        "recap13y",
+        "sat14y"
+      ]
+    },
+    {
+      "id": "yue-0060",
+      "front": "我可以再講一次嗎？",
+      "back": "ngo5 ho2 ji5 zoi3 gong2 jat1 ci3 maa3 · Could I say that again?",
+      "gloss": "面试里重说一遍很有用。",
+      "lang": "yue-HK",
+      "tags": [
+        "tue10y",
+        "interview",
+        "hard11y",
+        "hard12y",
+        "recap13y",
+        "sat14y"
+      ]
+    },
+    {
+      "id": "yue-0061",
+      "front": "期待收到你哋嘅消息。",
+      "back": "kei4 doi6 sau1 dou2 nei5 dei6 ge3 siu1 sik1 · Looking forward to hearing from you.",
+      "gloss": "消息 siu1 sik1。",
+      "lang": "yue-HK",
+      "tags": [
+        "tue10y",
+        "interview",
+        "hard11y",
+        "hard12y",
+        "recap13y",
+        "sat14y"
+      ]
+    },
+    {
+      "id": "yue-0062",
+      "front": "我可以再講一次嗎？",
+      "back": "ngo5 ho2 ji5 zoi3 gong2 jat1 ci3 maa3 · Can I say that again?",
+      "gloss": "再 zoi3 = 再一次; 嗎 maa3 句尾助词。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed11y",
+        "interview",
+        "hard12y",
+        "recap13y",
+        "sat14y"
+      ]
+    },
+    {
+      "id": "yue-0063",
+      "front": "呢個問題好好，等我諗一諗。",
+      "back": "ni1 go3 man6 tai4 hou2 hou2, dang2 ngo5 nam2 jat1 nam2 · Good question, let me think for a moment.",
+      "gloss": "問題 man6 tai4; 諗 nam2 = 想。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed11y",
+        "interview"
+      ]
+    },
+    {
+      "id": "yue-0064",
+      "front": "我嘅強項係分析數據。",
+      "back": "ngo5 ge3 koeng4 hong6 hai6 fan1 sik1 sou3 geoi3 · My strength is analysing data.",
+      "gloss": "強項 koeng4 hong6 = 强项; 係 hai6 = 是。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed11y",
+        "interview"
+      ]
+    },
+    {
+      "id": "yue-0065",
+      "front": "多謝你哋俾機會我。",
+      "back": "do1 ze6 nei5 dei6 bei2 gei1 wui6 ngo5 · Thank you for giving me the chance.",
+      "gloss": "俾 bei2 = 给; 機會 gei1 wui6。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed11y",
+        "interview"
+      ]
+    },
+    {
+      "id": "yue-0066",
+      "front": "我下個禮拜開始返工。",
+      "back": "ngo5 haa6 go3 lai5 baai3 hoi1 ci2 faan1 gung1 · I start work next week.",
+      "gloss": "返工 faan1 gung1 = 上班; 禮拜 lai5 baai3 = 星期。",
+      "lang": "yue-HK",
+      "tags": [
+        "thu12y",
+        "interview",
+        "sat14ry"
+      ]
+    },
+    {
+      "id": "yue-0067",
+      "front": "可唔可以講慢少少？",
+      "back": "ho2 m4 ho2 ji5 gong2 maan6 siu2 siu2 · Could you speak a bit more slowly?",
+      "gloss": "慢 maan6; 少少 siu2 siu2 = 一点点。",
+      "lang": "yue-HK",
+      "tags": [
+        "thu12y",
+        "interview",
+        "sat14ry"
+      ]
+    },
+    {
+      "id": "yue-0068",
+      "front": "我會盡力做好。",
+      "back": "ngo5 wui5 zeon6 lik6 zou6 hou2 · I'll do my best.",
+      "gloss": "盡力 zeon6 lik6 = 尽力; 做好 zou6 hou2。",
+      "lang": "yue-HK",
+      "tags": [
+        "thu12y",
+        "interview",
+        "sat14ry"
+      ]
+    },
+    {
+      "id": "yue-0069",
+      "front": "我係新嚟嘅。",
+      "back": "ngo5 hai6 san1 lai4 ge3 · I'm new here.",
+      "gloss": "新嚟 san1 lai4 = newly arrived / 新来的。第一日打招呼。",
+      "lang": "yue-HK",
+      "tags": [
+        "fri13y",
+        "workplace",
+        "sat14ry",
+        "recap18y"
+      ]
+    },
+    {
+      "id": "yue-0070",
+      "front": "唔好意思，我聽唔清楚。",
+      "back": "m4 hou2 ji3 si3, ngo5 teng1 m4 cing1 co2 · Sorry, I didn't catch that.",
+      "gloss": "聽唔清楚 teng1 m4 cing1 co2 = didn't hear clearly. 听不清时用。",
+      "lang": "yue-HK",
+      "tags": [
+        "fri13y",
+        "workplace",
+        "sat14ry",
+        "recap18y"
+      ]
+    },
+    {
+      "id": "yue-0071",
+      "front": "有冇嘢我可以幫手？",
+      "back": "jau5 mou5 je5 ngo5 ho2 ji5 bong1 sau2 · Is there anything I can help with?",
+      "gloss": "有冇嘢 jau5 mou5 je5 = is there anything; 幫手 bong1 sau2 = help. 主动帮忙。",
+      "lang": "yue-HK",
+      "tags": [
+        "fri13y",
+        "workplace",
+        "sat14ry",
+        "recap18y"
+      ]
+    },
+    {
+      "id": "yue-0072",
+      "front": "你而家方便嗎？",
+      "back": "nei5 ji4 gaa1 fong1 bin6 maa3 · Are you free now?",
+      "gloss": "而家 ji4 gaa1 = now; 方便 fong1 bin6 = free / convenient. 问对方现在方不方便。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed18y",
+        "workplace",
+        "sat21ry"
+      ]
+    },
+    {
+      "id": "yue-0073",
+      "front": "我傳咗俾你啦。",
+      "back": "ngo5 cyun4 zo2 bei2 nei5 laa1 · I've sent it over to you.",
+      "gloss": "傳咗 cyun4 zo2 = have sent / forwarded; 俾 bei2 = to. 已经发给你了。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed18y",
+        "workplace",
+        "sat21y",
+        "hard25y",
+        "sat28y",
+        "hard02y"
+      ]
+    },
+    {
+      "id": "yue-0074",
+      "front": "唔該晒，幫咗大忙。",
+      "back": "m4 goi1 saai3, bong1 zo2 daai6 mong4 · Thanks so much, that was a big help.",
+      "gloss": "唔該晒 m4 goi1 saai3 = thanks a lot; 幫咗大忙 bong1 zo2 daai6 mong4 = helped a lot. 感谢帮忙。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed18y",
+        "workplace",
+        "sat21ry"
+      ]
+    },
+    {
+      "id": "yue-0075",
+      "front": "遲啲再覆你。",
+      "back": "ci4 di1 zoi3 fuk1 nei5 · I'll get back to you later.",
+      "gloss": "遲啲 ci4 di1 = later; 覆 fuk1 = reply. 稍后再回复你。",
+      "lang": "yue-HK",
+      "tags": [
+        "sat21new",
+        "workplace",
+        "recap25y",
+        "sat28ry",
+        "recap02y"
+      ]
+    },
+    {
+      "id": "yue-0076",
+      "front": "等我睇清楚先。",
+      "back": "dang2 ngo5 tai2 cing1 co2 sin1 · Let me check it carefully first.",
+      "gloss": "睇清楚 tai2 cing1 co2 = look over carefully; 先 sin1 = first. 让我先看清楚。",
+      "lang": "yue-HK",
+      "tags": [
+        "sat21new",
+        "workplace",
+        "recap25y",
+        "sat28ry",
+        "recap02y"
+      ]
+    },
+    {
+      "id": "yue-0077",
+      "front": "可唔可以一齊對吓？",
+      "back": "ho2 m4 ho2 ji5 jat1 cai4 deoi3 haa5 · Can we check this together?",
+      "gloss": "一齊 jat1 cai4 = together; 對吓 deoi3 haa5 = check / go over. 可不可以一起对一下？",
+      "lang": "yue-HK",
+      "tags": [
+        "sat21new",
+        "workplace",
+        "recap25y",
+        "sat28ry",
+        "recap02y"
+      ]
+    },
+    {
+      "id": "yue-0078",
+      "front": "我同你確認吓。",
+      "back": "ngo5 tung4 nei5 kok3 jing6 haa5 · I'll confirm with you.",
+      "gloss": "確認 kok3 jing6 = confirm; 吓 haa5 softens it. 我跟你确认一下。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed25y",
+        "workplace",
+        "sat28ry",
+        "recap02y"
+      ]
+    },
+    {
+      "id": "yue-0079",
+      "front": "我今日搞掂佢。",
+      "back": "ngo5 gam1 jat6 gaau2 dim6 keoi5 · I'll get it done today.",
+      "gloss": "搞掂 gaau2 dim6 = get it sorted; 佢 keoi5 = it/him/her. 我今天搞定它。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed25y",
+        "workplace",
+        "sat28ry",
+        "recap02y"
+      ]
+    },
+    {
+      "id": "yue-0080",
+      "front": "有咩問題隨時搵我。",
+      "back": "jau5 me1 man6 tai4 ceoi4 si4 wan2 ngo5 · Find me anytime if there is any problem.",
+      "gloss": "隨時 ceoi4 si4 = anytime; 搵 wan2 = look for. 有问题随时找我。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed25y",
+        "workplace",
+        "sat28ry",
+        "recap02y"
+      ]
+    },
+    {
+      "id": "yue-0081",
+      "front": "你收到未呀？",
+      "back": "nei5 sau1 dou2 mei6 aa3 · Have you received it yet?",
+      "gloss": "收到 sau1 dou2 = have received; 未 mei6 = not yet; 呀 aa3 softens the question. 你收到了没有？",
+      "lang": "yue-HK",
+      "tags": [
+        "wed02y",
+        "workplace"
+      ]
+    },
+    {
+      "id": "yue-0082",
+      "front": "可唔可以遲啲再傾？",
+      "back": "ho2 m4 ho2 ji5 ci4 di1 zoi3 king1 · Can we talk later?",
+      "gloss": "遲啲 ci4 di1 = later; 傾 king1 = chat / talk. A request, not a promise to reply. 可不可以晚点再聊？",
+      "lang": "yue-HK",
+      "tags": [
+        "wed02y",
+        "workplace"
+      ]
+    },
+    {
+      "id": "yue-0083",
+      "front": "我開緊會。",
+      "back": "ngo5 hoi1 gan2 wui2 · I'm in a meeting.",
+      "gloss": "開緊 hoi1 gan2 = in the middle of (a meeting); 會 wui2 is the changed tone in 開會. 我正在开会。",
+      "lang": "yue-HK",
+      "tags": [
+        "wed02y",
+        "workplace"
+      ]
+    }
+  ]
 }
