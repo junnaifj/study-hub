@@ -1,13 +1,13 @@
 {
   "schema": "studyhub.today.v1",
   "date": "2026-12-02",
-  "slot": "morning",
+  "slot": "evening",
   "tracks": [
-    "english"
+    "cantonese"
   ],
   "minutes": 20,
-  "new_cards_limit": 0,
-  "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3, then BBC 6 Minute English “Is Gen Z getting less intelligent?” (~6 min; ep-261126, unused; the planned “Making cities feel quieter” ep-260521 was already used on 5 Nov). Notice the elephant in the room / disruption / blanket ban. Hard-first recall in two sets of 4 (en-0055, 0057, 0059, 0060 then 0062, 0186, 0192, 0194): say each aloud before flipping, then a from-memory run-through. Recap en-0185, 0189, 0191, 0193 (Good on Mon; Tue did not confirm them). No new STAR cards; no new cards until Hard shrinks. Then a 30–60 sec plain explanation: why deep reading still matters at work, or one way to avoid aimless scrolling when you need to focus (point → reason → example). 5-Q quiz if time. 加油！",
+  "new_cards_limit": 3,
+  "note": "Wednesday B, Cantonese speaking（粤语口语）, light. 事 si6 ×3 first. Hard-first: 我傳咗俾你啦. Recap Saturday/Wed lines (遲啲再覆你 etc.; Saturday results still pending), then 3 new workplace lines to shadow, a short exchange with the Hard line, 5-Q quiz if time, end with Hard. 加油！",
   "tasks": [
     {
       "id": "t0",
@@ -18,51 +18,60 @@
     },
     {
       "id": "t1",
-      "type": "link",
-      "title": "BBC 6 Minute English: “Is Gen Z getting less intelligent?” (listen ~6 min; notice the elephant in the room / disruption / blanket ban)",
-      "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261126",
-      "minutes": 6
+      "type": "cards",
+      "deck": "cantonese",
+      "tags": [
+        "hard02y"
+      ]
     },
     {
       "id": "t2",
       "type": "cards",
-      "deck": "english",
+      "deck": "cantonese",
       "tags": [
-        "wed02a"
+        "recap02y"
       ]
     },
     {
       "id": "t3",
       "type": "cards",
-      "deck": "english",
+      "deck": "cantonese",
       "tags": [
-        "wed02b"
+        "wed02y"
       ]
     },
     {
       "id": "t4",
-      "type": "speaking",
-      "prompt": "From memory: run through both Hard sets again. For the initiative line, say it in 3 beats (point / reason / example). For the words, say the word and its meaning. No peeking first, then check the script.",
-      "seconds": 90,
-      "script": "I derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nThen I mapped where older residents were active compared with MTR stations.\nI noticed a clear pattern: most activity happened within two to three MTR stations.\n\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer.\n\nfrazzled — tired, nervous or anxious because you have to do too many things at the same time\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development"
-    },
-    {
-      "id": "t5",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "recapwed02"
+      "type": "reading",
+      "title": "Read / shadow the 3 new workplace lines, then the short exchange (Hub Play may be silent — use the mp3: audio/cantonese/wed02_yue_lines.mp3)",
+      "lang": "yue-HK",
+      "lines": [
+        {
+          "text": "你收到未呀？",
+          "gloss": "nei5 sau1 dou2 mei6 aa3",
+          "translation": "Have you received it yet? · 你收到了没有？"
+        },
+        {
+          "text": "可唔可以遲啲再傾？",
+          "gloss": "ho2 m4 ho2 ji5 ci4 di1 zoi3 king1",
+          "translation": "Can we talk later? · 可不可以晚点再聊？"
+        },
+        {
+          "text": "我開緊會。",
+          "gloss": "ngo5 hoi1 gan2 wui2",
+          "translation": "I'm in a meeting. · 我正在开会。"
+        }
       ]
     },
     {
-      "id": "t6",
+      "id": "t5",
       "type": "speaking",
-      "prompt": "Workplace output, 30–60 sec: why deep reading still matters at work, or one way to avoid aimless scrolling when you need to focus. Point → reason → example. Say it aloud before opening the script.",
-      "seconds": 60,
-      "script": "Point: Deep reading still matters at work, even when everything arrives on a screen.\nReason: Skimming is easy, but it is also easy to miss the point in a long brief or a process.\nExample: If I need to reply, I read it once without scrolling away, then I check back in one line."
+      "prompt": "Shadow the 3 new lines ×3 (audio: audio/cantonese/wed02_yue_lines.mp3; Hub Play may be silent), then say them without the script. Then a short exchange with the Hard line: you have sent it, and you ask if they got it; they ask to talk later because they are in a meeting.",
+      "seconds": 120,
+      "script": "你收到未呀？ nei5 sau1 dou2 mei6 aa3\n可唔可以遲啲再傾？ ho2 m4 ho2 ji5 ci4 di1 zoi3 king1\n我開緊會。 ngo5 hoi1 gan2 wui2\n\nExchange:\n我傳咗俾你啦。你收到未呀？\n可唔可以遲啲再傾？我開緊會。"
     },
     {
-      "id": "t7",
+      "id": "t6",
       "type": "quiz",
       "questions": [
         {
@@ -80,51 +89,59 @@
         {
           "id": "q2",
           "type": "mc",
-          "q": "BBC: how many 15-year-olds around the world take the PISA test?",
+          "q": "我傳咗俾你啦 means…",
           "options": [
-            "250,000",
-            "500,000",
-            "750,000"
+            "Please take a look.",
+            "I've sent it over to you.",
+            "Are you free now?"
           ],
-          "answer": 2,
-          "explain": "The answer in the episode is c) 750,000. Georgie guessed 500,000."
+          "answer": 1,
+          "explain": "傳咗 cyun4 zo2 = have sent. 已经发给你了。"
         },
         {
           "id": "q3",
           "type": "mc",
-          "q": "BBC: “the elephant in the room” means…",
+          "q": "遲啲再覆你 means…",
           "options": [
-            "a small problem that only you have noticed",
-            "something obvious that nobody is talking about",
-            "a blanket ban on all discussion"
+            "I'll get back to you later.",
+            "Can we talk later?",
+            "Have you received it yet?"
           ],
-          "answer": 1,
-          "explain": "the elephant in the room = 大家都看得出、却没人提的事。In the episode, technology is the elephant in the room."
+          "answer": 0,
+          "explain": "覆 fuk1 = reply — a promise to get back. 可唔可以遲啲再傾？ is a request to talk later, not a promise to reply."
         },
         {
           "id": "q4",
           "type": "mc",
-          "q": "A “blanket ban” is…",
+          "q": "你收到未呀？ means…",
           "options": [
-            "a short pause before you start a task",
-            "a rule that stops something completely, with no exceptions",
-            "a polite way to disagree in a meeting"
+            "I've sent it over to you.",
+            "Have you received it yet?",
+            "Find me anytime."
           ],
           "answer": 1,
-          "explain": "blanket ban = 一刀切的禁止，没有例外。disruption is an interruption; a polite disagreement is different."
+          "explain": "收到 sau1 dou2 = have received; 未 = not yet. 你收到了没有？"
         },
         {
           "id": "q5",
           "type": "mc",
-          "q": "Best order for your 30–60 sec explanation?",
+          "q": "我開緊會 means…",
           "options": [
-            "Example → Reason → Point",
-            "Point → Reason → Example",
-            "Reason → Point"
+            "I'll get it done today.",
+            "I'll confirm with you.",
+            "I'm in a meeting."
           ],
-          "answer": 1,
-          "explain": "先说重点，再讲原因，最后举例。"
+          "answer": 2,
+          "explain": "開緊會 hoi1 gan2 wui2 = in the middle of a meeting. 我正在开会。"
         }
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "cards",
+      "deck": "cantonese",
+      "tags": [
+        "hard02y"
       ]
     }
   ]
