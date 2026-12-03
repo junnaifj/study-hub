@@ -1,13 +1,13 @@
 {
   "schema": "studyhub.today.v1",
   "date": "2026-12-03",
-  "slot": "morning",
+  "slot": "evening",
   "tracks": [
-    "english"
+    "japanese"
   ],
   "minutes": 20,
   "new_cards_limit": 0,
-  "note": "Thursday A, workplace English（职场英语）: 事 si6 ×3. No BBC (Thu). Read a two-line mid-week check-in once, then Hard-first recall in two sets of 4 (en-0055, 0057, 0059, 0060 then 0062, 0186, 0192, 0194): say each aloud before flipping, then a from-memory run-through. Recap en-0185, 0189, 0191, 0193 (Good on Mon; Tue did not confirm; Wed AM pending). No new STAR cards; no new cards until Hard shrinks. Then one 30–60 sec Thursday standup: yesterday / today / any blocker (point → reason → example). 5-Q quiz if time. 加油！",
+  "note": "Thursday B, Japanese light maintenance（日语轻维护）. Hard-first after 事 si6 ×3: ぎ げ やま よる ひがし (still Hard as of Fri 27; Monday B not logged) — say each aloud before flipping. Then the second Hard set ざ ず ぞ かぜ. Recap かぎ じ ぜ じかん あじ (Good on Fri 27). No new cards; だ行 still waits. 5-Q quiz, then the first Hard set again. 先难后新，加油！",
   "tasks": [
     {
       "id": "t0",
@@ -18,124 +18,134 @@
     },
     {
       "id": "t1",
-      "type": "reading",
-      "title": "Read this two-line mid-week check-in once (notice the shape: yesterday / today / when you will update). Then go on to the cards.",
-      "lang": "en-GB",
-      "lines": [
-        {
-          "text": "Just a quick mid-week check-in.",
-          "gloss": "周中进度说明",
-          "translation": "A short update in the middle of the week."
-        },
-        {
-          "text": "Yesterday I finished the first part of the task, and today I'll complete the rest and send a short update this afternoon.",
-          "gloss": "昨天做完第一部分；今天收尾，下午给一个短更新",
-          "translation": "Yesterday → today → when you will share the update."
-        }
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "thu03j"
       ]
     },
     {
       "id": "t2",
       "type": "cards",
-      "deck": "english",
+      "deck": "japanese",
       "tags": [
-        "thu03a"
+        "thu03jb"
       ]
     },
     {
       "id": "t3",
       "type": "cards",
-      "deck": "english",
+      "deck": "japanese",
       "tags": [
-        "thu03b"
+        "recapthu03j"
       ]
     },
     {
       "id": "t4",
-      "type": "speaking",
-      "prompt": "From memory: run through both Hard sets again. For the initiative line, say it in 3 beats (point / reason / example). For the words, say the word and its meaning. No peeking first, then check the script.",
-      "seconds": 90,
-      "script": "I derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nThen I mapped where older residents were active compared with MTR stations.\nI noticed a clear pattern: most activity happened within two to three MTR stations.\n\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer.\n\nfrazzled — tired, nervous or anxious because you have too many things at once\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development"
-    },
-    {
-      "id": "t5",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "recapthu03"
+      "type": "reading",
+      "title": "Read without romaji first (only kana you know)",
+      "lang": "ja-JP",
+      "lines": [
+        {
+          "text": "かぎ",
+          "gloss": "kagi",
+          "translation": "key · 钥匙"
+        },
+        {
+          "text": "ひがし",
+          "gloss": "higashi",
+          "translation": "east · 东"
+        },
+        {
+          "text": "よる の やま",
+          "gloss": "yoru no yama",
+          "translation": "the mountain at night · 夜晚的山"
+        },
+        {
+          "text": "かぜ が つよい",
+          "gloss": "kaze ga tsuyoi",
+          "translation": "the wind is strong · 风很大"
+        },
+        {
+          "text": "じかん が ない",
+          "gloss": "jikan ga nai",
+          "translation": "there's no time · 没有时间"
+        }
       ]
     },
     {
-      "id": "t6",
+      "id": "t5",
       "type": "speaking",
-      "prompt": "Workplace output, 30–60 sec: Thursday standup. Cover yesterday / today / any blocker. Point → reason → example. Say it aloud before opening the script.",
-      "seconds": 60,
-      "script": "Point: Here's my Thursday update: yesterday I closed the item I had started, and today I'll finish the follow-up.\nReason: I want you to know where things stand mid-week, and to flag any blocker early.\nExample: I don't have a blocker right now. If I need a bit of context or access, I'll ask this morning rather than wait."
+      "prompt": "Write the first Hard set once each, saying each aloud (~2 min): ぎ げ やま よる ひがし. Then the second Hard set: ざ ず ぞ かぜ. Then read the 5 lines twice, slow then normal speed. Watch the two dots on ぎ げ ざ ず ぞ. If you say one line as a sentence, give the point first (what it means), then the kana.",
+      "seconds": 180,
+      "script": "ぎ gi · げ ge · やま yama · よる yoru · ひがし higashi\nざ za · ず zu · ぞ zo · かぜ kaze\nかぎ (kagi)\nひがし (higashi)\nよる の やま (yoru no yama)\nかぜ が つよい (kaze ga tsuyoi)\nじかん が ない (jikan ga nai)"
     },
     {
-      "id": "t7",
+      "id": "t6",
       "type": "quiz",
       "questions": [
         {
           "id": "q1",
           "type": "mc",
-          "q": "Which tone is 事 si6?",
+          "q": "Which one is gi?",
           "options": [
-            "Mid level (3)",
-            "Low flat (6)",
-            "Falling (4)"
+            "き",
+            "ぎ",
+            "げ"
           ],
           "answer": 1,
-          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+          "explain": "ぎ = き plus two dots (dakuten). げ is ge."
         },
         {
           "id": "q2",
           "type": "mc",
-          "q": "A Thursday standup should cover…",
+          "q": "やま means…",
           "options": [
-            "yesterday, today, and any blocker",
-            "only your weekend plans in detail",
-            "a full recap of last month"
+            "night 夜",
+            "mountain 山",
+            "wind 风"
           ],
-          "answer": 0,
-          "explain": "昨天 / 今天 / 卡住的地方。Keep it short."
+          "answer": 1,
+          "explain": "やま yama = mountain 山. よる is night; かぜ is wind."
         },
         {
           "id": "q3",
-          "type": "mc",
-          "q": "Best order for the standup?",
-          "options": [
-            "Example → Reason → Point",
-            "Point → Reason → Example",
-            "Reason → Point"
+          "type": "typed",
+          "q": "Write east (higashi) in hiragana.",
+          "answer": [
+            "ひがし"
           ],
-          "answer": 1,
-          "explain": "先说重点，再讲原因，最后举例。"
+          "explain": "ひ hi + が ga + し shi = ひがし. Watch the two dots on が."
         },
         {
           "id": "q4",
           "type": "mc",
-          "q": "“I took the initiative to…” means…",
+          "q": "Which one is za?",
           "options": [
-            "someone asked you to do it first",
-            "you did it without being asked",
-            "you waited until the end of the week"
+            "さ",
+            "ざ",
+            "ぞ"
           ],
           "answer": 1,
-          "explain": "took the initiative to + verb = 主动做，没有等人安排。"
+          "explain": "ざ = さ plus two dots. ぞ is zo."
         },
         {
           "id": "q5",
-          "type": "mc",
-          "q": "A mid-week check-in is mainly for…",
-          "options": [
-            "listing every task you have ever done",
-            "a short update on where things stand, before the week ends",
-            "saving all questions until Friday"
+          "type": "typed",
+          "q": "Write time (jikan) in hiragana.",
+          "answer": [
+            "じかん"
           ],
-          "answer": 1,
-          "explain": "周中简短说明进度，让别人知道事情进展到哪，卡住的地方早点说。"
+          "explain": "じ ji + か ka + ん n = じかん. じ is し plus two dots."
         }
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "thu03j"
       ]
     }
   ]
