@@ -657,7 +657,7 @@
     },
     {
       "id": "en-0055",
-      "front": "Say the formal line: you get findings from street-level imagery. Cues: derive / insights",
+      "front": "Say the formal line: you get findings from street-level imagery. Cue: derive",
       "back": "I derive insights from street-level imagery. derive = get from (formal)",
       "gloss": "从…中得出洞见",
       "lang": "en-GB",
@@ -667,7 +667,8 @@
         "recap29",
         "recap30",
         "hard01a",
-        "wed02a"
+        "wed02a",
+        "thu03a"
       ]
     },
     {
@@ -685,7 +686,7 @@
     },
     {
       "id": "en-0057",
-      "front": "How would you describe yourself? Cues: I'd describe… / d______-oriented / c______",
+      "front": "How would you describe yourself? Cue: describe",
       "back": "I'd describe myself as detail-oriented and curious. Then PROVE it with one example.",
       "gloss": "我会形容自己是… (后面要有例子)",
       "lang": "en-GB",
@@ -695,7 +696,8 @@
         "recap29",
         "recap30",
         "hard01a",
-        "wed02a"
+        "wed02a",
+        "thu03a"
       ]
     },
     {
@@ -711,7 +713,7 @@
     },
     {
       "id": "en-0059",
-      "front": "STAR Action, step 2: you compared older residents with MTR stations. Cues: Then I mapped / compared with",
+      "front": "STAR Action, step 2: you compared older residents with MTR stations. Cue: mapped",
       "back": "Then I mapped where older residents were active compared with MTR stations. 'compared with' links two things. Keep the steps in order: First → Then.",
       "gloss": "第二步：画图对比 MTR 站",
       "lang": "en-GB",
@@ -721,12 +723,13 @@
         "recap29",
         "recap30",
         "hard01a",
-        "wed02a"
+        "wed02a",
+        "thu03a"
       ]
     },
     {
       "id": "en-0060",
-      "front": "STAR Action, the insight hook. Cues: noticed / clear pattern / two to three",
+      "front": "STAR Action, the insight hook. Cue: pattern",
       "back": "I noticed a clear pattern: most activity happened within two to three MTR stations. 'I noticed a clear pattern:' + colon + the finding. This is your hook.",
       "gloss": "发现规律",
       "lang": "en-GB",
@@ -736,7 +739,8 @@
         "recap29",
         "recap30",
         "hard01a",
-        "wed02a"
+        "wed02a",
+        "thu03a"
       ]
     },
     {
@@ -754,7 +758,7 @@
     },
     {
       "id": "en-0062",
-      "front": "STAR Action: you raised it without being asked. Cues: took the initiative / flag / narrower buffer",
+      "front": "STAR Action: you raised it without being asked. Cue: initiative",
       "back": "I took the initiative to flag this to the team and suggest a narrower buffer. 'took the initiative to + verb' = did it without being asked.",
       "gloss": "主动提出",
       "lang": "en-GB",
@@ -764,7 +768,8 @@
         "recap29",
         "recap30",
         "hard01b",
-        "wed02b"
+        "wed02b",
+        "thu03b"
       ]
     },
     {
@@ -2604,12 +2609,13 @@
         "sat28a",
         "hard30a",
         "recap01",
-        "recapwed02"
+        "recapwed02",
+        "recapthu03"
       ]
     },
     {
       "id": "en-0186",
-      "front": "Workplace: tired and anxious because you have too many things at once. Cue: fr______",
+      "front": "Workplace: tired and anxious because you have too many things at once.",
       "back": "frazzled — tired, nervous or anxious because you have to do too many things at the same time",
       "gloss": "事情太多，又累又烦躁。忙的时候邮件更容易不礼貌。BBC ep-260702.",
       "lang": "en-GB",
@@ -2630,7 +2636,8 @@
         "sat28a",
         "hard30a",
         "hard01b",
-        "wed02b"
+        "wed02b",
+        "thu03b"
       ]
     },
     {
@@ -2688,7 +2695,8 @@
         "sat28a",
         "hard30a",
         "recap01",
-        "recapwed02"
+        "recapwed02",
+        "recapthu03"
       ]
     },
     {
@@ -2724,7 +2732,8 @@
         "sat28a",
         "hard30b",
         "recap01",
-        "recapwed02"
+        "recapwed02",
+        "recapthu03"
       ]
     },
     {
@@ -2743,7 +2752,8 @@
         "sat28r",
         "recap30",
         "hard01b",
-        "wed02b"
+        "wed02b",
+        "thu03b"
       ]
     },
     {
@@ -2763,7 +2773,8 @@
         "sat28a",
         "hard30b",
         "recap01",
-        "recapwed02"
+        "recapwed02",
+        "recapthu03"
       ]
     },
     {
@@ -2782,7 +2793,8 @@
         "sat28r",
         "recap30",
         "hard01b",
-        "wed02b"
+        "wed02b",
+        "thu03b"
       ]
     }
   ]
