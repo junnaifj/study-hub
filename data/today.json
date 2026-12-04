@@ -1,131 +1,147 @@
 {
-  "schema": "studyhub.today.v1",
-  "date": "2026-12-04",
-  "slot": "morning",
-  "tracks": [
-    "english"
-  ],
-  "minutes": 20,
-  "new_cards_limit": 0,
-  "note": "Friday A, workplace English（职场英语）: 事 si6 ×3, then BBC 6 Minute English “Is ignoring someone ever OK?” (~6 min; ep-261203, unused; URL 200). Notice ghosting / put something down to / stick with you. Hard-first recall in two sets of 4 (en-0055, 0057, 0059, 0060 then 0062, 0186, 0192, 0194): fronts faded to the prompt only; say each aloud before flipping, then a from-memory run-through. Recap en-0185, 0189, 0191, 0193 (Good on Mon; later sessions unconfirmed). No new STAR cards; no new cards until Hard shrinks. Then a 30–60 sec Friday wrap: what you finished this week / what’s first on Monday, or a two-line polite follow-up if a message is still unanswered (point → reason → example). 5-Q quiz if time. 加油！",
-  "tasks": [
+ "schema": "studyhub.today.v1",
+ "date": "2026-12-04",
+ "slot": "evening",
+ "tracks": [
+  "korean"
+ ],
+ "minutes": 20,
+ "new_cards_limit": 0,
+ "note": "Friday B, Korean light maintenance（韩语轻维护）. 事 si6 ×3, then the 4 Hard café cards — say each aloud before flipping: 영수증 주세요, 따뜻한 걸로 주세요, 얼음, 일곱. Recap 다섯 / 다섯 개 주세요 / 여기요 / 여섯. No new cards until Hard shrinks. Then read the café lines, 5-Q quiz, finish on the Hard four. 加油！",
+ "tasks": [
+  {
+   "id": "t0",
+   "type": "speaking",
+   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
+   "seconds": 30,
+   "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
+  },
+  {
+   "id": "t1",
+   "type": "cards",
+   "deck": "korean",
+   "tags": [
+    "hard04k"
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "cards",
+   "deck": "korean",
+   "tags": [
+    "recap04k"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "reading",
+   "title": "Read aloud: café lines (Hangul first, then check the gloss)",
+   "lang": "ko-KR",
+   "lines": [
     {
-      "id": "t0",
-      "type": "speaking",
-      "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
-      "seconds": 30,
-      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
+     "text": "여기요. 따뜻한 걸로 주세요.",
+     "gloss": "yeogiyo. ttatteuthan geollo juseyo.",
+     "translation": "Excuse me. The hot one, please. · 喂，请来热的。"
     },
     {
-      "id": "t1",
-      "type": "link",
-      "title": "BBC 6 Minute English: “Is ignoring someone ever OK?” (listen ~6 min; notice ghosting / put something down to / stick with you)",
-      "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261203",
-      "minutes": 6
+     "text": "얼음 주세요.",
+     "gloss": "eoreum juseyo.",
+     "translation": "Ice, please. · 请加冰。"
     },
     {
-      "id": "t2",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "fri04a"
-      ]
+     "text": "다섯 개 주세요.",
+     "gloss": "daseot gae juseyo.",
+     "translation": "Five, please. · 请给我五个。"
     },
     {
-      "id": "t3",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "fri04b"
-      ]
+     "text": "여섯 개 주세요. 영수증 주세요.",
+     "gloss": "yeoseot gae juseyo. yeongsujeung juseyo.",
+     "translation": "Six, please. The receipt, please. · 请给我六个。请给我收据。"
     },
     {
-      "id": "t4",
-      "type": "speaking",
-      "prompt": "From memory: run through both Hard sets again. For the initiative line, say it in 3 beats (point / reason / example). For the words, say the word and its meaning. No peeking first, then check the script.",
-      "seconds": 90,
-      "script": "I derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nThen I mapped where older residents were active compared with MTR stations.\nI noticed a clear pattern: most activity happened within two to three MTR stations.\n\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer.\n\nfrazzled — tired, nervous or anxious because you have to do too many things at the same time\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development"
-    },
-    {
-      "id": "t5",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "recapfri04"
-      ]
-    },
-    {
-      "id": "t6",
-      "type": "speaking",
-      "prompt": "Workplace output, 30–60 sec: Friday wrap. Cover what you finished this week / what’s first on Monday, or a two-line polite follow-up if a message is still unanswered. Point → reason → example. Say it aloud before opening the script.",
-      "seconds": 60,
-      "script": "Point: Here's my Friday wrap: this week I finished the main items I had started, and Monday I'll begin with the first follow-up.\nReason: I want to close the week clearly, so Monday starts with a next step rather than a loose end.\nExample: If a message is still waiting, I'll send a two-line follow-up today: just checking in on this — no rush. Happy to pick it up on Monday."
-    },
-    {
-      "id": "t7",
-      "type": "quiz",
-      "questions": [
-        {
-          "id": "q1",
-          "type": "mc",
-          "q": "Which tone is 事 si6?",
-          "options": [
-            "Mid level (3)",
-            "Low flat (6)",
-            "Falling (4)"
-          ],
-          "answer": 1,
-          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
-        },
-        {
-          "id": "q2",
-          "type": "mc",
-          "q": "BBC: when is the most common time to be ghosted, according to the survey?",
-          "options": [
-            "before the first date",
-            "after the first one or two dates",
-            "after dating for a couple of months"
-          ],
-          "answer": 0,
-          "explain": "The answer in the episode is a) before the first date. Phil guessed after the first one or two dates; Becca said 25% of people have been ghosted before the first date has even begun."
-        },
-        {
-          "id": "q3",
-          "type": "mc",
-          "q": "BBC: “ghosting” means…",
-          "options": [
-            "replying slowly because you are busy",
-            "ignoring someone without explaining why",
-            "asking someone to talk later"
-          ],
-          "answer": 1,
-          "explain": "ghosting = 不解释就消失、不再回复。At work, if a message is still waiting, send a two-line follow-up instead of going silent."
-        },
-        {
-          "id": "q4",
-          "type": "mc",
-          "q": "BBC: “put something down to” means…",
-          "options": [
-            "to think something is caused or explained by a particular thing",
-            "to write a task on your to-do list",
-            "to react with anger"
-          ],
-          "answer": 0,
-          "explain": "put something down to = 把原因归结为…。To lash out is to react with anger."
-        },
-        {
-          "id": "q5",
-          "type": "mc",
-          "q": "A Friday wrap should cover…",
-          "options": [
-            "only what went wrong this year",
-            "what you finished this week / what’s first on Monday, or a short follow-up if something is still waiting",
-            "a full recap of every meeting you have ever had"
-          ],
-          "answer": 1,
-          "explain": "本周收尾 / 周一第一步。If a message is still unanswered, a two-line follow-up is better than ghosting. Point → reason → example."
-        }
-      ]
+     "text": "일곱 개 주세요.",
+     "gloss": "ilgop gae juseyo.",
+     "translation": "Seven, please. · 请给我七个。"
     }
-  ]
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "speaking",
+   "prompt": "Write ×3 then say the Hard four: 영수증 주세요 · 따뜻한 걸로 주세요 · 얼음 · 일곱. Then read the café lines twice, slow then normal. One breath: Point → Reason → Example on why 일곱 ends in p.",
+   "seconds": 180,
+   "script": "Writing: 영수증 주세요 ×3 · 따뜻한 걸로 주세요 ×3 · 얼음 ×3 · 일곱 ×3.\nLines: 여기요. 따뜻한 걸로 주세요. / 얼음 주세요. / 다섯 개 주세요. / 여섯 개 주세요. 영수증 주세요. / 일곱 개 주세요.\nExplanation: Point: 일곱 ends in a p sound. Reason: ㅂ at the bottom of a block (batchim) is pronounced p, and the ㄱ is hidden. Example: 일곱 = ilgop, like 밥 and 컵."
+  },
+  {
+   "id": "t5",
+   "type": "quiz",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "mc",
+     "q": "Which means 'seven'?",
+     "options": [
+      "일곱",
+      "여섯",
+      "다섯"
+     ],
+     "answer": 0,
+     "explain": "일곱 ilgop = seven 七. 여섯 six, 다섯 five."
+    },
+    {
+     "id": "q2",
+     "type": "mc",
+     "q": "The final sound in 여섯 and 다섯 is…",
+     "options": [
+      "s",
+      "t",
+      "n"
+     ],
+     "answer": 1,
+     "explain": "ㅅ at the bottom of a block sounds like t: 다섯 = daseot, 여섯 = yeoseot. Same rule as 옷 and 셋."
+    },
+    {
+     "id": "q3",
+     "type": "typed",
+     "q": "Write 'the receipt, please' in Hangul.",
+     "answer": [
+      "영수증 주세요"
+     ],
+     "explain": "영수증 주세요 yeongsujeung juseyo = the receipt, please. 请给我收据。"
+    },
+    {
+     "id": "q4",
+     "type": "mc",
+     "q": "따뜻한 걸로 주세요 means…",
+     "options": [
+      "the hot one, please",
+      "ice",
+      "the receipt, please"
+     ],
+     "answer": 0,
+     "explain": "따뜻한 걸로 주세요 = the hot one, please 请来热的. 얼음 is ice."
+    },
+    {
+     "id": "q5",
+     "type": "mc",
+     "q": "여기요 means…",
+     "options": [
+      "five, please",
+      "the receipt, please",
+      "excuse me (to call staff)"
+     ],
+     "answer": 2,
+     "explain": "여기요 = excuse me / over here, to call staff. 다섯 개 주세요 is five, please; 영수증 주세요 is the receipt."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "type": "cards",
+   "deck": "korean",
+   "tags": [
+    "hard04k"
+   ]
+  }
+ ]
 }
