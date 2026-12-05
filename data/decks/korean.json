@@ -1,1624 +1,1632 @@
 {
- "schema": "studyhub.deck.v1",
- "track": "korean",
- "cards": [
-  {
-   "id": "ko-0001",
-   "front": "안녕하세요",
-   "back": "안녕하세요 · hello",
-   "gloss": "annyeonghaseyo · a polite greeting",
-   "lang": "ko-KR",
-   "tags": [
-    "greetings"
-   ]
-  },
-  {
-   "id": "ko-0002",
-   "front": "감사합니다",
-   "back": "감사합니다 · thank you",
-   "gloss": "gamsahamnida · polite thanks",
-   "lang": "ko-KR",
-   "tags": [
-    "greetings"
-   ]
-  },
-  {
-   "id": "ko-0003",
-   "front": "ㅏ",
-   "back": "a (father)",
-   "gloss": "ㅏ a · like \"father\". Vertical line + short arm right.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0004",
-   "front": "ㅗ",
-   "back": "o",
-   "gloss": "ㅗ o · like \"ore\". Short stick up from the bar.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0005",
-   "front": "ㅑ",
-   "back": "ya",
-   "gloss": "ㅑ ya · ㅏ + extra arm = y-sound.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0006",
-   "front": "ㅓ",
-   "back": "eo (uh)",
-   "gloss": "ㅓ eo · like \"uh\" in \"cup\". Arm on the LEFT of the vertical.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0007",
-   "front": "ㅕ",
-   "back": "yeo",
-   "gloss": "ㅕ yeo · ㅓ + extra arm = y-sound.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0008",
-   "front": "ㅛ",
-   "back": "yo",
-   "gloss": "ㅛ yo · ㅗ + extra stick = y-sound.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0009",
-   "front": "ㅜ",
-   "back": "u",
-   "gloss": "ㅜ u · like \"boot\". Stick hangs DOWN from the bar.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0010",
-   "front": "ㅠ",
-   "back": "yu",
-   "gloss": "ㅠ yu · ㅜ + extra stick = y-sound.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0011",
-   "front": "ㅡ",
-   "back": "eu (flat lips)",
-   "gloss": "ㅡ eu · flat lips, no round \"oo\". Just a horizontal bar.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0012",
-   "front": "ㅣ",
-   "back": "i",
-   "gloss": "ㅣ i · like \"see\". One vertical stroke.",
-   "lang": "ko-KR",
-   "tags": [
-    "hangul",
-    "vowels"
-   ]
-  },
-  {
-   "id": "ko-0013",
-   "front": "아",
-   "back": "아 · a",
-   "gloss": "ㅇ is silent here · ㅏ = a",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul"
-   ]
-  },
-  {
-   "id": "ko-0014",
-   "front": "야",
-   "back": "야 · ya",
-   "gloss": "silent ㅇ + ㅑ",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul"
-   ]
-  },
-  {
-   "id": "ko-0015",
-   "front": "어",
-   "back": "어 · eo",
-   "gloss": "silent ㅇ + ㅓ (uh)",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul",
-    "recap27k"
-   ]
-  },
-  {
-   "id": "ko-0016",
-   "front": "여",
-   "back": "여 · yeo",
-   "gloss": "silent ㅇ + ㅕ",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul"
-   ]
-  },
-  {
-   "id": "ko-0017",
-   "front": "오",
-   "back": "오 · o",
-   "gloss": "silent ㅇ + ㅗ",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul"
-   ]
-  },
-  {
-   "id": "ko-0018",
-   "front": "요",
-   "back": "요 · yo",
-   "gloss": "silent ㅇ + ㅛ",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul"
-   ]
-  },
-  {
-   "id": "ko-0019",
-   "front": "우",
-   "back": "우 · u",
-   "gloss": "silent ㅇ + ㅜ",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul"
-   ]
-  },
-  {
-   "id": "ko-0020",
-   "front": "유",
-   "back": "유 · yu",
-   "gloss": "silent ㅇ + ㅠ",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul"
-   ]
-  },
-  {
-   "id": "ko-0021",
-   "front": "으",
-   "back": "으 · eu",
-   "gloss": "silent ㅇ + ㅡ (flat)",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul",
-    "recap27k"
-   ]
-  },
-  {
-   "id": "ko-0022",
-   "front": "이",
-   "back": "이 · i",
-   "gloss": "silent ㅇ + ㅣ",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "syllables",
-    "hangul"
-   ]
-  },
-  {
-   "id": "ko-0023",
-   "front": "ㅏ vs ㅓ",
-   "back": "ㅏ = a (father) · ㅓ = eo (uh)",
-   "gloss": "Arm RIGHT = a; arm LEFT = eo",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "contrast",
-    "hangul",
-    "recap27k"
-   ]
-  },
-  {
-   "id": "ko-0024",
-   "front": "ㅗ vs ㅜ",
-   "back": "ㅗ = o (stick up) · ㅜ = u (stick down)",
-   "gloss": "Up = o; down = u",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "contrast",
-    "hangul",
-    "recap27k"
-   ]
-  },
-  {
-   "id": "ko-0025",
-   "front": "ㅡ vs ㅜ",
-   "back": "ㅡ = eu (flat bar) · ㅜ = u (stick down)",
-   "gloss": "No stick = eu; stick down = u",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "contrast",
-    "hangul",
-    "recap27k"
-   ]
-  },
-  {
-   "id": "ko-0026",
-   "front": "ㅇ placeholder",
-   "back": "ㅇ is silent before a vowel: 아 이 우…",
-   "gloss": "Placeholder so a vowel can stand alone",
-   "lang": "ko-KR",
-   "tags": [
-    "night1",
-    "contrast",
-    "hangul",
-    "recap27k"
-   ]
-  },
-  {
-   "id": "ko-0027",
-   "front": "아이",
-   "back": "아이 · child",
-   "gloss": "ai · child · 孩子",
-   "lang": "ko-KR",
-   "tags": [
-    "recap27k",
-    "words",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0028",
-   "front": "오이",
-   "back": "오이 · cucumber",
-   "gloss": "oi · cucumber · 黄瓜",
-   "lang": "ko-KR",
-   "tags": [
-    "recap27k",
-    "words",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0029",
-   "front": "우유",
-   "back": "우유 · milk",
-   "gloss": "uyu · milk · 牛奶 (Sat card)",
-   "lang": "ko-KR",
-   "tags": [
-    "recap27k",
-    "words",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0030",
-   "front": "이유",
-   "back": "이유 · reason",
-   "gloss": "iyu · reason · 理由",
-   "lang": "ko-KR",
-   "tags": [
-    "recap27k",
-    "words",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0031",
-   "front": "ㄱ",
-   "back": "g / k",
-   "gloss": "giyeok · like a gun-shaped 7; g between vowels, k at start-ish",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "hangul",
-    "consonants",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0032",
-   "front": "ㄴ",
-   "back": "n",
-   "gloss": "nieun · tongue touches behind teeth, shape = tongue",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "hangul",
-    "consonants",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0033",
-   "front": "ㄷ",
-   "back": "d / t",
-   "gloss": "digeut · ㄴ with a lid",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "hangul",
-    "consonants",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0034",
-   "front": "ㄹ",
-   "back": "r / l",
-   "gloss": "rieul · zigzag; r between vowels, l at the end",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "hangul",
-    "consonants",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0035",
-   "front": "ㅁ",
-   "back": "m",
-   "gloss": "mieum · a closed mouth (box)",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "hangul",
-    "consonants",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0036",
-   "front": "ㅂ",
-   "back": "b / p",
-   "gloss": "bieup · a bucket",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "hangul",
-    "consonants",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0037",
-   "front": "ㅅ",
-   "back": "s",
-   "gloss": "siot · a little hat; 시 sounds shi",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "hangul",
-    "consonants",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0038",
-   "front": "ㅈ",
-   "back": "j",
-   "gloss": "jieut · ㅅ with a bar on top",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "hangul",
-    "consonants",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0039",
-   "front": "ㅎ",
-   "back": "h",
-   "gloss": "hieut · a man with a hat",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "hangul",
-    "consonants",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0040",
-   "front": "나무",
-   "back": "나무 · tree",
-   "gloss": "namu · tree · 树",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "words",
-    "recap30k",
-    "sat31"
-   ]
-  },
-  {
-   "id": "ko-0041",
-   "front": "바다",
-   "back": "바다 · sea",
-   "gloss": "bada · sea · 海",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "words",
-    "recap30k",
-    "sat31"
-   ]
-  },
-  {
-   "id": "ko-0042",
-   "front": "모자",
-   "back": "모자 · hat",
-   "gloss": "moja · hat · 帽子 (sounds like Chinese!)",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "words",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0043",
-   "front": "어머니",
-   "back": "어머니 · mother",
-   "gloss": "eomeoni · mother · 母亲",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "words",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0044",
-   "front": "아버지",
-   "back": "아버지 · father",
-   "gloss": "abeoji · father · 父亲",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "words",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0045",
-   "front": "우리",
-   "back": "우리 · we / our",
-   "gloss": "uri · we, our · 我们",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "words",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0046",
-   "front": "하나",
-   "back": "하나 · one",
-   "gloss": "hana · one (native number) · 一",
-   "lang": "ko-KR",
-   "tags": [
-    "tue27k",
-    "words",
-    "recap30k"
-   ]
-  },
-  {
-   "id": "ko-0047",
-   "front": "ㅊ",
-   "back": "ㅊ · ch (aspirated)",
-   "gloss": "ch + puff of air · ㅈ with a hat · 送气 ch",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "letters",
-    "recap03k",
-    "hard13k"
-   ]
-  },
-  {
-   "id": "ko-0048",
-   "front": "ㅋ",
-   "back": "ㅋ · k (aspirated)",
-   "gloss": "k + puff · ㄱ with an extra bar · 送气 k",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "letters",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0049",
-   "front": "ㅌ",
-   "back": "ㅌ · t (aspirated)",
-   "gloss": "t + puff · ㄷ with an extra bar · 送气 t",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "letters",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0050",
-   "front": "ㅍ",
-   "back": "ㅍ · p (aspirated)",
-   "gloss": "p + puff · looks like 立/π · 送气 p",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "letters",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0051",
-   "front": "ㄲ",
-   "back": "ㄲ · kk (tense)",
-   "gloss": "double ㄱ: tight throat, no air · 紧音 kk",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "letters",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0052",
-   "front": "ㄸ",
-   "back": "ㄸ · tt (tense)",
-   "gloss": "double ㄷ: tight, no air · 紧音 tt",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "letters",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0053",
-   "front": "ㅃ",
-   "back": "ㅃ · pp (tense)",
-   "gloss": "double ㅂ: tight, no air · 紧音 pp",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "letters",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0054",
-   "front": "ㅆ",
-   "back": "ㅆ · ss (tense)",
-   "gloss": "double ㅅ: sharp, hissy s · 紧音 ss",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "letters",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0055",
-   "front": "ㅉ",
-   "back": "ㅉ · jj (tense)",
-   "gloss": "double ㅈ: tight j · 紧音 jj",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "letters",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0056",
-   "front": "커피",
-   "back": "커피 · coffee",
-   "gloss": "keopi · coffee · 咖啡",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "words",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0057",
-   "front": "차",
-   "back": "차 · tea / car",
-   "gloss": "cha · tea; also car · 茶 / 车",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "words",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0058",
-   "front": "포도",
-   "back": "포도 · grapes",
-   "gloss": "podo · grapes · 葡萄",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "words",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0059",
-   "front": "토마토",
-   "back": "토마토 · tomato",
-   "gloss": "tomato · 西红柿",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "words",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0060",
-   "front": "아빠",
-   "back": "아빠 · dad",
-   "gloss": "appa · dad (casual 아버지) · 爸爸",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "words",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0061",
-   "front": "싸다",
-   "back": "싸다 · (is) cheap",
-   "gloss": "ssada · cheap · 便宜",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "words",
-    "recap03k"
-   ]
-  },
-  {
-   "id": "ko-0062",
-   "front": "짜다",
-   "back": "짜다 · (is) salty",
-   "gloss": "jjada · salty · 咸",
-   "lang": "ko-KR",
-   "tags": [
-    "fri30k",
-    "words",
-    "recap03k",
-    "warm06k",
-    "sat07h"
-   ]
-  },
-  {
-   "id": "ko-0063",
-   "front": "코",
-   "back": "코 · nose",
-   "gloss": "ko · 鼻子 · ㅋ = puff of air",
-   "lang": "ko-KR",
-   "tags": [
-    "sat31new",
-    "words",
-    "recap03k",
-    "hard13k"
-   ]
-  },
-  {
-   "id": "ko-0064",
-   "front": "아파트",
-   "back": "아파트 · apartment",
-   "gloss": "apateu · 公寓 · ㅍ puff, ㅌ puff",
-   "lang": "ko-KR",
-   "tags": [
-    "sat31new",
-    "words",
-    "recap03k",
-    "warm06k",
-    "sat07h"
-   ]
-  },
-  {
-   "id": "ko-0065",
-   "front": "받침",
-   "back": "받침 · batchim, final consonant",
-   "gloss": "batchim · 收音 · the consonant sitting at the bottom of a block",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "batchim",
-    "warm06k",
-    "sat07h",
-    "hard10k",
-    "hard13k",
-    "sat14k"
-   ]
-  },
-  {
-   "id": "ko-0066",
-   "front": "받침 ㄱ (ㅋ ㄲ)",
-   "back": "final ㄱ/ㅋ/ㄲ → k",
-   "gloss": "k, unreleased: mouth stops, no puff · like 粤语 收音 -k in 食 sik6",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "batchim",
-    "sat07h",
-    "hard10k",
-    "hard13k",
-    "sat14k"
-   ]
-  },
-  {
-   "id": "ko-0067",
-   "front": "받침 ㄴ",
-   "back": "final ㄴ → n",
-   "gloss": "n · like the end of 'sun'",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "batchim",
-    "hard13k"
-   ]
-  },
-  {
-   "id": "ko-0068",
-   "front": "받침 ㄷ ㅅ ㅈ ㅊ ㅌ ㅎ",
-   "back": "all of these at the bottom → t",
-   "gloss": "t, unreleased · six letters, one sound · 粤语 收音 -t",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "batchim",
-    "warm06k",
-    "sat07h",
-    "hard10k",
-    "hard13k",
-    "sat14k"
-   ]
-  },
-  {
-   "id": "ko-0069",
-   "front": "받침 ㄹ",
-   "back": "final ㄹ → l",
-   "gloss": "l, tongue stays up · not r at the bottom",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "batchim",
-    "hard13k"
-   ]
-  },
-  {
-   "id": "ko-0070",
-   "front": "받침 ㅁ",
-   "back": "final ㅁ → m",
-   "gloss": "m, lips closed · 粤语 收音 -m in 心 sam1",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "batchim",
-    "hard13k"
-   ]
-  },
-  {
-   "id": "ko-0071",
-   "front": "받침 ㅂ ㅍ",
-   "back": "final ㅂ/ㅍ → p",
-   "gloss": "p, unreleased, lips closed · 粤语 收音 -p in 十 sap6",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "batchim",
-    "hard10k",
-    "hard13k",
-    "sat14k"
-   ]
-  },
-  {
-   "id": "ko-0072",
-   "front": "받침 ㅇ",
-   "back": "final ㅇ → ng",
-   "gloss": "ng · silent at the top, ng at the bottom · 粤语 -ng",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "batchim",
-    "hard13k"
-   ]
-  },
-  {
-   "id": "ko-0073",
-   "front": "책",
-   "back": "책 · book",
-   "gloss": "chaek · 书 · ㅊ puff on top, ㄱ = k at the bottom",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0074",
-   "front": "밥",
-   "back": "밥 · rice / meal",
-   "gloss": "bap · 饭 · ㅂ at the bottom = p",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words",
-    "warm06k",
-    "sat07h",
-    "hard10k"
-   ]
-  },
-  {
-   "id": "ko-0075",
-   "front": "물",
-   "back": "물 · water",
-   "gloss": "mul · 水 · ㄹ at the bottom = l",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0076",
-   "front": "산",
-   "back": "산 · mountain",
-   "gloss": "san · 山 · same sound as 粤语 山 saan1",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0077",
-   "front": "방",
-   "back": "방 · room",
-   "gloss": "bang · 房 · ㅇ at the bottom = ng",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0078",
-   "front": "김치",
-   "back": "김치 · kimchi",
-   "gloss": "gimchi · 泡菜 · ㅁ at the bottom of 김",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0079",
-   "front": "한국",
-   "back": "한국 · Korea",
-   "gloss": "hanguk · 韩国 · ㄴ then ㄱ = k",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0080",
-   "front": "사람",
-   "back": "사람 · person",
-   "gloss": "saram · 人 · ㄹ flap inside, ㅁ = m at the end",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0081",
-   "front": "옷",
-   "back": "옷 · clothes",
-   "gloss": "ot · 衣服 · ㅅ at the bottom = t, not s",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words",
-    "hard10k",
-    "hard13k",
-    "sat14k"
-   ]
-  },
-  {
-   "id": "ko-0082",
-   "front": "밖",
-   "back": "밖 · outside",
-   "gloss": "bak · 外面 · ㄲ at the bottom = k",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words",
-    "sat07h",
-    "hard13k"
-   ]
-  },
-  {
-   "id": "ko-0083",
-   "front": "맛있다",
-   "back": "맛있다 · delicious",
-   "gloss": "masitda, said ma-si-tta · 好吃 · ㅅ slides into the next vowel (연음 linking)",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0084",
-   "front": "사랑",
-   "back": "사랑 · love",
-   "gloss": "sarang · 爱 · ㅇ = ng at the end",
-   "lang": "ko-KR",
-   "tags": [
-    "tue03k",
-    "words",
-    "sat07h"
-   ]
-  },
-  {
-   "id": "ko-0085",
-   "front": "네",
-   "back": "네 · yes / okay",
-   "gloss": "ne · 是 / 好的 · short rising nod",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "survival",
-    "sat07h"
-   ]
-  },
-  {
-   "id": "ko-0086",
-   "front": "아니요",
-   "back": "아니요 · no",
-   "gloss": "aniyo · 不是 · polite no",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "survival"
-   ]
-  },
-  {
-   "id": "ko-0087",
-   "front": "주세요",
-   "back": "주세요 · please give me",
-   "gloss": "juseyo · 请给我 · stick after a noun: X 주세요",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "survival",
-    "cafe",
-    "hard10k"
-   ]
-  },
-  {
-   "id": "ko-0088",
-   "front": "커피 주세요",
-   "back": "커피 주세요 · coffee, please",
-   "gloss": "keopi juseyo · 请来杯咖啡",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0089",
-   "front": "물 주세요",
-   "back": "물 주세요 · water, please",
-   "gloss": "mul juseyo · 请来杯水 · ㄹ batchim = l",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0090",
-   "front": "이거 주세요",
-   "back": "이거 주세요 · this one, please",
-   "gloss": "igeo juseyo · 请给我这个 · point + order",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0091",
-   "front": "메뉴 주세요",
-   "back": "메뉴 주세요 · the menu, please",
-   "gloss": "menyu juseyo · 请给我菜单",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0092",
-   "front": "얼마예요?",
-   "back": "얼마예요? · how much is it?",
-   "gloss": "eolmayeyo · 多少钱？",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "survival",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0093",
-   "front": "계산해 주세요",
-   "back": "계산해 주세요 · the bill, please",
-   "gloss": "gyesanhae juseyo · 请结账",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "cafe",
-    "sat07h",
-    "hard13k"
-   ]
-  },
-  {
-   "id": "ko-0094",
-   "front": "죄송합니다",
-   "back": "죄송합니다 · I'm sorry (polite)",
-   "gloss": "joesonghamnida · 对不起 · formal sorry",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "survival"
-   ]
-  },
-  {
-   "id": "ko-0095",
-   "front": "천만에요",
-   "back": "천만에요 · you're welcome",
-   "gloss": "cheonmaneyo · 不客气",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "survival",
-    "sat07h",
-    "hard13k"
-   ]
-  },
-  {
-   "id": "ko-0096",
-   "front": "잠시만요",
-   "back": "잠시만요 · just a moment",
-   "gloss": "jamsimanyo · 稍等一下",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "survival"
-   ]
-  },
-  {
-   "id": "ko-0097",
-   "front": "맛있어요",
-   "back": "맛있어요 · it's delicious (polite)",
-   "gloss": "masisseoyo · 好吃 · from 맛있다; ㅅ links to next vowel (연음)",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "linking",
-    "cafe",
-    "sat07h",
-    "hard10k"
-   ]
-  },
-  {
-   "id": "ko-0098",
-   "front": "한국어",
-   "back": "한국어 · Korean (language)",
-   "gloss": "hangugeo · 韩语 · ㄱ batchim of 국 links → gu-geo",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "linking",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0099",
-   "front": "연음",
-   "back": "연음 · linking (final consonant moves to next vowel)",
-   "gloss": "yeoneum · 连音 · why 맛있다 → ma-si-tta / 맛있어요 → ma-si-sseo-yo",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "linking"
-   ]
-  },
-  {
-   "id": "ko-0100",
-   "front": "아이스 아메리카노 주세요",
-   "back": "아이스 아메리카노 주세요 · iced americano, please",
-   "gloss": "aiseu amerikano juseyo · 请来杯冰美式",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0101",
-   "front": "차 주세요",
-   "back": "차 주세요 · tea, please",
-   "gloss": "cha juseyo · 请来杯茶 · ㅊ puff",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0102",
-   "front": "화장실이 어디예요?",
-   "back": "화장실이 어디예요? · where is the bathroom?",
-   "gloss": "hwajangshiri eodieyo · 洗手间在哪里？",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "survival"
-   ]
-  },
-  {
-   "id": "ko-0103",
-   "front": "한국어 공부해요",
-   "back": "한국어 공부해요 · I study Korean",
-   "gloss": "hangugeo gongbuhaeyo · 我在学韩语 · café small talk",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "survival"
-   ]
-  },
-  {
-   "id": "ko-0104",
-   "front": "맛있어요! 감사합니다",
-   "back": "맛있어요! 감사합니다 · delicious! thank you",
-   "gloss": "masisseoyo! gamsahamnida · 好吃！谢谢 · closing line after a meal/drink",
-   "lang": "ko-KR",
-   "tags": [
-    "fri06k",
-    "cafe",
-    "survival"
-   ]
-  },
-  {
-   "id": "ko-0105",
-   "front": "포장해 주세요",
-   "back": "포장해 주세요 · takeaway, please",
-   "gloss": "pojanghae juseyo · 打包 · 포장 = pack",
-   "lang": "ko-KR",
-   "tags": [
-    "sat07",
-    "cafe",
-    "hard13k",
-    "sat14k",
-    "hard17k",
-    "sat21rk"
-   ]
-  },
-  {
-   "id": "ko-0106",
-   "front": "영수증 주세요",
-   "back": "영수증 주세요 · the receipt, please",
-   "gloss": "yeongsujeung juseyo · 请给我收据",
-   "lang": "ko-KR",
-   "tags": [
-    "sat07",
-    "cafe",
-    "hard13k",
-    "sat14k",
-    "hard17k",
-    "sat21k",
-    "tue24k",
-    "hard27k",
-    "sat28k",
-    "hard01k",
-    "hard04k"
-   ]
-  },
-  {
-   "id": "ko-0107",
-   "front": "따뜻한 걸로 주세요",
-   "back": "따뜻한 걸로 주세요 · the hot one, please",
-   "gloss": "ttatteuthan geollo juseyo · 请来热的 · contrast 아이스",
-   "lang": "ko-KR",
-   "tags": [
-    "sat07",
-    "cafe",
-    "hard13k",
-    "sat14k",
-    "hard17k",
-    "sat21k",
-    "tue24k",
-    "hard27k",
-    "sat28rk",
-    "recap01k",
-    "hard04k"
-   ]
-  },
-  {
-   "id": "ko-0108",
-   "front": "둘",
-   "back": "둘 · two",
-   "gloss": "dul · 二 · native number after 하나",
-   "lang": "ko-KR",
-   "tags": [
-    "tue10k",
-    "numbers",
-    "words",
-    "hard13k",
-    "sat14k"
-   ]
-  },
-  {
-   "id": "ko-0109",
-   "front": "셋",
-   "back": "셋 · three",
-   "gloss": "set · 三 · ㅅ at the bottom = t, same rule as 옷",
-   "lang": "ko-KR",
-   "tags": [
-    "tue10k",
-    "numbers",
-    "batchim",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0110",
-   "front": "개",
-   "back": "개 · counter for things",
-   "gloss": "gae · 个 · goes after the number: X 개",
-   "lang": "ko-KR",
-   "tags": [
-    "tue10k",
-    "numbers",
-    "words"
-   ]
-  },
-  {
-   "id": "ko-0111",
-   "front": "한 개 주세요",
-   "back": "한 개 주세요 · one, please",
-   "gloss": "han gae juseyo · 请给我一个 · 하나 becomes 한 before 개",
-   "lang": "ko-KR",
-   "tags": [
-    "tue10k",
-    "numbers",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0112",
-   "front": "두 개 주세요",
-   "back": "두 개 주세요 · two, please",
-   "gloss": "du gae juseyo · 请给我两个 · 둘 becomes 두 before 개",
-   "lang": "ko-KR",
-   "tags": [
-    "tue10k",
-    "numbers",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0113",
-   "front": "세 개 주세요",
-   "back": "세 개 주세요 · three, please",
-   "gloss": "se gae juseyo · 请给我三个 · 셋 becomes 세 before 개",
-   "lang": "ko-KR",
-   "tags": [
-    "tue10k",
-    "numbers",
-    "cafe"
-   ]
-  },
-  {
-   "id": "ko-0114",
-   "front": "안녕히 가세요",
-   "back": "안녕히 가세요 · goodbye (when the other person is leaving)",
-   "gloss": "annyeonghi gaseyo · 再见（对方离开时）",
-   "lang": "ko-KR",
-   "tags": [
-    "tue10k",
-    "greetings",
-    "hard13k",
-    "sat14k"
-   ]
-  },
-  {
-   "id": "ko-0115",
-   "front": "넷",
-   "back": "넷 · four",
-   "gloss": "net · 四 · ㅅ at the bottom = t, same rule as 셋 and 옷",
-   "lang": "ko-KR",
-   "tags": [
-    "fri13k",
-    "numbers",
-    "batchim",
-    "words",
-    "sat14rk",
-    "recap17k",
-    "sat21k"
-   ]
-  },
-  {
-   "id": "ko-0116",
-   "front": "다섯",
-   "back": "다섯 · five",
-   "gloss": "daseot · 五 · also ends with t (ㅅ batchim)",
-   "lang": "ko-KR",
-   "tags": [
-    "fri13k",
-    "numbers",
-    "batchim",
-    "words",
-    "sat14rk",
-    "recap17k",
-    "sat21rk",
-    "fri27rk",
-    "sat28rk",
-    "recap01k",
-    "recap04k"
-   ]
-  },
-  {
-   "id": "ko-0117",
-   "front": "네 개 주세요",
-   "back": "네 개 주세요 · four, please",
-   "gloss": "ne gae juseyo · 请给我四个 · 넷 becomes 네 before 개",
-   "lang": "ko-KR",
-   "tags": [
-    "fri13k",
-    "numbers",
-    "cafe",
-    "sat14rk",
-    "recap17k",
-    "sat21rk"
-   ]
-  },
-  {
-   "id": "ko-0118",
-   "front": "다섯 개 주세요",
-   "back": "다섯 개 주세요 · five, please",
-   "gloss": "daseot gae juseyo · 请给我五个 · 다섯 stays 다섯 before 개",
-   "lang": "ko-KR",
-   "tags": [
-    "fri13k",
-    "numbers",
-    "cafe",
-    "sat14rk",
-    "recap17k",
-    "sat21rk",
-    "fri27rk",
-    "sat28rk",
-    "recap01k",
-    "recap04k"
-   ]
-  },
-  {
-   "id": "ko-0119",
-   "front": "빵",
-   "back": "빵 · bread",
-   "gloss": "ppang · 面包 · final ㅇ → ng",
-   "lang": "ko-KR",
-   "tags": [
-    "fri13k",
-    "cafe",
-    "batchim",
-    "words",
-    "sat14rk"
-   ]
-  },
-  {
-   "id": "ko-0120",
-   "front": "컵",
-   "back": "컵 · cup",
-   "gloss": "keop · 杯子 · final ㅂ → p, same as 밥",
-   "lang": "ko-KR",
-   "tags": [
-    "fri13k",
-    "cafe",
-    "batchim",
-    "words",
-    "sat14rk",
-    "recap17k",
-    "sat21rk"
-   ]
-  },
-  {
-   "id": "ko-0121",
-   "front": "얼음",
-   "back": "얼음 · ice",
-   "gloss": "eoreum · 冰 · final ㅁ → m",
-   "lang": "ko-KR",
-   "tags": [
-    "fri13k",
-    "cafe",
-    "batchim",
-    "words",
-    "sat14rk",
-    "hard17k",
-    "sat21k",
-    "tue24k",
-    "hard27k",
-    "sat28k",
-    "hard01k",
-    "hard04k"
-   ]
-  },
-  {
-   "id": "ko-0122",
-   "front": "여기요",
-   "back": "여기요 · excuse me (to call staff)",
-   "gloss": "yeogiyo · 喂，这边（叫服务员）",
-   "lang": "ko-KR",
-   "tags": [
-    "fri13k",
-    "cafe",
-    "survival",
-    "sat14rk",
-    "recap17k",
-    "sat21rk",
-    "fri27rk",
-    "sat28rk",
-    "recap01k",
-    "recap04k"
-   ]
-  },
-  {
-   "id": "ko-0123",
-   "front": "여섯",
-   "back": "여섯 · six",
-   "gloss": "yeoseot · 六 · ㅅ at the bottom = t, same as 다섯",
-   "lang": "ko-KR",
-   "tags": [
-    "tue17k",
-    "numbers",
-    "batchim",
-    "words",
-    "sat21k2",
-    "tue24k",
-    "hard27k",
-    "sat28rk",
-    "recap01k",
-    "recap04k"
-   ]
-  },
-  {
-   "id": "ko-0124",
-   "front": "일곱",
-   "back": "일곱 · seven",
-   "gloss": "ilgop · 七 · final ㅂ → p, same as 밥 and 컵",
-   "lang": "ko-KR",
-   "tags": [
-    "tue17k",
-    "numbers",
-    "batchim",
-    "words",
-    "sat21rk",
-    "fri27rk",
-    "sat28k",
-    "hard01k",
-    "hard04k"
-   ]
-  },
-  {
-   "id": "ko-0125",
-   "front": "여섯 개 주세요",
-   "back": "여섯 개 주세요 · six, please",
-   "gloss": "yeoseot gae juseyo · 请给我六个 · 여섯 stays 여섯 before 개, like 다섯",
-   "lang": "ko-KR",
-   "tags": [
-    "tue17k",
-    "numbers",
-    "cafe",
-    "sat21k2"
-   ]
-  },
-  {
-   "id": "ko-0126",
-   "front": "일곱 개 주세요",
-   "back": "일곱 개 주세요 · seven, please",
-   "gloss": "ilgop gae juseyo · 请给我七个 · 일곱 stays 일곱 before 개",
-   "lang": "ko-KR",
-   "tags": [
-    "tue17k",
-    "numbers",
-    "cafe",
-    "sat21k2"
-   ]
-  },
-  {
-   "id": "ko-0127",
-   "front": "아이스로 주세요",
-   "back": "아이스로 주세요 · the iced one, please",
-   "gloss": "aiseuro juseyo · 请来冰的 · contrast 따뜻한 걸로 주세요",
-   "lang": "ko-KR",
-   "tags": [
-    "tue17k",
-    "cafe",
-    "sat21k2"
-   ]
-  }
- ]
+  "schema": "studyhub.deck.v1",
+  "track": "korean",
+  "cards": [
+    {
+      "id": "ko-0001",
+      "front": "안녕하세요",
+      "back": "안녕하세요 · hello",
+      "gloss": "annyeonghaseyo · a polite greeting",
+      "lang": "ko-KR",
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "ko-0002",
+      "front": "감사합니다",
+      "back": "감사합니다 · thank you",
+      "gloss": "gamsahamnida · polite thanks",
+      "lang": "ko-KR",
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "ko-0003",
+      "front": "ㅏ",
+      "back": "a (father)",
+      "gloss": "ㅏ a · like \"father\". Vertical line + short arm right.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0004",
+      "front": "ㅗ",
+      "back": "o",
+      "gloss": "ㅗ o · like \"ore\". Short stick up from the bar.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0005",
+      "front": "ㅑ",
+      "back": "ya",
+      "gloss": "ㅑ ya · ㅏ + extra arm = y-sound.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0006",
+      "front": "ㅓ",
+      "back": "eo (uh)",
+      "gloss": "ㅓ eo · like \"uh\" in \"cup\". Arm on the LEFT of the vertical.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0007",
+      "front": "ㅕ",
+      "back": "yeo",
+      "gloss": "ㅕ yeo · ㅓ + extra arm = y-sound.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0008",
+      "front": "ㅛ",
+      "back": "yo",
+      "gloss": "ㅛ yo · ㅗ + extra stick = y-sound.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0009",
+      "front": "ㅜ",
+      "back": "u",
+      "gloss": "ㅜ u · like \"boot\". Stick hangs DOWN from the bar.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0010",
+      "front": "ㅠ",
+      "back": "yu",
+      "gloss": "ㅠ yu · ㅜ + extra stick = y-sound.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0011",
+      "front": "ㅡ",
+      "back": "eu (flat lips)",
+      "gloss": "ㅡ eu · flat lips, no round \"oo\". Just a horizontal bar.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0012",
+      "front": "ㅣ",
+      "back": "i",
+      "gloss": "ㅣ i · like \"see\". One vertical stroke.",
+      "lang": "ko-KR",
+      "tags": [
+        "hangul",
+        "vowels"
+      ]
+    },
+    {
+      "id": "ko-0013",
+      "front": "아",
+      "back": "아 · a",
+      "gloss": "ㅇ is silent here · ㅏ = a",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul"
+      ]
+    },
+    {
+      "id": "ko-0014",
+      "front": "야",
+      "back": "야 · ya",
+      "gloss": "silent ㅇ + ㅑ",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul"
+      ]
+    },
+    {
+      "id": "ko-0015",
+      "front": "어",
+      "back": "어 · eo",
+      "gloss": "silent ㅇ + ㅓ (uh)",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul",
+        "recap27k"
+      ]
+    },
+    {
+      "id": "ko-0016",
+      "front": "여",
+      "back": "여 · yeo",
+      "gloss": "silent ㅇ + ㅕ",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul"
+      ]
+    },
+    {
+      "id": "ko-0017",
+      "front": "오",
+      "back": "오 · o",
+      "gloss": "silent ㅇ + ㅗ",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul"
+      ]
+    },
+    {
+      "id": "ko-0018",
+      "front": "요",
+      "back": "요 · yo",
+      "gloss": "silent ㅇ + ㅛ",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul"
+      ]
+    },
+    {
+      "id": "ko-0019",
+      "front": "우",
+      "back": "우 · u",
+      "gloss": "silent ㅇ + ㅜ",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul"
+      ]
+    },
+    {
+      "id": "ko-0020",
+      "front": "유",
+      "back": "유 · yu",
+      "gloss": "silent ㅇ + ㅠ",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul"
+      ]
+    },
+    {
+      "id": "ko-0021",
+      "front": "으",
+      "back": "으 · eu",
+      "gloss": "silent ㅇ + ㅡ (flat)",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul",
+        "recap27k"
+      ]
+    },
+    {
+      "id": "ko-0022",
+      "front": "이",
+      "back": "이 · i",
+      "gloss": "silent ㅇ + ㅣ",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "syllables",
+        "hangul"
+      ]
+    },
+    {
+      "id": "ko-0023",
+      "front": "ㅏ vs ㅓ",
+      "back": "ㅏ = a (father) · ㅓ = eo (uh)",
+      "gloss": "Arm RIGHT = a; arm LEFT = eo",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "contrast",
+        "hangul",
+        "recap27k"
+      ]
+    },
+    {
+      "id": "ko-0024",
+      "front": "ㅗ vs ㅜ",
+      "back": "ㅗ = o (stick up) · ㅜ = u (stick down)",
+      "gloss": "Up = o; down = u",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "contrast",
+        "hangul",
+        "recap27k"
+      ]
+    },
+    {
+      "id": "ko-0025",
+      "front": "ㅡ vs ㅜ",
+      "back": "ㅡ = eu (flat bar) · ㅜ = u (stick down)",
+      "gloss": "No stick = eu; stick down = u",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "contrast",
+        "hangul",
+        "recap27k"
+      ]
+    },
+    {
+      "id": "ko-0026",
+      "front": "ㅇ placeholder",
+      "back": "ㅇ is silent before a vowel: 아 이 우…",
+      "gloss": "Placeholder so a vowel can stand alone",
+      "lang": "ko-KR",
+      "tags": [
+        "night1",
+        "contrast",
+        "hangul",
+        "recap27k"
+      ]
+    },
+    {
+      "id": "ko-0027",
+      "front": "아이",
+      "back": "아이 · child",
+      "gloss": "ai · child · 孩子",
+      "lang": "ko-KR",
+      "tags": [
+        "recap27k",
+        "words",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0028",
+      "front": "오이",
+      "back": "오이 · cucumber",
+      "gloss": "oi · cucumber · 黄瓜",
+      "lang": "ko-KR",
+      "tags": [
+        "recap27k",
+        "words",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0029",
+      "front": "우유",
+      "back": "우유 · milk",
+      "gloss": "uyu · milk · 牛奶 (Sat card)",
+      "lang": "ko-KR",
+      "tags": [
+        "recap27k",
+        "words",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0030",
+      "front": "이유",
+      "back": "이유 · reason",
+      "gloss": "iyu · reason · 理由",
+      "lang": "ko-KR",
+      "tags": [
+        "recap27k",
+        "words",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0031",
+      "front": "ㄱ",
+      "back": "g / k",
+      "gloss": "giyeok · like a gun-shaped 7; g between vowels, k at start-ish",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "hangul",
+        "consonants",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0032",
+      "front": "ㄴ",
+      "back": "n",
+      "gloss": "nieun · tongue touches behind teeth, shape = tongue",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "hangul",
+        "consonants",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0033",
+      "front": "ㄷ",
+      "back": "d / t",
+      "gloss": "digeut · ㄴ with a lid",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "hangul",
+        "consonants",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0034",
+      "front": "ㄹ",
+      "back": "r / l",
+      "gloss": "rieul · zigzag; r between vowels, l at the end",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "hangul",
+        "consonants",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0035",
+      "front": "ㅁ",
+      "back": "m",
+      "gloss": "mieum · a closed mouth (box)",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "hangul",
+        "consonants",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0036",
+      "front": "ㅂ",
+      "back": "b / p",
+      "gloss": "bieup · a bucket",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "hangul",
+        "consonants",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0037",
+      "front": "ㅅ",
+      "back": "s",
+      "gloss": "siot · a little hat; 시 sounds shi",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "hangul",
+        "consonants",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0038",
+      "front": "ㅈ",
+      "back": "j",
+      "gloss": "jieut · ㅅ with a bar on top",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "hangul",
+        "consonants",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0039",
+      "front": "ㅎ",
+      "back": "h",
+      "gloss": "hieut · a man with a hat",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "hangul",
+        "consonants",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0040",
+      "front": "나무",
+      "back": "나무 · tree",
+      "gloss": "namu · tree · 树",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "words",
+        "recap30k",
+        "sat31"
+      ]
+    },
+    {
+      "id": "ko-0041",
+      "front": "바다",
+      "back": "바다 · sea",
+      "gloss": "bada · sea · 海",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "words",
+        "recap30k",
+        "sat31"
+      ]
+    },
+    {
+      "id": "ko-0042",
+      "front": "모자",
+      "back": "모자 · hat",
+      "gloss": "moja · hat · 帽子 (sounds like Chinese!)",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "words",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0043",
+      "front": "어머니",
+      "back": "어머니 · mother",
+      "gloss": "eomeoni · mother · 母亲",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "words",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0044",
+      "front": "아버지",
+      "back": "아버지 · father",
+      "gloss": "abeoji · father · 父亲",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "words",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0045",
+      "front": "우리",
+      "back": "우리 · we / our",
+      "gloss": "uri · we, our · 我们",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "words",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0046",
+      "front": "하나",
+      "back": "하나 · one",
+      "gloss": "hana · one (native number) · 一",
+      "lang": "ko-KR",
+      "tags": [
+        "tue27k",
+        "words",
+        "recap30k"
+      ]
+    },
+    {
+      "id": "ko-0047",
+      "front": "ㅊ",
+      "back": "ㅊ · ch (aspirated)",
+      "gloss": "ch + puff of air · ㅈ with a hat · 送气 ch",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "letters",
+        "recap03k",
+        "hard13k"
+      ]
+    },
+    {
+      "id": "ko-0048",
+      "front": "ㅋ",
+      "back": "ㅋ · k (aspirated)",
+      "gloss": "k + puff · ㄱ with an extra bar · 送气 k",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "letters",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0049",
+      "front": "ㅌ",
+      "back": "ㅌ · t (aspirated)",
+      "gloss": "t + puff · ㄷ with an extra bar · 送气 t",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "letters",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0050",
+      "front": "ㅍ",
+      "back": "ㅍ · p (aspirated)",
+      "gloss": "p + puff · looks like 立/π · 送气 p",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "letters",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0051",
+      "front": "ㄲ",
+      "back": "ㄲ · kk (tense)",
+      "gloss": "double ㄱ: tight throat, no air · 紧音 kk",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "letters",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0052",
+      "front": "ㄸ",
+      "back": "ㄸ · tt (tense)",
+      "gloss": "double ㄷ: tight, no air · 紧音 tt",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "letters",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0053",
+      "front": "ㅃ",
+      "back": "ㅃ · pp (tense)",
+      "gloss": "double ㅂ: tight, no air · 紧音 pp",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "letters",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0054",
+      "front": "ㅆ",
+      "back": "ㅆ · ss (tense)",
+      "gloss": "double ㅅ: sharp, hissy s · 紧音 ss",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "letters",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0055",
+      "front": "ㅉ",
+      "back": "ㅉ · jj (tense)",
+      "gloss": "double ㅈ: tight j · 紧音 jj",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "letters",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0056",
+      "front": "커피",
+      "back": "커피 · coffee",
+      "gloss": "keopi · coffee · 咖啡",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "words",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0057",
+      "front": "차",
+      "back": "차 · tea / car",
+      "gloss": "cha · tea; also car · 茶 / 车",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "words",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0058",
+      "front": "포도",
+      "back": "포도 · grapes",
+      "gloss": "podo · grapes · 葡萄",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "words",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0059",
+      "front": "토마토",
+      "back": "토마토 · tomato",
+      "gloss": "tomato · 西红柿",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "words",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0060",
+      "front": "아빠",
+      "back": "아빠 · dad",
+      "gloss": "appa · dad (casual 아버지) · 爸爸",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "words",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0061",
+      "front": "싸다",
+      "back": "싸다 · (is) cheap",
+      "gloss": "ssada · cheap · 便宜",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "words",
+        "recap03k"
+      ]
+    },
+    {
+      "id": "ko-0062",
+      "front": "짜다",
+      "back": "짜다 · (is) salty",
+      "gloss": "jjada · salty · 咸",
+      "lang": "ko-KR",
+      "tags": [
+        "fri30k",
+        "words",
+        "recap03k",
+        "warm06k",
+        "sat07h"
+      ]
+    },
+    {
+      "id": "ko-0063",
+      "front": "코",
+      "back": "코 · nose",
+      "gloss": "ko · 鼻子 · ㅋ = puff of air",
+      "lang": "ko-KR",
+      "tags": [
+        "sat31new",
+        "words",
+        "recap03k",
+        "hard13k"
+      ]
+    },
+    {
+      "id": "ko-0064",
+      "front": "아파트",
+      "back": "아파트 · apartment",
+      "gloss": "apateu · 公寓 · ㅍ puff, ㅌ puff",
+      "lang": "ko-KR",
+      "tags": [
+        "sat31new",
+        "words",
+        "recap03k",
+        "warm06k",
+        "sat07h"
+      ]
+    },
+    {
+      "id": "ko-0065",
+      "front": "받침",
+      "back": "받침 · batchim, final consonant",
+      "gloss": "batchim · 收音 · the consonant sitting at the bottom of a block",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "batchim",
+        "warm06k",
+        "sat07h",
+        "hard10k",
+        "hard13k",
+        "sat14k"
+      ]
+    },
+    {
+      "id": "ko-0066",
+      "front": "받침 ㄱ (ㅋ ㄲ)",
+      "back": "final ㄱ/ㅋ/ㄲ → k",
+      "gloss": "k, unreleased: mouth stops, no puff · like 粤语 收音 -k in 食 sik6",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "batchim",
+        "sat07h",
+        "hard10k",
+        "hard13k",
+        "sat14k"
+      ]
+    },
+    {
+      "id": "ko-0067",
+      "front": "받침 ㄴ",
+      "back": "final ㄴ → n",
+      "gloss": "n · like the end of 'sun'",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "batchim",
+        "hard13k"
+      ]
+    },
+    {
+      "id": "ko-0068",
+      "front": "받침 ㄷ ㅅ ㅈ ㅊ ㅌ ㅎ",
+      "back": "all of these at the bottom → t",
+      "gloss": "t, unreleased · six letters, one sound · 粤语 收音 -t",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "batchim",
+        "warm06k",
+        "sat07h",
+        "hard10k",
+        "hard13k",
+        "sat14k"
+      ]
+    },
+    {
+      "id": "ko-0069",
+      "front": "받침 ㄹ",
+      "back": "final ㄹ → l",
+      "gloss": "l, tongue stays up · not r at the bottom",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "batchim",
+        "hard13k"
+      ]
+    },
+    {
+      "id": "ko-0070",
+      "front": "받침 ㅁ",
+      "back": "final ㅁ → m",
+      "gloss": "m, lips closed · 粤语 收音 -m in 心 sam1",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "batchim",
+        "hard13k"
+      ]
+    },
+    {
+      "id": "ko-0071",
+      "front": "받침 ㅂ ㅍ",
+      "back": "final ㅂ/ㅍ → p",
+      "gloss": "p, unreleased, lips closed · 粤语 收音 -p in 十 sap6",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "batchim",
+        "hard10k",
+        "hard13k",
+        "sat14k"
+      ]
+    },
+    {
+      "id": "ko-0072",
+      "front": "받침 ㅇ",
+      "back": "final ㅇ → ng",
+      "gloss": "ng · silent at the top, ng at the bottom · 粤语 -ng",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "batchim",
+        "hard13k"
+      ]
+    },
+    {
+      "id": "ko-0073",
+      "front": "책",
+      "back": "책 · book",
+      "gloss": "chaek · 书 · ㅊ puff on top, ㄱ = k at the bottom",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0074",
+      "front": "밥",
+      "back": "밥 · rice / meal",
+      "gloss": "bap · 饭 · ㅂ at the bottom = p",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words",
+        "warm06k",
+        "sat07h",
+        "hard10k"
+      ]
+    },
+    {
+      "id": "ko-0075",
+      "front": "물",
+      "back": "물 · water",
+      "gloss": "mul · 水 · ㄹ at the bottom = l",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0076",
+      "front": "산",
+      "back": "산 · mountain",
+      "gloss": "san · 山 · same sound as 粤语 山 saan1",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0077",
+      "front": "방",
+      "back": "방 · room",
+      "gloss": "bang · 房 · ㅇ at the bottom = ng",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0078",
+      "front": "김치",
+      "back": "김치 · kimchi",
+      "gloss": "gimchi · 泡菜 · ㅁ at the bottom of 김",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0079",
+      "front": "한국",
+      "back": "한국 · Korea",
+      "gloss": "hanguk · 韩国 · ㄴ then ㄱ = k",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0080",
+      "front": "사람",
+      "back": "사람 · person",
+      "gloss": "saram · 人 · ㄹ flap inside, ㅁ = m at the end",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0081",
+      "front": "옷",
+      "back": "옷 · clothes",
+      "gloss": "ot · 衣服 · ㅅ at the bottom = t, not s",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words",
+        "hard10k",
+        "hard13k",
+        "sat14k"
+      ]
+    },
+    {
+      "id": "ko-0082",
+      "front": "밖",
+      "back": "밖 · outside",
+      "gloss": "bak · 外面 · ㄲ at the bottom = k",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words",
+        "sat07h",
+        "hard13k"
+      ]
+    },
+    {
+      "id": "ko-0083",
+      "front": "맛있다",
+      "back": "맛있다 · delicious",
+      "gloss": "masitda, said ma-si-tta · 好吃 · ㅅ slides into the next vowel (연음 linking)",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0084",
+      "front": "사랑",
+      "back": "사랑 · love",
+      "gloss": "sarang · 爱 · ㅇ = ng at the end",
+      "lang": "ko-KR",
+      "tags": [
+        "tue03k",
+        "words",
+        "sat07h"
+      ]
+    },
+    {
+      "id": "ko-0085",
+      "front": "네",
+      "back": "네 · yes / okay",
+      "gloss": "ne · 是 / 好的 · short rising nod",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "survival",
+        "sat07h"
+      ]
+    },
+    {
+      "id": "ko-0086",
+      "front": "아니요",
+      "back": "아니요 · no",
+      "gloss": "aniyo · 不是 · polite no",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "survival"
+      ]
+    },
+    {
+      "id": "ko-0087",
+      "front": "주세요",
+      "back": "주세요 · please give me",
+      "gloss": "juseyo · 请给我 · stick after a noun: X 주세요",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "survival",
+        "cafe",
+        "hard10k"
+      ]
+    },
+    {
+      "id": "ko-0088",
+      "front": "커피 주세요",
+      "back": "커피 주세요 · coffee, please",
+      "gloss": "keopi juseyo · 请来杯咖啡",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0089",
+      "front": "물 주세요",
+      "back": "물 주세요 · water, please",
+      "gloss": "mul juseyo · 请来杯水 · ㄹ batchim = l",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0090",
+      "front": "이거 주세요",
+      "back": "이거 주세요 · this one, please",
+      "gloss": "igeo juseyo · 请给我这个 · point + order",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0091",
+      "front": "메뉴 주세요",
+      "back": "메뉴 주세요 · the menu, please",
+      "gloss": "menyu juseyo · 请给我菜单",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0092",
+      "front": "얼마예요?",
+      "back": "얼마예요? · how much is it?",
+      "gloss": "eolmayeyo · 多少钱？",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "survival",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0093",
+      "front": "계산해 주세요",
+      "back": "계산해 주세요 · the bill, please",
+      "gloss": "gyesanhae juseyo · 请结账",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "cafe",
+        "sat07h",
+        "hard13k"
+      ]
+    },
+    {
+      "id": "ko-0094",
+      "front": "죄송합니다",
+      "back": "죄송합니다 · I'm sorry (polite)",
+      "gloss": "joesonghamnida · 对不起 · formal sorry",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "survival"
+      ]
+    },
+    {
+      "id": "ko-0095",
+      "front": "천만에요",
+      "back": "천만에요 · you're welcome",
+      "gloss": "cheonmaneyo · 不客气",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "survival",
+        "sat07h",
+        "hard13k"
+      ]
+    },
+    {
+      "id": "ko-0096",
+      "front": "잠시만요",
+      "back": "잠시만요 · just a moment",
+      "gloss": "jamsimanyo · 稍等一下",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "survival"
+      ]
+    },
+    {
+      "id": "ko-0097",
+      "front": "맛있어요",
+      "back": "맛있어요 · it's delicious (polite)",
+      "gloss": "masisseoyo · 好吃 · from 맛있다; ㅅ links to next vowel (연음)",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "linking",
+        "cafe",
+        "sat07h",
+        "hard10k"
+      ]
+    },
+    {
+      "id": "ko-0098",
+      "front": "한국어",
+      "back": "한국어 · Korean (language)",
+      "gloss": "hangugeo · 韩语 · ㄱ batchim of 국 links → gu-geo",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "linking",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0099",
+      "front": "연음",
+      "back": "연음 · linking (final consonant moves to next vowel)",
+      "gloss": "yeoneum · 连音 · why 맛있다 → ma-si-tta / 맛있어요 → ma-si-sseo-yo",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "linking"
+      ]
+    },
+    {
+      "id": "ko-0100",
+      "front": "아이스 아메리카노 주세요",
+      "back": "아이스 아메리카노 주세요 · iced americano, please",
+      "gloss": "aiseu amerikano juseyo · 请来杯冰美式",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0101",
+      "front": "차 주세요",
+      "back": "차 주세요 · tea, please",
+      "gloss": "cha juseyo · 请来杯茶 · ㅊ puff",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0102",
+      "front": "화장실이 어디예요?",
+      "back": "화장실이 어디예요? · where is the bathroom?",
+      "gloss": "hwajangshiri eodieyo · 洗手间在哪里？",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "survival"
+      ]
+    },
+    {
+      "id": "ko-0103",
+      "front": "한국어 공부해요",
+      "back": "한국어 공부해요 · I study Korean",
+      "gloss": "hangugeo gongbuhaeyo · 我在学韩语 · café small talk",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "survival"
+      ]
+    },
+    {
+      "id": "ko-0104",
+      "front": "맛있어요! 감사합니다",
+      "back": "맛있어요! 감사합니다 · delicious! thank you",
+      "gloss": "masisseoyo! gamsahamnida · 好吃！谢谢 · closing line after a meal/drink",
+      "lang": "ko-KR",
+      "tags": [
+        "fri06k",
+        "cafe",
+        "survival"
+      ]
+    },
+    {
+      "id": "ko-0105",
+      "front": "포장해 주세요",
+      "back": "포장해 주세요 · takeaway, please",
+      "gloss": "pojanghae juseyo · 打包 · 포장 = pack",
+      "lang": "ko-KR",
+      "tags": [
+        "sat07",
+        "cafe",
+        "hard13k",
+        "sat14k",
+        "hard17k",
+        "sat21rk"
+      ]
+    },
+    {
+      "id": "ko-0106",
+      "front": "영수증 주세요",
+      "back": "영수증 주세요 · the receipt, please",
+      "gloss": "yeongsujeung juseyo · 请给我收据",
+      "lang": "ko-KR",
+      "tags": [
+        "sat07",
+        "cafe",
+        "hard13k",
+        "sat14k",
+        "hard17k",
+        "sat21k",
+        "tue24k",
+        "hard27k",
+        "sat28k",
+        "hard01k",
+        "hard04k",
+        "sat05k"
+      ]
+    },
+    {
+      "id": "ko-0107",
+      "front": "따뜻한 걸로 주세요",
+      "back": "따뜻한 걸로 주세요 · the hot one, please",
+      "gloss": "ttatteuthan geollo juseyo · 请来热的 · contrast 아이스",
+      "lang": "ko-KR",
+      "tags": [
+        "sat07",
+        "cafe",
+        "hard13k",
+        "sat14k",
+        "hard17k",
+        "sat21k",
+        "tue24k",
+        "hard27k",
+        "sat28rk",
+        "recap01k",
+        "hard04k",
+        "sat05k"
+      ]
+    },
+    {
+      "id": "ko-0108",
+      "front": "둘",
+      "back": "둘 · two",
+      "gloss": "dul · 二 · native number after 하나",
+      "lang": "ko-KR",
+      "tags": [
+        "tue10k",
+        "numbers",
+        "words",
+        "hard13k",
+        "sat14k"
+      ]
+    },
+    {
+      "id": "ko-0109",
+      "front": "셋",
+      "back": "셋 · three",
+      "gloss": "set · 三 · ㅅ at the bottom = t, same rule as 옷",
+      "lang": "ko-KR",
+      "tags": [
+        "tue10k",
+        "numbers",
+        "batchim",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0110",
+      "front": "개",
+      "back": "개 · counter for things",
+      "gloss": "gae · 个 · goes after the number: X 개",
+      "lang": "ko-KR",
+      "tags": [
+        "tue10k",
+        "numbers",
+        "words"
+      ]
+    },
+    {
+      "id": "ko-0111",
+      "front": "한 개 주세요",
+      "back": "한 개 주세요 · one, please",
+      "gloss": "han gae juseyo · 请给我一个 · 하나 becomes 한 before 개",
+      "lang": "ko-KR",
+      "tags": [
+        "tue10k",
+        "numbers",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0112",
+      "front": "두 개 주세요",
+      "back": "두 개 주세요 · two, please",
+      "gloss": "du gae juseyo · 请给我两个 · 둘 becomes 두 before 개",
+      "lang": "ko-KR",
+      "tags": [
+        "tue10k",
+        "numbers",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0113",
+      "front": "세 개 주세요",
+      "back": "세 개 주세요 · three, please",
+      "gloss": "se gae juseyo · 请给我三个 · 셋 becomes 세 before 개",
+      "lang": "ko-KR",
+      "tags": [
+        "tue10k",
+        "numbers",
+        "cafe"
+      ]
+    },
+    {
+      "id": "ko-0114",
+      "front": "안녕히 가세요",
+      "back": "안녕히 가세요 · goodbye (when the other person is leaving)",
+      "gloss": "annyeonghi gaseyo · 再见（对方离开时）",
+      "lang": "ko-KR",
+      "tags": [
+        "tue10k",
+        "greetings",
+        "hard13k",
+        "sat14k"
+      ]
+    },
+    {
+      "id": "ko-0115",
+      "front": "넷",
+      "back": "넷 · four",
+      "gloss": "net · 四 · ㅅ at the bottom = t, same rule as 셋 and 옷",
+      "lang": "ko-KR",
+      "tags": [
+        "fri13k",
+        "numbers",
+        "batchim",
+        "words",
+        "sat14rk",
+        "recap17k",
+        "sat21k"
+      ]
+    },
+    {
+      "id": "ko-0116",
+      "front": "다섯",
+      "back": "다섯 · five",
+      "gloss": "daseot · 五 · also ends with t (ㅅ batchim)",
+      "lang": "ko-KR",
+      "tags": [
+        "fri13k",
+        "numbers",
+        "batchim",
+        "words",
+        "sat14rk",
+        "recap17k",
+        "sat21rk",
+        "fri27rk",
+        "sat28rk",
+        "recap01k",
+        "recap04k",
+        "sat05rk"
+      ]
+    },
+    {
+      "id": "ko-0117",
+      "front": "네 개 주세요",
+      "back": "네 개 주세요 · four, please",
+      "gloss": "ne gae juseyo · 请给我四个 · 넷 becomes 네 before 개",
+      "lang": "ko-KR",
+      "tags": [
+        "fri13k",
+        "numbers",
+        "cafe",
+        "sat14rk",
+        "recap17k",
+        "sat21rk"
+      ]
+    },
+    {
+      "id": "ko-0118",
+      "front": "다섯 개 주세요",
+      "back": "다섯 개 주세요 · five, please",
+      "gloss": "daseot gae juseyo · 请给我五个 · 다섯 stays 다섯 before 개",
+      "lang": "ko-KR",
+      "tags": [
+        "fri13k",
+        "numbers",
+        "cafe",
+        "sat14rk",
+        "recap17k",
+        "sat21rk",
+        "fri27rk",
+        "sat28rk",
+        "recap01k",
+        "recap04k",
+        "sat05rk"
+      ]
+    },
+    {
+      "id": "ko-0119",
+      "front": "빵",
+      "back": "빵 · bread",
+      "gloss": "ppang · 面包 · final ㅇ → ng",
+      "lang": "ko-KR",
+      "tags": [
+        "fri13k",
+        "cafe",
+        "batchim",
+        "words",
+        "sat14rk"
+      ]
+    },
+    {
+      "id": "ko-0120",
+      "front": "컵",
+      "back": "컵 · cup",
+      "gloss": "keop · 杯子 · final ㅂ → p, same as 밥",
+      "lang": "ko-KR",
+      "tags": [
+        "fri13k",
+        "cafe",
+        "batchim",
+        "words",
+        "sat14rk",
+        "recap17k",
+        "sat21rk"
+      ]
+    },
+    {
+      "id": "ko-0121",
+      "front": "얼음",
+      "back": "얼음 · ice",
+      "gloss": "eoreum · 冰 · final ㅁ → m",
+      "lang": "ko-KR",
+      "tags": [
+        "fri13k",
+        "cafe",
+        "batchim",
+        "words",
+        "sat14rk",
+        "hard17k",
+        "sat21k",
+        "tue24k",
+        "hard27k",
+        "sat28k",
+        "hard01k",
+        "hard04k",
+        "sat05k"
+      ]
+    },
+    {
+      "id": "ko-0122",
+      "front": "여기요",
+      "back": "여기요 · excuse me (to call staff)",
+      "gloss": "yeogiyo · 喂，这边（叫服务员）",
+      "lang": "ko-KR",
+      "tags": [
+        "fri13k",
+        "cafe",
+        "survival",
+        "sat14rk",
+        "recap17k",
+        "sat21rk",
+        "fri27rk",
+        "sat28rk",
+        "recap01k",
+        "recap04k",
+        "sat05rk"
+      ]
+    },
+    {
+      "id": "ko-0123",
+      "front": "여섯",
+      "back": "여섯 · six",
+      "gloss": "yeoseot · 六 · ㅅ at the bottom = t, same as 다섯",
+      "lang": "ko-KR",
+      "tags": [
+        "tue17k",
+        "numbers",
+        "batchim",
+        "words",
+        "sat21k2",
+        "tue24k",
+        "hard27k",
+        "sat28rk",
+        "recap01k",
+        "recap04k",
+        "sat05rk"
+      ]
+    },
+    {
+      "id": "ko-0124",
+      "front": "일곱",
+      "back": "일곱 · seven",
+      "gloss": "ilgop · 七 · final ㅂ → p, same as 밥 and 컵",
+      "lang": "ko-KR",
+      "tags": [
+        "tue17k",
+        "numbers",
+        "batchim",
+        "words",
+        "sat21rk",
+        "fri27rk",
+        "sat28k",
+        "hard01k",
+        "hard04k",
+        "sat05k"
+      ]
+    },
+    {
+      "id": "ko-0125",
+      "front": "여섯 개 주세요",
+      "back": "여섯 개 주세요 · six, please",
+      "gloss": "yeoseot gae juseyo · 请给我六个 · 여섯 stays 여섯 before 개, like 다섯",
+      "lang": "ko-KR",
+      "tags": [
+        "tue17k",
+        "numbers",
+        "cafe",
+        "sat21k2"
+      ]
+    },
+    {
+      "id": "ko-0126",
+      "front": "일곱 개 주세요",
+      "back": "일곱 개 주세요 · seven, please",
+      "gloss": "ilgop gae juseyo · 请给我七个 · 일곱 stays 일곱 before 개",
+      "lang": "ko-KR",
+      "tags": [
+        "tue17k",
+        "numbers",
+        "cafe",
+        "sat21k2"
+      ]
+    },
+    {
+      "id": "ko-0127",
+      "front": "아이스로 주세요",
+      "back": "아이스로 주세요 · the iced one, please",
+      "gloss": "aiseuro juseyo · 请来冰的 · contrast 따뜻한 걸로 주세요",
+      "lang": "ko-KR",
+      "tags": [
+        "tue17k",
+        "cafe",
+        "sat21k2"
+      ]
+    }
+  ]
 }

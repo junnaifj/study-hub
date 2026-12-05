@@ -932,7 +932,8 @@
         "sat21y",
         "hard25y",
         "sat28y",
-        "hard02y"
+        "hard02y",
+        "sat05y"
       ]
     },
     {
@@ -958,7 +959,8 @@
         "workplace",
         "recap25y",
         "sat28ry",
-        "recap02y"
+        "recap02y",
+        "sat05ry"
       ]
     },
     {
@@ -972,7 +974,8 @@
         "workplace",
         "recap25y",
         "sat28ry",
-        "recap02y"
+        "recap02y",
+        "sat05ry"
       ]
     },
     {
@@ -986,7 +989,8 @@
         "workplace",
         "recap25y",
         "sat28ry",
-        "recap02y"
+        "recap02y",
+        "sat05ry"
       ]
     },
     {
@@ -999,7 +1003,8 @@
         "wed25y",
         "workplace",
         "sat28ry",
-        "recap02y"
+        "recap02y",
+        "sat05ry"
       ]
     },
     {
@@ -1012,7 +1017,8 @@
         "wed25y",
         "workplace",
         "sat28ry",
-        "recap02y"
+        "recap02y",
+        "sat05ry"
       ]
     },
     {
@@ -1025,7 +1031,8 @@
         "wed25y",
         "workplace",
         "sat28ry",
-        "recap02y"
+        "recap02y",
+        "sat05ry"
       ]
     },
     {
@@ -1036,7 +1043,8 @@
       "lang": "yue-HK",
       "tags": [
         "wed02y",
-        "workplace"
+        "workplace",
+        "sat05ry"
       ]
     },
     {
@@ -1047,7 +1055,8 @@
       "lang": "yue-HK",
       "tags": [
         "wed02y",
-        "workplace"
+        "workplace",
+        "sat05y"
       ]
     },
     {
@@ -1058,7 +1067,8 @@
       "lang": "yue-HK",
       "tags": [
         "wed02y",
-        "workplace"
+        "workplace",
+        "sat05y"
       ]
     }
   ]
