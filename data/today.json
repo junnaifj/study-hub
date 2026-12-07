@@ -1,13 +1,13 @@
 {
   "schema": "studyhub.today.v1",
   "date": "2026-12-07",
-  "slot": "morning",
+  "slot": "evening",
   "tracks": [
-    "english"
+    "japanese"
   ],
   "minutes": 20,
   "new_cards_limit": 0,
-  "note": "Monday A, workplace English（职场英语）: 事 si6 ×3. No BBC today (no unused workplace-fitting episode). Read a short Monday update once, then Hard-first recall in two sets of 4 (confirmed Hard en-0194 plus unconfirmed en-0055, 0057, 0059, 0060 then 0062, 0186, 0192): fronts stay prompt-only; say each aloud before flipping, then a from-memory run-through. Recap en-0185, 0189, 0191, 0193 (Good on 30 Nov; later sessions unconfirmed). No new STAR cards; no new cards until Hard shrinks. Then a 30–60 sec Monday standup: today's plan / first work block / any blocker (point → reason → example). 5-Q quiz if time. Workplace slot only, not interview rehearsal. 加油！",
+  "note": "Monday B, Japanese light maintenance（日语轻维护）. Hard-first after 事 si6 ×3: ぎ げ やま よる ひがし (ぎ げ confirmed Hard Sat 5; やま よる ひがし still unconfirmed) — say each aloud before flipping. Then the second Hard set ざ ず ぞ かぜ (confirmed Hard Sat 5). Recap かぎ じ ぜ じかん あじ (Good on Fri 27 Nov; later unconfirmed). No new cards; だ行 still waits. 5-Q quiz, then the first Hard set again. Finish on time. 先难后新，加油！",
   "tasks": [
     {
       "id": "t0",
@@ -18,124 +18,134 @@
     },
     {
       "id": "t1",
-      "type": "reading",
-      "title": "Read this short Monday update once (notice the shape: today's plan / first work block / any blocker). Then go on to the cards.",
-      "lang": "en-GB",
-      "lines": [
-        {
-          "text": "Just a quick Monday update.",
-          "gloss": "周一进度说明",
-          "translation": "A short update at the start of the week."
-        },
-        {
-          "text": "Today I'll start with the first work block this morning, and I'll flag any blocker early rather than wait.",
-          "gloss": "今天先做第一块工作；有卡住的地方尽早说",
-          "translation": "Today's plan → first work block → flag a blocker early."
-        }
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "mon07j"
       ]
     },
     {
       "id": "t2",
       "type": "cards",
-      "deck": "english",
+      "deck": "japanese",
       "tags": [
-        "mon07a"
+        "mon07jb"
       ]
     },
     {
       "id": "t3",
       "type": "cards",
-      "deck": "english",
+      "deck": "japanese",
       "tags": [
-        "mon07b"
+        "recapmon07j"
       ]
     },
     {
       "id": "t4",
-      "type": "speaking",
-      "prompt": "From memory: run through both Hard sets again. For the initiative line, say it in 3 beats (point / reason / example). For the words, say the word and its meaning. No peeking first, then check the script.",
-      "seconds": 90,
-      "script": "I derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nThen I mapped where older residents were active compared with MTR stations.\nI noticed a clear pattern: most activity happened within two to three MTR stations.\n\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer.\n\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development"
-    },
-    {
-      "id": "t5",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "recapmon07"
+      "type": "reading",
+      "title": "Read without romaji first (only kana you know)",
+      "lang": "ja-JP",
+      "lines": [
+        {
+          "text": "かぜ",
+          "gloss": "kaze",
+          "translation": "wind · 风"
+        },
+        {
+          "text": "かぎ",
+          "gloss": "kagi",
+          "translation": "key · 钥匙"
+        },
+        {
+          "text": "ひがし の やま",
+          "gloss": "higashi no yama",
+          "translation": "the mountain in the east · 东边的山"
+        },
+        {
+          "text": "よる の かぜ",
+          "gloss": "yoru no kaze",
+          "translation": "the night wind · 夜晚的风"
+        },
+        {
+          "text": "じかん が ない",
+          "gloss": "jikan ga nai",
+          "translation": "there's no time · 没有时间"
+        }
       ]
     },
     {
-      "id": "t6",
+      "id": "t5",
       "type": "speaking",
-      "prompt": "Workplace output, 30–60 sec: Monday standup. Cover today's plan / first work block / any blocker. Point → reason → example. Say it aloud before opening the script.",
-      "seconds": 60,
-      "script": "Point: Here's my Monday update: today I'll start with the first work block this morning.\nReason: I want you to know the plan for the day, and to flag any blocker early.\nExample: I don't have a blocker right now. If I need a bit of context or access, I'll ask this morning rather than wait."
+      "prompt": "Write the first Hard set once each, saying each aloud (~2 min): ぎ げ やま よる ひがし. Then the second Hard set: ざ ず ぞ かぜ. Then read the 5 lines twice, slow then normal speed. Watch the two dots on ぎ げ ざ ず ぞ. If you say one line as a sentence, give the point first (what it means), then the kana.",
+      "seconds": 180,
+      "script": "ぎ gi · げ ge · やま yama · よる yoru · ひがし higashi\nざ za · ず zu · ぞ zo · かぜ kaze\nかぜ (kaze)\nかぎ (kagi)\nひがし の やま (higashi no yama)\nよる の かぜ (yoru no kaze)\nじかん が ない (jikan ga nai)"
     },
     {
-      "id": "t7",
+      "id": "t6",
       "type": "quiz",
       "questions": [
         {
           "id": "q1",
           "type": "mc",
-          "q": "Which tone is 事 si6?",
+          "q": "Which one is ge?",
           "options": [
-            "Mid level (3)",
-            "Low flat (6)",
-            "Falling (4)"
+            "ぎ",
+            "げ",
+            "け"
           ],
           "answer": 1,
-          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+          "explain": "げ = け plus two dots (dakuten). ぎ is gi."
         },
         {
           "id": "q2",
           "type": "mc",
-          "q": "A Monday standup should cover…",
+          "q": "よる means…",
           "options": [
-            "today's plan, the first work block, and any blocker",
-            "only your weekend in detail",
-            "a full recap of last month"
+            "mountain 山",
+            "wind 风",
+            "night 夜"
           ],
-          "answer": 0,
-          "explain": "今天的计划 / 第一块工作 / 卡住的地方。Keep it short."
+          "answer": 2,
+          "explain": "よる yoru = night 夜. やま is mountain; かぜ is wind."
         },
         {
           "id": "q3",
-          "type": "mc",
-          "q": "Best order for the standup?",
-          "options": [
-            "Example → Reason → Point",
-            "Point → Reason → Example",
-            "Reason → Point"
+          "type": "typed",
+          "q": "Write wind (kaze) in hiragana.",
+          "answer": [
+            "かぜ"
           ],
-          "answer": 1,
-          "explain": "先说重点，再讲原因，最后举例。"
+          "explain": "か ka + ぜ ze = かぜ. ぜ is せ plus two dots."
         },
         {
           "id": "q4",
           "type": "mc",
-          "q": "“Emerging” means…",
+          "q": "Which one is zo?",
           "options": [
-            "already finished and filed away",
-            "coming into view after being hidden, so it can be better understood",
-            "slightly annoyed by how someone treated you"
+            "ぞ",
+            "ざ",
+            "そ"
           ],
-          "answer": 1,
-          "explain": "emerging = starting to become visible or better understood (en-0194). miffed is slightly annoyed."
+          "answer": 0,
+          "explain": "ぞ = そ plus two dots. ざ is za."
         },
         {
           "id": "q5",
-          "type": "mc",
-          "q": "“I'll flag any blocker early rather than wait” means…",
-          "options": [
-            "you'll stay silent until Friday",
-            "you'll mention a stuck point as soon as it appears, so it can be unblocked",
-            "you'll pass the whole task off your plate"
+          "type": "typed",
+          "q": "Write key (kagi) in hiragana.",
+          "answer": [
+            "かぎ"
           ],
-          "answer": 1,
-          "explain": "flag a blocker early = 有卡住的地方尽早说。Getting something off your plate is handing the task to someone else."
+          "explain": "か ka + ぎ gi = かぎ. ぎ is き plus two dots."
         }
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "mon07j"
       ]
     }
   ]
