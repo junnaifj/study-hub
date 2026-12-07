@@ -1,183 +1,142 @@
 {
- "schema": "studyhub.today.v1",
- "date": "2026-12-05",
- "slot": "weekend_test",
- "tracks": [
-  "english",
-  "korean",
-  "japanese",
-  "cantonese"
- ],
- "minutes": 30,
- "new_cards_limit": 0,
- "note": "Weekly test (每周测验), Hard-first, no new cards; minimum version = Hard cards only. 事 si6 ×3 → English Hard + recap → Korean Hard + recap → Japanese kana → Cantonese Hard + recap → 60-sec workplace line → 8-Q quiz. Minimum version is fine. 加油！",
- "tasks": [
-  {
-   "id": "t0",
-   "type": "speaking",
-   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, and not falling like 時 si4. Stay on it until three are clean.",
-   "seconds": 30,
-   "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
-  },
-  {
-   "id": "t1",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "sat05a"
-   ]
-  },
-  {
-   "id": "t2",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "sat05r"
-   ]
-  },
-  {
-   "id": "t3",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "sat05k"
-   ]
-  },
-  {
-   "id": "t4",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "sat05rk"
-   ]
-  },
-  {
-   "id": "t5",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "sat05j"
-   ]
-  },
-  {
-   "id": "t6",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "sat05j2"
-   ]
-  },
-  {
-   "id": "t7",
-   "type": "cards",
-   "deck": "cantonese",
-   "tags": [
-    "sat05y"
-   ]
-  },
-  {
-   "id": "t8",
-   "type": "cards",
-   "deck": "cantonese",
-   "tags": [
-    "sat05ry"
-   ]
-  },
-  {
-   "id": "t9",
-   "type": "speaking",
-   "prompt": "60 seconds: explain one workplace-English line, “I took the initiative to flag this to the team.” Point → reason → example. Say it aloud before opening the script.",
-   "seconds": 60,
-   "script": "Point: I took the initiative to flag this to the team. Reason: “took the initiative to” means I did it without being asked, so a risk is visible early. Example: I noticed most activity sat within two to three MTR stations, so I flagged it and suggested a narrower buffer."
-  },
-  {
-   "id": "t10",
-   "type": "quiz",
-   "questions": [
+  "schema": "studyhub.today.v1",
+  "date": "2026-12-07",
+  "slot": "morning",
+  "tracks": [
+    "english"
+  ],
+  "minutes": 20,
+  "new_cards_limit": 0,
+  "note": "Monday A, workplace English（职场英语）: 事 si6 ×3. No BBC today (no unused workplace-fitting episode). Read a short Monday update once, then Hard-first recall in two sets of 4 (confirmed Hard en-0194 plus unconfirmed en-0055, 0057, 0059, 0060 then 0062, 0186, 0192): fronts stay prompt-only; say each aloud before flipping, then a from-memory run-through. Recap en-0185, 0189, 0191, 0193 (Good on 30 Nov; later sessions unconfirmed). No new STAR cards; no new cards until Hard shrinks. Then a 30–60 sec Monday standup: today's plan / first work block / any blocker (point → reason → example). 5-Q quiz if time. Workplace slot only, not interview rehearsal. 加油！",
+  "tasks": [
     {
-     "id": "q1",
-     "type": "tone",
-     "q": "Tone number for 事 in 有咩事呀？",
-     "answer": 6,
-     "explain": "事 si6, low flat. Not 試 si3 (mid) and not 時 si4 (falling)."
+      "id": "t0",
+      "type": "speaking",
+      "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
+      "seconds": 30,
+      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
     },
     {
-     "id": "q2",
-     "type": "mc",
-     "q": "“Frazzled” means…",
-     "options": [
-      "slightly annoyed by how someone treated you",
-      "tired and anxious because you have too many things at once",
-      "measured and given a number"
-     ],
-     "answer": 1,
-     "explain": "frazzled = too many things at once (en-0186). miffed is slightly annoyed; quantified is measured and given a number."
+      "id": "t1",
+      "type": "reading",
+      "title": "Read this short Monday update once (notice the shape: today's plan / first work block / any blocker). Then go on to the cards.",
+      "lang": "en-GB",
+      "lines": [
+        {
+          "text": "Just a quick Monday update.",
+          "gloss": "周一进度说明",
+          "translation": "A short update at the start of the week."
+        },
+        {
+          "text": "Today I'll start with the first work block this morning, and I'll flag any blocker early rather than wait.",
+          "gloss": "今天先做第一块工作；有卡住的地方尽早说",
+          "translation": "Today's plan → first work block → flag a blocker early."
+        }
+      ]
     },
     {
-     "id": "q3",
-     "type": "mc",
-     "q": "“I took the initiative to flag this to the team” means…",
-     "options": [
-      "I waited until someone asked, then reported it",
-      "I raised it without being asked, so the risk is visible early",
-      "I passed the task off my plate to someone else"
-     ],
-     "answer": 1,
-     "explain": "took the initiative to + verb = did it without being asked (en-0062). Getting something off your plate is handing the task to someone else."
+      "id": "t2",
+      "type": "cards",
+      "deck": "english",
+      "tags": [
+        "mon07a"
+      ]
     },
     {
-     "id": "q4",
-     "type": "typed",
-     "q": "Jyutping for 我開緊會。(spaces between syllables).",
-     "answer": [
-      "ngo5 hoi1 gan2 wui2",
-      "ngo5hoi1gan2wui2"
-     ],
-     "explain": "我 ngo5 開 hoi1 緊 gan2 會 wui2. 開緊 marks that you are in the middle of the meeting."
+      "id": "t3",
+      "type": "cards",
+      "deck": "english",
+      "tags": [
+        "mon07b"
+      ]
     },
     {
-     "id": "q5",
-     "type": "mc",
-     "q": "可唔可以遲啲再傾？ is…",
-     "options": [
-      "a promise that you will reply later",
-      "a request to talk later, not a promise to reply",
-      "saying you are in a meeting now"
-     ],
-     "answer": 1,
-     "explain": "可唔可以遲啲再傾 is a request to talk later (yue-0082). 遲啲再覆你 is the promise to reply; 我開緊會 means you are in a meeting now."
+      "id": "t4",
+      "type": "speaking",
+      "prompt": "From memory: run through both Hard sets again. For the initiative line, say it in 3 beats (point / reason / example). For the words, say the word and its meaning. No peeking first, then check the script.",
+      "seconds": 90,
+      "script": "I derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nThen I mapped where older residents were active compared with MTR stations.\nI noticed a clear pattern: most activity happened within two to three MTR stations.\n\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer.\n\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development"
     },
     {
-     "id": "q6",
-     "type": "typed",
-     "q": "Romanise かぜ.",
-     "answer": [
-      "kaze"
-     ],
-     "explain": "か ka · ぜ ze → kaze (wind 风). ぜ is せ with two dots."
+      "id": "t5",
+      "type": "cards",
+      "deck": "english",
+      "tags": [
+        "recapmon07"
+      ]
     },
     {
-     "id": "q7",
-     "type": "typed",
-     "q": "Romanise ひがし.",
-     "answer": [
-      "higashi"
-     ],
-     "explain": "ひ hi · が ga · し shi → higashi (east 东)."
+      "id": "t6",
+      "type": "speaking",
+      "prompt": "Workplace output, 30–60 sec: Monday standup. Cover today's plan / first work block / any blocker. Point → reason → example. Say it aloud before opening the script.",
+      "seconds": 60,
+      "script": "Point: Here's my Monday update: today I'll start with the first work block this morning.\nReason: I want you to know the plan for the day, and to flag any blocker early.\nExample: I don't have a blocker right now. If I need a bit of context or access, I'll ask this morning rather than wait."
     },
     {
-     "id": "q8",
-     "type": "mc",
-     "q": "영수증 주세요 means…",
-     "options": [
-      "the hot one, please",
-      "the receipt, please",
-      "excuse me (to call staff)"
-     ],
-     "answer": 1,
-     "explain": "영수증 주세요 = the receipt, please (ko-0106). 따뜻한 걸로 주세요 is the hot one; 여기요 calls the staff."
+      "id": "t7",
+      "type": "quiz",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mc",
+          "q": "Which tone is 事 si6?",
+          "options": [
+            "Mid level (3)",
+            "Low flat (6)",
+            "Falling (4)"
+          ],
+          "answer": 1,
+          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+        },
+        {
+          "id": "q2",
+          "type": "mc",
+          "q": "A Monday standup should cover…",
+          "options": [
+            "today's plan, the first work block, and any blocker",
+            "only your weekend in detail",
+            "a full recap of last month"
+          ],
+          "answer": 0,
+          "explain": "今天的计划 / 第一块工作 / 卡住的地方。Keep it short."
+        },
+        {
+          "id": "q3",
+          "type": "mc",
+          "q": "Best order for the standup?",
+          "options": [
+            "Example → Reason → Point",
+            "Point → Reason → Example",
+            "Reason → Point"
+          ],
+          "answer": 1,
+          "explain": "先说重点，再讲原因，最后举例。"
+        },
+        {
+          "id": "q4",
+          "type": "mc",
+          "q": "“Emerging” means…",
+          "options": [
+            "already finished and filed away",
+            "coming into view after being hidden, so it can be better understood",
+            "slightly annoyed by how someone treated you"
+          ],
+          "answer": 1,
+          "explain": "emerging = starting to become visible or better understood (en-0194). miffed is slightly annoyed."
+        },
+        {
+          "id": "q5",
+          "type": "mc",
+          "q": "“I'll flag any blocker early rather than wait” means…",
+          "options": [
+            "you'll stay silent until Friday",
+            "you'll mention a stuck point as soon as it appears, so it can be unblocked",
+            "you'll pass the whole task off your plate"
+          ],
+          "answer": 1,
+          "explain": "flag a blocker early = 有卡住的地方尽早说。Getting something off your plate is handing the task to someone else."
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
