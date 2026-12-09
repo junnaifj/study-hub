@@ -1,13 +1,14 @@
 {
  "schema": "studyhub.today.v1",
  "date": "2026-12-09",
- "slot": "morning",
+ "slot": "evening",
  "tracks": [
-  "english"
+  "english",
+  "cantonese"
  ],
- "minutes": 20,
+ "minutes": 40,
  "new_cards_limit": 0,
- "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3. No BBC today (no unused workplace-fitting episode; newest ep-261203 was used Fri 4). Read a short Wednesday check-in once, then Hard-first recall: set A = confirmed Hard en-0055, 0057 (Tue 8) + recap slip-backs en-0189, 0193 (miffed / quantified); set B = en-0194 (emerging, confirmed Hard Sat 5) + unconfirmed leftovers en-0186, 0192, 0059; set C = unconfirmed leftovers en-0060, 0062. Fronts stay prompt-only; say each aloud before flipping, then a from-memory run-through. Recap en-0185, 0191 (Good 30 Nov; later unconfirmed). No new STAR cards; no new cards until Hard shrinks. Then a 30–60 sec Wednesday standup: yesterday's leftover / today's focus / any ask (point → reason → example). 5-Q quiz if time. Workplace slot only, not interview rehearsal. 加油！",
+ "note": "Wednesday combined A+B at Junnai's request: this morning's workplace English first, then tonight's Cantonese speaking. 事 si6 ×3 once at the start. English: short Wednesday check-in (no BBC), Hard-first wed09a en-0055/0057/0189/0193, wed09b en-0194/0186/0192/0059, wed09c en-0060/0062, from-memory, recapwed09 en-0185/0191, 30–60s Wednesday standup (yesterday's leftover / today's focus / any ask, point → reason → example), English quiz. Cantonese: Hard-first sat05y yue-0073 我傳咗俾你啦 / yue-0082 可唔可以遲啲再傾？ / yue-0083 我開緊會; contrast 遲啲再覆你 yue-0075 vs 可唔可以遲啲再傾？; Jyutping 我開緊會 ngo5 hoi1 gan2 wui2; recap sat05ry yue-0075–0081; shadow once; short workplace exchange with the Hard lines; Cantonese quiz. No new cards or new lines. Slot evening so this morning's morning progress key stays separate. 加油！",
  "tasks": [
   {
    "id": "t0",
@@ -143,6 +144,133 @@
      ],
      "answer": 1,
      "explain": "复述确认 (en-0191)。Handing a task to someone else = get something off your plate (en-0185)."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "type": "cards",
+   "deck": "cantonese",
+   "tags": [
+    "sat05y"
+   ]
+  },
+  {
+   "id": "t10",
+   "type": "speaking",
+   "prompt": "Contrast, say both aloud before opening the script. 遲啲再覆你。 is a promise: I'll get back to you later. 可唔可以遲啲再傾？ is a request: can we talk later? Then say the Jyutping of 我開緊會 once, syllable by syllable: ngo5 hoi1 gan2 wui2. Watch wui2 (tone 2, rising), not wui6.",
+   "seconds": 60,
+   "script": "遲啲再覆你。 ci4 di1 zoi3 fuk1 nei5 · I'll get back to you later. · 稍后再回复你。（promise to reply）\n可唔可以遲啲再傾？ ho2 m4 ho2 ji5 ci4 di1 zoi3 king1 · Can we talk later? · 可不可以晚点再聊？（request to talk later, not a promise to reply）\n\nJyutping: 我開緊會。 ngo5 hoi1 gan2 wui2 · I'm in a meeting. · 我正在开会。\n我 ngo5 · 開 hoi1 · 緊 gan2 · 會 wui2"
+  },
+  {
+   "id": "t11",
+   "type": "cards",
+   "deck": "cantonese",
+   "tags": [
+    "sat05ry"
+   ]
+  },
+  {
+   "id": "t12",
+   "type": "reading",
+   "title": "Shadow these workplace lines once (Hub Play may be silent — use the mp3 in chat: wed02_yue_lines.mp3). Characters first, then Jyutping.",
+   "lang": "zh-HK",
+   "lines": [
+    {
+     "text": "我傳咗俾你啦。",
+     "gloss": "ngo5 cyun4 zo2 bei2 nei5 laa1",
+     "translation": "I've sent it over to you. · 已经发给你了。"
+    },
+    {
+     "text": "你收到未呀？",
+     "gloss": "nei5 sau1 dou2 mei6 aa3",
+     "translation": "Have you received it yet? · 你收到了没有？"
+    },
+    {
+     "text": "可唔可以遲啲再傾？",
+     "gloss": "ho2 m4 ho2 ji5 ci4 di1 zoi3 king1",
+     "translation": "Can we talk later? · 可不可以晚点再聊？"
+    },
+    {
+     "text": "我開緊會。",
+     "gloss": "ngo5 hoi1 gan2 wui2",
+     "translation": "I'm in a meeting. · 我正在开会。"
+    },
+    {
+     "text": "遲啲再覆你。",
+     "gloss": "ci4 di1 zoi3 fuk1 nei5",
+     "translation": "I'll get back to you later. · 稍后再回复你。"
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "type": "speaking",
+   "prompt": "Short workplace exchange with the Hard lines. Say it aloud before opening the script. You have sent it and ask if they got it; they ask to talk later because they are in a meeting. Then you promise to get back later. Point first (what you want), then the reason.",
+   "seconds": 60,
+   "script": "You: 我傳咗俾你啦。你收到未呀？\n(ngo5 cyun4 zo2 bei2 nei5 laa1. nei5 sau1 dou2 mei6 aa3.)\nI've sent it over to you. Have you received it yet?\n\nThem: 可唔可以遲啲再傾？我開緊會。\n(ho2 m4 ho2 ji5 ci4 di1 zoi3 king1. ngo5 hoi1 gan2 wui2.)\nCan we talk later? I'm in a meeting.\n\nYou: 好，遲啲再覆你。\n(hou2, ci4 di1 zoi3 fuk1 nei5.)\nOK, I'll get back to you later."
+  },
+  {
+   "id": "t14",
+   "type": "quiz",
+   "questions": [
+    {
+     "id": "q6",
+     "type": "mc",
+     "q": "我傳咗俾你啦 means…",
+     "options": [
+      "Please take a look.",
+      "I've sent it over to you.",
+      "Are you free now?"
+     ],
+     "answer": 1,
+     "explain": "傳咗 cyun4 zo2 = have sent. 已经发给你了。(yue-0073)"
+    },
+    {
+     "id": "q7",
+     "type": "mc",
+     "q": "遲啲再覆你 means…",
+     "options": [
+      "I'll get back to you later.",
+      "Can we talk later?",
+      "Have you received it yet?"
+     ],
+     "answer": 0,
+     "explain": "覆 fuk1 = reply — a promise to get back (yue-0075). 可唔可以遲啲再傾？ is a request to talk later, not a promise to reply (yue-0082)."
+    },
+    {
+     "id": "q8",
+     "type": "mc",
+     "q": "可唔可以遲啲再傾？ is…",
+     "options": [
+      "a promise that you will reply later",
+      "a request to talk later, not a promise to reply",
+      "saying you are in a meeting now"
+     ],
+     "answer": 1,
+     "explain": "可唔可以遲啲再傾 is a request to talk later (yue-0082). 遲啲再覆你 is the promise to reply; 我開緊會 means you are in a meeting now."
+    },
+    {
+     "id": "q9",
+     "type": "typed",
+     "q": "Jyutping for 我開緊會。(spaces between syllables).",
+     "answer": [
+      "ngo5 hoi1 gan2 wui2",
+      "ngo5hoi1gan2wui2"
+     ],
+     "explain": "我 ngo5 開 hoi1 緊 gan2 會 wui2. 開緊 marks that you are in the middle of the meeting. (yue-0083)"
+    },
+    {
+     "id": "q10",
+     "type": "mc",
+     "q": "我開緊會 means…",
+     "options": [
+      "I'll get it done today.",
+      "I'll confirm with you.",
+      "I'm in a meeting."
+     ],
+     "answer": 2,
+     "explain": "開緊會 hoi1 gan2 wui2 = in the middle of a meeting. 我正在开会。(yue-0083)"
     }
    ]
   }
