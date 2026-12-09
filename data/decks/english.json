@@ -672,7 +672,8 @@
         "fri04a",
         "sat05a",
         "mon07a",
-        "tue08a"
+        "tue08a",
+        "wed09a"
       ]
     },
     {
@@ -705,7 +706,8 @@
         "fri04a",
         "sat05a",
         "mon07a",
-        "tue08a"
+        "tue08a",
+        "wed09a"
       ]
     },
     {
@@ -736,7 +738,8 @@
         "fri04a",
         "sat05a",
         "mon07a",
-        "tue08a"
+        "tue08a",
+        "wed09b"
       ]
     },
     {
@@ -756,7 +759,8 @@
         "fri04a",
         "sat05a",
         "mon07a",
-        "tue08a"
+        "tue08a",
+        "wed09c"
       ]
     },
     {
@@ -789,7 +793,8 @@
         "fri04b",
         "sat05a",
         "mon07b",
-        "tue08b"
+        "tue08b",
+        "wed09c"
       ]
     },
     {
@@ -2634,7 +2639,8 @@
         "recapfri04",
         "sat05r",
         "recapmon07",
-        "recaptue08"
+        "recaptue08",
+        "recapwed09"
       ]
     },
     {
@@ -2665,7 +2671,8 @@
         "fri04b",
         "sat05a",
         "mon07b",
-        "tue08b"
+        "tue08b",
+        "wed09b"
       ]
     },
     {
@@ -2728,7 +2735,8 @@
         "recapfri04",
         "sat05r",
         "recapmon07",
-        "recaptue08"
+        "recaptue08",
+        "wed09a"
       ]
     },
     {
@@ -2769,7 +2777,8 @@
         "recapfri04",
         "sat05r",
         "recapmon07",
-        "recaptue08"
+        "recaptue08",
+        "recapwed09"
       ]
     },
     {
@@ -2793,7 +2802,8 @@
         "fri04b",
         "sat05a",
         "mon07b",
-        "tue08b"
+        "tue08b",
+        "wed09b"
       ]
     },
     {
@@ -2818,7 +2828,8 @@
         "recapfri04",
         "sat05r",
         "recapmon07",
-        "recaptue08"
+        "recaptue08",
+        "wed09a"
       ]
     },
     {
@@ -2842,7 +2853,8 @@
         "fri04b",
         "sat05a",
         "mon07b",
-        "tue08b"
+        "tue08b",
+        "wed09b"
       ]
     }
   ]

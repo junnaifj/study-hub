@@ -1,13 +1,13 @@
 {
  "schema": "studyhub.today.v1",
- "date": "2026-12-08",
- "slot": "evening",
+ "date": "2026-12-09",
+ "slot": "morning",
  "tracks": [
-  "korean"
+  "english"
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Tuesday B, Korean light maintenance（韩语轻维护）. 事 si6 ×3, then Hard-first: 영수증 주세요, 따뜻한 걸로 주세요, 얼음, 일곱 — say each aloud before flipping (keep-Hard since 1 Dec; Fri 4 and Sat 5 KR unconfirmed). Recap 다섯 / 다섯 개 주세요 / 여기요 / 여섯 (Sat 5 weekend test; later unconfirmed). No new cards until this Hard set shrinks and is evidenced. Then café lines, one short speaking turn with a script, 5-Q quiz if time, finish on the Hard four. Keep it light — research after this must finish by 22:00. 加油！",
+ "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3. No BBC today (no unused workplace-fitting episode; newest ep-261203 was used Fri 4). Read a short Wednesday check-in once, then Hard-first recall: set A = confirmed Hard en-0055, 0057 (Tue 8) + recap slip-backs en-0189, 0193 (miffed / quantified); set B = en-0194 (emerging, confirmed Hard Sat 5) + unconfirmed leftovers en-0186, 0192, 0059; set C = unconfirmed leftovers en-0060, 0062. Fronts stay prompt-only; say each aloud before flipping, then a from-memory run-through. Recap en-0185, 0191 (Good 30 Nov; later unconfirmed). No new STAR cards; no new cards until Hard shrinks. Then a 30–60 sec Wednesday standup: yesterday's leftover / today's focus / any ask (point → reason → example). 5-Q quiz if time. Workplace slot only, not interview rehearsal. 加油！",
  "tasks": [
   {
    "id": "t0",
@@ -18,62 +18,70 @@
   },
   {
    "id": "t1",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "tue08k"
+   "type": "reading",
+   "title": "Read this short Wednesday check-in once, aloud (notice the shape: yesterday's leftover / today's focus / any ask). Then go on to the cards.",
+   "lang": "en-GB",
+   "lines": [
+    {
+     "text": "Quick Wednesday check-in from me.",
+     "gloss": "周三进度说明",
+     "translation": "A short update in the middle of the week."
+    },
+    {
+     "text": "Yesterday I got through most of my list, but one item is still open, so today I'll finish that first and then move on to the next task. If anything changes on your side, could you let me know before lunch?",
+     "gloss": "昨天大部分做完了，还有一项没完成；今天先把它收尾；如果你那边有变化，午饭前告诉我好吗？",
+     "translation": "Yesterday's leftover → today's focus → a polite ask."
+    }
    ]
   },
   {
    "id": "t2",
    "type": "cards",
-   "deck": "korean",
+   "deck": "english",
    "tags": [
-    "recaptue08k"
+    "wed09a"
    ]
   },
   {
    "id": "t3",
-   "type": "reading",
-   "title": "Read aloud: café lines (Hangul first, then check the gloss). Same café set as Fri 4, in a new order.",
-   "lang": "ko-KR",
-   "lines": [
-    {
-     "text": "여기요. 얼음 주세요.",
-     "gloss": "yeogiyo. eoreum juseyo.",
-     "translation": "Excuse me. Ice, please. · 喂，请加冰。"
-    },
-    {
-     "text": "따뜻한 걸로 주세요.",
-     "gloss": "ttatteuthan geollo juseyo.",
-     "translation": "The hot one, please. · 请来热的。"
-    },
-    {
-     "text": "일곱 개 주세요.",
-     "gloss": "ilgop gae juseyo.",
-     "translation": "Seven, please. · 请给我七个。"
-    },
-    {
-     "text": "여섯 개 주세요. 영수증 주세요.",
-     "gloss": "yeoseot gae juseyo. yeongsujeung juseyo.",
-     "translation": "Six, please. The receipt, please. · 请给我六个。请给我收据。"
-    },
-    {
-     "text": "다섯 개 주세요.",
-     "gloss": "daseot gae juseyo.",
-     "translation": "Five, please. · 请给我五个。"
-    }
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed09b"
    ]
   },
   {
    "id": "t4",
-   "type": "speaking",
-   "prompt": "Café speaking, about 2 min. Say the Hard four once each before you look: 영수증 주세요 · 따뜻한 걸로 주세요 · 얼음 · 일곱. Then play the customer: call the staff, ask for the hot one, ask for ice, ask for seven, ask for the receipt. Point → reason → example on why 얼음 ends in m. Open the script only after you try.",
-   "seconds": 120,
-   "script": "Hard four: 영수증 주세요 yeongsujeung juseyo · 따뜻한 걸로 주세요 ttatteuthan geollo juseyo · 얼음 eoreum · 일곱 ilgop.\nCustomer turn: 여기요. 따뜻한 걸로 주세요. 얼음 주세요. 일곱 개 주세요. 영수증 주세요.\n(Excuse me. The hot one, please. Ice, please. Seven, please. The receipt, please. · 喂。请来热的。请加冰。请给我七个。请给我收据。)\nExplanation: Point: 얼음 ends in an m sound. Reason: ㅁ at the bottom of a block (batchim) is pronounced m. Example: 얼음 = eoreum, like 김 and 밤."
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed09c"
+   ]
   },
   {
    "id": "t5",
+   "type": "speaking",
+   "prompt": "From memory: run through the three Hard sets again, in order A → B → C. For the lines, say them in 3 beats where you can (point / reason / example). For the words (miffed, quantified, emerging, frazzled, correlation), say the word and its meaning. No peeking first, then check the script.",
+   "seconds": 90,
+   "script": "Set A\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet B\nemerging — coming into view after being hidden, allowing a better understanding or development\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nThen I mapped where older residents were active compared with MTR stations.\n\nSet C\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
+  },
+  {
+   "id": "t6",
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "recapwed09"
+   ]
+  },
+  {
+   "id": "t7",
+   "type": "speaking",
+   "prompt": "Workplace output, 30–60 sec: Wednesday standup. Cover yesterday's leftover / today's focus / any ask. Point → reason → example. Say it aloud before opening the script. Use your own real leftover if you like.",
+   "seconds": 60,
+   "script": "Point: Here's my Wednesday update: yesterday I got through most of my list, but one item is still open, so today I'll finish that first.\nReason: I want to close yesterday's leftover before I start the next task, so nothing gets left behind.\nExample: One small ask: if anything changes on your side, could you let me know before lunch?"
+  },
+  {
+   "id": "t8",
    "type": "quiz",
    "questions": [
     {
@@ -91,56 +99,51 @@
     {
      "id": "q2",
      "type": "mc",
-     "q": "얼음 means…",
+     "q": "A Wednesday standup today should cover…",
      "options": [
-      "ice",
-      "seven",
-      "the receipt, please"
+      "yesterday's leftover, today's focus, and any ask",
+      "only your weekend plans",
+      "a full recap of last month"
      ],
      "answer": 0,
-     "explain": "얼음 eoreum = ice 冰. 일곱 is seven; 영수증 주세요 is the receipt, please."
+     "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Keep it short."
     },
     {
      "id": "q3",
-     "type": "typed",
-     "q": "Write 'the hot one, please' in Hangul.",
-     "answer": [
-      "따뜻한 걸로 주세요"
+     "type": "mc",
+     "q": "Best order for the standup?",
+     "options": [
+      "Example → Reason → Point",
+      "Point → Reason → Example",
+      "Reason → Point"
      ],
-     "explain": "따뜻한 걸로 주세요 ttatteuthan geollo juseyo = the hot one, please. 请来热的。"
+     "answer": 1,
+     "explain": "先说重点，再讲原因，最后举例。"
     },
     {
      "id": "q4",
      "type": "mc",
-     "q": "The final sound of 얼음 is…",
+     "q": "“Miffed” means…",
      "options": [
-      "p",
-      "t",
-      "m"
+      "slightly annoyed by how someone treated you",
+      "measured and given a number",
+      "tired and anxious because you have too many things at once"
      ],
-     "answer": 2,
-     "explain": "ㅁ at the bottom of a block sounds like m: 얼음 = eoreum."
+     "answer": 0,
+     "explain": "miffed = 有点恼火（比 angry 轻很多）(en-0189). quantified = 被量化 (en-0193); frazzled = 又累又烦躁 (en-0186)."
     },
     {
      "id": "q5",
      "type": "mc",
-     "q": "일곱 means…",
+     "q": "“Just to confirm I've got this right: …” is used to…",
      "options": [
-      "five",
-      "six",
-      "seven"
+      "end a meeting early",
+      "check back that you understood a process correctly",
+      "hand a task to someone else"
      ],
-     "answer": 2,
-     "explain": "일곱 ilgop = seven 七. Final ㅂ → p. 다섯 five, 여섯 six."
+     "answer": 1,
+     "explain": "复述确认 (en-0191)。Handing a task to someone else = get something off your plate (en-0185)."
     }
-   ]
-  },
-  {
-   "id": "t6",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "tue08k"
    ]
   }
  ]
