@@ -1,14 +1,13 @@
 {
  "schema": "studyhub.today.v1",
- "date": "2026-12-09",
- "slot": "evening",
+ "date": "2026-12-10",
+ "slot": "morning",
  "tracks": [
-  "english",
-  "cantonese"
+  "english"
  ],
- "minutes": 40,
+ "minutes": 20,
  "new_cards_limit": 0,
- "note": "Wednesday combined A+B at Junnai's request: this morning's workplace English first, then tonight's Cantonese speaking. 事 si6 ×3 once at the start. English: short Wednesday check-in (no BBC), Hard-first wed09a en-0055/0057/0189/0193, wed09b en-0194/0186/0192/0059, wed09c en-0060/0062, from-memory, recapwed09 en-0185/0191, 30–60s Wednesday standup (yesterday's leftover / today's focus / any ask, point → reason → example), English quiz. Cantonese: Hard-first sat05y yue-0073 我傳咗俾你啦 / yue-0082 可唔可以遲啲再傾？ / yue-0083 我開緊會; contrast 遲啲再覆你 yue-0075 vs 可唔可以遲啲再傾？; Jyutping 我開緊會 ngo5 hoi1 gan2 wui2; recap sat05ry yue-0075–0081; shadow once; short workplace exchange with the Hard lines; Cantonese quiz. No new cards or new lines. Slot evening so this morning's morning progress key stays separate. 加油！",
+ "note": "Thursday A, workplace English（职场英语）: 事 si6 ×3. No BBC (Thu). Read a two-line Thursday check-in once, then Hard-first recall in three sets: set A = confirmed Hard en-0055, 0057 (Tue 8) + recap slip-backs en-0189, 0193 (miffed / quantified); set B = en-0194 (emerging, confirmed Hard Sat 5) + unconfirmed leftovers en-0059, 0186, 0192; set C = unconfirmed leftovers en-0060, 0062. Wed 9 English results still pending, so Hard is unchanged. Fronts stay prompt-only; say each aloud before flipping, then a from-memory run-through. Recap en-0185, 0191 (Good 30 Nov; later unconfirmed). No new cards. Then a 30–60 sec Thursday standup: yesterday / today / any blocker (point → reason → example). 5-Q quiz if time. Workplace slot only, not interview rehearsal. 加油！",
  "tasks": [
   {
    "id": "t0",
@@ -20,18 +19,18 @@
   {
    "id": "t1",
    "type": "reading",
-   "title": "Read this short Wednesday check-in once, aloud (notice the shape: yesterday's leftover / today's focus / any ask). Then go on to the cards.",
+   "title": "Read this two-line Thursday check-in once, aloud (notice the shape: yesterday / today / any blocker). Then go on to the cards.",
    "lang": "en-GB",
    "lines": [
     {
-     "text": "Quick Wednesday check-in from me.",
-     "gloss": "周三进度说明",
-     "translation": "A short update in the middle of the week."
+     "text": "Here's my Thursday check-in.",
+     "gloss": "周四进度说明",
+     "translation": "A short update later in the week."
     },
     {
-     "text": "Yesterday I got through most of my list, but one item is still open, so today I'll finish that first and then move on to the next task. If anything changes on your side, could you let me know before lunch?",
-     "gloss": "昨天大部分做完了，还有一项没完成；今天先把它收尾；如果你那边有变化，午饭前告诉我好吗？",
-     "translation": "Yesterday's leftover → today's focus → a polite ask."
+     "text": "Yesterday I finished the first draft and shared it for feedback. Today I'll go through the comments and update it. I don't have a blocker at the moment, but if the feedback is late, I'll flag it this morning.",
+     "gloss": "昨天完成初稿并分享征求意见；今天看反馈并修改；目前没有卡住的地方，但如果反馈晚到，我会上午提出来。",
+     "translation": "Yesterday → today → any blocker."
     }
    ]
   },
@@ -62,9 +61,9 @@
   {
    "id": "t5",
    "type": "speaking",
-   "prompt": "From memory: run through the three Hard sets again, in order A → B → C. For the lines, say them in 3 beats where you can (point / reason / example). For the words (miffed, quantified, emerging, frazzled, correlation), say the word and its meaning. No peeking first, then check the script.",
+   "prompt": "From memory: run through the three Hard sets again, in order A → B → C. Cue yourself with the situation only (for example: 'street-level imagery, formal'). For the lines, say them in 3 beats where you can (point / reason / example). For the words (miffed, quantified, emerging, frazzled, correlation), say the word and its meaning. No peeking first, then check the script.",
    "seconds": 90,
-   "script": "Set A\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet B\nemerging — coming into view after being hidden, allowing a better understanding or development\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nThen I mapped where older residents were active compared with MTR stations.\n\nSet C\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
+   "script": "Set A\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet B\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development\n\nSet C\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
   },
   {
    "id": "t6",
@@ -77,9 +76,9 @@
   {
    "id": "t7",
    "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Wednesday standup. Cover yesterday's leftover / today's focus / any ask. Point → reason → example. Say it aloud before opening the script. Use your own real leftover if you like.",
+   "prompt": "Workplace output, 30–60 sec: Thursday standup. Cover yesterday / today / any blocker. Point → reason → example. Say it aloud before opening the script. Use your own real yesterday and today if you like.",
    "seconds": 60,
-   "script": "Point: Here's my Wednesday update: yesterday I got through most of my list, but one item is still open, so today I'll finish that first.\nReason: I want to close yesterday's leftover before I start the next task, so nothing gets left behind.\nExample: One small ask: if anything changes on your side, could you let me know before lunch?"
+   "script": "Point: Here's my Thursday update: yesterday I finished the first draft and shared it for feedback, and today I'll go through the comments and update it.\nReason: I want to keep the next version moving before the end of the week, and to flag anything that might hold it up.\nExample: I don't have a blocker at the moment. If the feedback isn't in by lunch, I'll check this morning rather than wait."
   },
   {
    "id": "t8",
@@ -100,14 +99,14 @@
     {
      "id": "q2",
      "type": "mc",
-     "q": "A Wednesday standup today should cover…",
+     "q": "A Thursday standup today should cover…",
      "options": [
-      "yesterday's leftover, today's focus, and any ask",
+      "yesterday, today, and any blocker",
       "only your weekend plans",
       "a full recap of last month"
      ],
      "answer": 0,
-     "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Keep it short."
+     "explain": "昨天 / 今天 / 卡住的地方。Keep it short."
     },
     {
      "id": "q3",
@@ -124,153 +123,26 @@
     {
      "id": "q4",
      "type": "mc",
-     "q": "“Miffed” means…",
+     "q": "“Quantified” means…",
      "options": [
       "slightly annoyed by how someone treated you",
-      "measured and given a number",
-      "tired and anxious because you have too many things at once"
+      "measured and given a number or a value",
+      "starting to become visible or better understood"
      ],
-     "answer": 0,
-     "explain": "miffed = 有点恼火（比 angry 轻很多）(en-0189). quantified = 被量化 (en-0193); frazzled = 又累又烦躁 (en-0186)."
+     "answer": 1,
+     "explain": "quantified = 被量化 (en-0193). miffed = 有点恼火 (en-0189); emerging = 正在显现的 (en-0194)."
     },
     {
      "id": "q5",
      "type": "mc",
-     "q": "“Just to confirm I've got this right: …” is used to…",
+     "q": "A blocker in a standup is…",
      "options": [
-      "end a meeting early",
-      "check back that you understood a process correctly",
-      "hand a task to someone else"
-     ],
-     "answer": 1,
-     "explain": "复述确认 (en-0191)。Handing a task to someone else = get something off your plate (en-0185)."
-    }
-   ]
-  },
-  {
-   "id": "t9",
-   "type": "cards",
-   "deck": "cantonese",
-   "tags": [
-    "sat05y"
-   ]
-  },
-  {
-   "id": "t10",
-   "type": "speaking",
-   "prompt": "Contrast, say both aloud before opening the script. 遲啲再覆你。 is a promise: I'll get back to you later. 可唔可以遲啲再傾？ is a request: can we talk later? Then say the Jyutping of 我開緊會 once, syllable by syllable: ngo5 hoi1 gan2 wui2. Watch wui2 (tone 2, rising), not wui6.",
-   "seconds": 60,
-   "script": "遲啲再覆你。 ci4 di1 zoi3 fuk1 nei5 · I'll get back to you later. · 稍后再回复你。（promise to reply）\n可唔可以遲啲再傾？ ho2 m4 ho2 ji5 ci4 di1 zoi3 king1 · Can we talk later? · 可不可以晚点再聊？（request to talk later, not a promise to reply）\n\nJyutping: 我開緊會。 ngo5 hoi1 gan2 wui2 · I'm in a meeting. · 我正在开会。\n我 ngo5 · 開 hoi1 · 緊 gan2 · 會 wui2"
-  },
-  {
-   "id": "t11",
-   "type": "cards",
-   "deck": "cantonese",
-   "tags": [
-    "sat05ry"
-   ]
-  },
-  {
-   "id": "t12",
-   "type": "reading",
-   "title": "Shadow these workplace lines once (Hub Play may be silent — use the mp3 in chat: wed02_yue_lines.mp3). Characters first, then Jyutping.",
-   "lang": "zh-HK",
-   "lines": [
-    {
-     "text": "我傳咗俾你啦。",
-     "gloss": "ngo5 cyun4 zo2 bei2 nei5 laa1",
-     "translation": "I've sent it over to you. · 已经发给你了。"
-    },
-    {
-     "text": "你收到未呀？",
-     "gloss": "nei5 sau1 dou2 mei6 aa3",
-     "translation": "Have you received it yet? · 你收到了没有？"
-    },
-    {
-     "text": "可唔可以遲啲再傾？",
-     "gloss": "ho2 m4 ho2 ji5 ci4 di1 zoi3 king1",
-     "translation": "Can we talk later? · 可不可以晚点再聊？"
-    },
-    {
-     "text": "我開緊會。",
-     "gloss": "ngo5 hoi1 gan2 wui2",
-     "translation": "I'm in a meeting. · 我正在开会。"
-    },
-    {
-     "text": "遲啲再覆你。",
-     "gloss": "ci4 di1 zoi3 fuk1 nei5",
-     "translation": "I'll get back to you later. · 稍后再回复你。"
-    }
-   ]
-  },
-  {
-   "id": "t13",
-   "type": "speaking",
-   "prompt": "Short workplace exchange with the Hard lines. Say it aloud before opening the script. You have sent it and ask if they got it; they ask to talk later because they are in a meeting. Then you promise to get back later. Point first (what you want), then the reason.",
-   "seconds": 60,
-   "script": "You: 我傳咗俾你啦。你收到未呀？\n(ngo5 cyun4 zo2 bei2 nei5 laa1. nei5 sau1 dou2 mei6 aa3.)\nI've sent it over to you. Have you received it yet?\n\nThem: 可唔可以遲啲再傾？我開緊會。\n(ho2 m4 ho2 ji5 ci4 di1 zoi3 king1. ngo5 hoi1 gan2 wui2.)\nCan we talk later? I'm in a meeting.\n\nYou: 好，遲啲再覆你。\n(hou2, ci4 di1 zoi3 fuk1 nei5.)\nOK, I'll get back to you later."
-  },
-  {
-   "id": "t14",
-   "type": "quiz",
-   "questions": [
-    {
-     "id": "q6",
-     "type": "mc",
-     "q": "我傳咗俾你啦 means…",
-     "options": [
-      "Please take a look.",
-      "I've sent it over to you.",
-      "Are you free now?"
-     ],
-     "answer": 1,
-     "explain": "傳咗 cyun4 zo2 = have sent. 已经发给你了。(yue-0073)"
-    },
-    {
-     "id": "q7",
-     "type": "mc",
-     "q": "遲啲再覆你 means…",
-     "options": [
-      "I'll get back to you later.",
-      "Can we talk later?",
-      "Have you received it yet?"
+      "something stopping you from moving forward with a task",
+      "a meeting that finished early",
+      "a task you already finished yesterday"
      ],
      "answer": 0,
-     "explain": "覆 fuk1 = reply — a promise to get back (yue-0075). 可唔可以遲啲再傾？ is a request to talk later, not a promise to reply (yue-0082)."
-    },
-    {
-     "id": "q8",
-     "type": "mc",
-     "q": "可唔可以遲啲再傾？ is…",
-     "options": [
-      "a promise that you will reply later",
-      "a request to talk later, not a promise to reply",
-      "saying you are in a meeting now"
-     ],
-     "answer": 1,
-     "explain": "可唔可以遲啲再傾 is a request to talk later (yue-0082). 遲啲再覆你 is the promise to reply; 我開緊會 means you are in a meeting now."
-    },
-    {
-     "id": "q9",
-     "type": "typed",
-     "q": "Jyutping for 我開緊會。(spaces between syllables).",
-     "answer": [
-      "ngo5 hoi1 gan2 wui2",
-      "ngo5hoi1gan2wui2"
-     ],
-     "explain": "我 ngo5 開 hoi1 緊 gan2 會 wui2. 開緊 marks that you are in the middle of the meeting. (yue-0083)"
-    },
-    {
-     "id": "q10",
-     "type": "mc",
-     "q": "我開緊會 means…",
-     "options": [
-      "I'll get it done today.",
-      "I'll confirm with you.",
-      "I'm in a meeting."
-     ],
-     "answer": 2,
-     "explain": "開緊會 hoi1 gan2 wui2 = in the middle of a meeting. 我正在开会。(yue-0083)"
+     "explain": "blocker = 阻碍、卡住你的事情。Say it early so someone can help."
     }
    ]
   }
