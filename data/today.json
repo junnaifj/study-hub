@@ -1,150 +1,153 @@
 {
- "schema": "studyhub.today.v1",
- "date": "2026-12-10",
- "slot": "morning",
- "tracks": [
-  "english"
- ],
- "minutes": 20,
- "new_cards_limit": 0,
- "note": "Thursday A, workplace English（职场英语）: 事 si6 ×3. No BBC (Thu). Read a two-line Thursday check-in once, then Hard-first recall in three sets: set A = confirmed Hard en-0055, 0057 (Tue 8) + recap slip-backs en-0189, 0193 (miffed / quantified); set B = en-0194 (emerging, confirmed Hard Sat 5) + unconfirmed leftovers en-0059, 0186, 0192; set C = unconfirmed leftovers en-0060, 0062. Wed 9 English results still pending, so Hard is unchanged. Fronts stay prompt-only; say each aloud before flipping, then a from-memory run-through. Recap en-0185, 0191 (Good 30 Nov; later unconfirmed). No new cards. Then a 30–60 sec Thursday standup: yesterday / today / any blocker (point → reason → example). 5-Q quiz if time. Workplace slot only, not interview rehearsal. 加油！",
- "tasks": [
-  {
-   "id": "t0",
-   "type": "speaking",
-   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
-   "seconds": 30,
-   "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
-  },
-  {
-   "id": "t1",
-   "type": "reading",
-   "title": "Read this two-line Thursday check-in once, aloud (notice the shape: yesterday / today / any blocker). Then go on to the cards.",
-   "lang": "en-GB",
-   "lines": [
+  "schema": "studyhub.today.v1",
+  "date": "2026-12-10",
+  "slot": "evening",
+  "tracks": [
+    "japanese"
+  ],
+  "minutes": 20,
+  "new_cards_limit": 0,
+  "note": "Thursday B, Japanese light maintenance（日语轻维护）. 事 si6 ×3, then Hard-first: ぎ げ やま よる ひがし (ぎ げ confirmed Hard Sat 5; やま よる ひがし still unconfirmed) — say each aloud before flipping. Then the second Hard set ざ ず ぞ かぜ (confirmed Hard Sat 5). Recap かぎ じ ぜ じかん あじ (Good on Fri 27 Nov; later unconfirmed). No new cards; だ行 still waits. Then read 5 lines (new order), write + read aloud, 5-Q quiz if time, and the first Hard set again at the end. Research tonight must finish by 22:00, so keep it light. 先难后新，加油！",
+  "tasks": [
     {
-     "text": "Here's my Thursday check-in.",
-     "gloss": "周四进度说明",
-     "translation": "A short update later in the week."
+      "id": "t0",
+      "type": "speaking",
+      "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
+      "seconds": 30,
+      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
     },
     {
-     "text": "Yesterday I finished the first draft and shared it for feedback. Today I'll go through the comments and update it. I don't have a blocker at the moment, but if the feedback is late, I'll flag it this morning.",
-     "gloss": "昨天完成初稿并分享征求意见；今天看反馈并修改；目前没有卡住的地方，但如果反馈晚到，我会上午提出来。",
-     "translation": "Yesterday → today → any blocker."
+      "id": "t1",
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "thu10j"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "thu10jb"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "recapthu10j"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "reading",
+      "title": "Read without romaji first (only kana you know). The same Hard and recap words, in a new order.",
+      "lang": "ja-JP",
+      "lines": [
+        {
+          "text": "ぎ と げ",
+          "gloss": "gi to ge",
+          "translation": "gi and ge · ぎ 和 げ"
+        },
+        {
+          "text": "あじ",
+          "gloss": "aji",
+          "translation": "taste · 味道"
+        },
+        {
+          "text": "かぎ と じかん",
+          "gloss": "kagi to jikan",
+          "translation": "key and time · 钥匙和时间"
+        },
+        {
+          "text": "よる の かぜ",
+          "gloss": "yoru no kaze",
+          "translation": "the night wind · 夜晚的风"
+        },
+        {
+          "text": "ひがし の やま",
+          "gloss": "higashi no yama",
+          "translation": "the mountain in the east · 东边的山"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "speaking",
+      "prompt": "Write + read, about 3 min. Write the first Hard set once each, saying each aloud as you write: ぎ げ やま よる ひがし. Then the second Hard set: ざ ず ぞ かぜ. Then read the 5 lines twice, slow then normal speed. Watch the two dots (dakuten) on ぎ げ ざ ず ぞ. If you say one line as a sentence, give the point first (what it means), then the kana. Open the script only after you try.",
+      "seconds": 180,
+      "script": "ぎ gi · げ ge · やま yama · よる yoru · ひがし higashi\nざ za · ず zu · ぞ zo · かぜ kaze\nぎ と げ (gi to ge) — gi and ge\nあじ (aji) — taste 味道\nかぎ と じかん (kagi to jikan) — key and time 钥匙和时间\nよる の かぜ (yoru no kaze) — the night wind 夜晚的风\nひがし の やま (higashi no yama) — the mountain in the east 东边的山"
+    },
+    {
+      "id": "t6",
+      "type": "quiz",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mc",
+          "q": "Which tone is 事 si6?",
+          "options": [
+            "Mid level (3)",
+            "Low flat (6)",
+            "Falling (4)"
+          ],
+          "answer": 1,
+          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+        },
+        {
+          "id": "q2",
+          "type": "mc",
+          "q": "Which one is zu?",
+          "options": [
+            "す",
+            "ず",
+            "ぞ"
+          ],
+          "answer": 1,
+          "explain": "ず = す plus two dots (dakuten). ぞ is zo."
+        },
+        {
+          "id": "q3",
+          "type": "typed",
+          "q": "Write taste (aji) in hiragana.",
+          "answer": [
+            "あじ"
+          ],
+          "explain": "あ a + じ ji = あじ aji, taste 味道."
+        },
+        {
+          "id": "q4",
+          "type": "mc",
+          "q": "ひがし means…",
+          "options": [
+            "west 西",
+            "east 东",
+            "key 钥匙"
+          ],
+          "answer": 1,
+          "explain": "ひがし higashi = east 东. かぎ is key."
+        },
+        {
+          "id": "q5",
+          "type": "typed",
+          "q": "Write 'gi and ge' in hiragana, with と in the middle.",
+          "answer": [
+            "ぎ と げ",
+            "ぎとげ"
+          ],
+          "explain": "ぎ gi + と to + げ ge. Both ぎ and げ are き / け plus two dots."
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "cards",
+      "deck": "japanese",
+      "tags": [
+        "thu10j"
+      ]
     }
-   ]
-  },
-  {
-   "id": "t2",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed09a"
-   ]
-  },
-  {
-   "id": "t3",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed09b"
-   ]
-  },
-  {
-   "id": "t4",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed09c"
-   ]
-  },
-  {
-   "id": "t5",
-   "type": "speaking",
-   "prompt": "From memory: run through the three Hard sets again, in order A → B → C. Cue yourself with the situation only (for example: 'street-level imagery, formal'). For the lines, say them in 3 beats where you can (point / reason / example). For the words (miffed, quantified, emerging, frazzled, correlation), say the word and its meaning. No peeking first, then check the script.",
-   "seconds": 90,
-   "script": "Set A\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet B\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development\n\nSet C\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
-  },
-  {
-   "id": "t6",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "recapwed09"
-   ]
-  },
-  {
-   "id": "t7",
-   "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Thursday standup. Cover yesterday / today / any blocker. Point → reason → example. Say it aloud before opening the script. Use your own real yesterday and today if you like.",
-   "seconds": 60,
-   "script": "Point: Here's my Thursday update: yesterday I finished the first draft and shared it for feedback, and today I'll go through the comments and update it.\nReason: I want to keep the next version moving before the end of the week, and to flag anything that might hold it up.\nExample: I don't have a blocker at the moment. If the feedback isn't in by lunch, I'll check this morning rather than wait."
-  },
-  {
-   "id": "t8",
-   "type": "quiz",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "mc",
-     "q": "Which tone is 事 si6?",
-     "options": [
-      "Mid level (3)",
-      "Low flat (6)",
-      "Falling (4)"
-     ],
-     "answer": 1,
-     "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
-    },
-    {
-     "id": "q2",
-     "type": "mc",
-     "q": "A Thursday standup today should cover…",
-     "options": [
-      "yesterday, today, and any blocker",
-      "only your weekend plans",
-      "a full recap of last month"
-     ],
-     "answer": 0,
-     "explain": "昨天 / 今天 / 卡住的地方。Keep it short."
-    },
-    {
-     "id": "q3",
-     "type": "mc",
-     "q": "Best order for the standup?",
-     "options": [
-      "Example → Reason → Point",
-      "Point → Reason → Example",
-      "Reason → Point"
-     ],
-     "answer": 1,
-     "explain": "先说重点，再讲原因，最后举例。"
-    },
-    {
-     "id": "q4",
-     "type": "mc",
-     "q": "“Quantified” means…",
-     "options": [
-      "slightly annoyed by how someone treated you",
-      "measured and given a number or a value",
-      "starting to become visible or better understood"
-     ],
-     "answer": 1,
-     "explain": "quantified = 被量化 (en-0193). miffed = 有点恼火 (en-0189); emerging = 正在显现的 (en-0194)."
-    },
-    {
-     "id": "q5",
-     "type": "mc",
-     "q": "A blocker in a standup is…",
-     "options": [
-      "something stopping you from moving forward with a task",
-      "a meeting that finished early",
-      "a task you already finished yesterday"
-     ],
-     "answer": 0,
-     "explain": "blocker = 阻碍、卡住你的事情。Say it early so someone can help."
-    }
-   ]
-  }
- ]
+  ]
 }
