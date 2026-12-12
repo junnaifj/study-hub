@@ -1,153 +1,240 @@
 {
-  "schema": "studyhub.today.v1",
-  "date": "2026-12-10",
-  "slot": "evening",
-  "tracks": [
-    "japanese"
-  ],
-  "minutes": 20,
-  "new_cards_limit": 0,
-  "note": "Thursday B, Japanese light maintenance（日语轻维护）. 事 si6 ×3, then Hard-first: ぎ げ やま よる ひがし (ぎ げ confirmed Hard Sat 5; やま よる ひがし still unconfirmed) — say each aloud before flipping. Then the second Hard set ざ ず ぞ かぜ (confirmed Hard Sat 5). Recap かぎ じ ぜ じかん あじ (Good on Fri 27 Nov; later unconfirmed). No new cards; だ行 still waits. Then read 5 lines (new order), write + read aloud, 5-Q quiz if time, and the first Hard set again at the end. Research tonight must finish by 22:00, so keep it light. 先难后新，加油！",
-  "tasks": [
+ "schema": "studyhub.today.v1",
+ "date": "2026-12-12",
+ "slot": "weekend_test",
+ "tracks": [
+  "english",
+  "korean",
+  "japanese",
+  "cantonese"
+ ],
+ "minutes": 30,
+ "new_cards_limit": 0,
+ "note": "Saturday weekly test (周六周测), Hard-first, no new cards. Low-energy minimum = Hard cards only (~15 min). 事 si6 ×3 → English Hard + recap → Korean Hard + recap → Japanese kana Hard + recap → Cantonese Hard + recap → 60-sec workplace line (point → reason → example) → 8-Q mixed quiz → Hard cards again. Please rate every card, then Copy summary. 周末愉快，加油！🦉",
+ "tasks": [
+  {
+   "id": "t0",
+   "type": "speaking",
+   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, and not falling like 時 si4. Stay on it until three are clean.",
+   "seconds": 30,
+   "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
+  },
+  {
+   "id": "t1",
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed09b"
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed09c"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed09a"
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "recapwed09"
+   ]
+  },
+  {
+   "id": "t5",
+   "type": "cards",
+   "deck": "korean",
+   "tags": [
+    "sat05k"
+   ]
+  },
+  {
+   "id": "t6",
+   "type": "cards",
+   "deck": "korean",
+   "tags": [
+    "sat05rk"
+   ]
+  },
+  {
+   "id": "t7",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "thu10j"
+   ]
+  },
+  {
+   "id": "t8",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "thu10jb"
+   ]
+  },
+  {
+   "id": "t9",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "recapthu10j"
+   ]
+  },
+  {
+   "id": "t10",
+   "type": "speaking",
+   "prompt": "Japanese reading, about 1 min. Read each word aloud, then say its meaning: かぜ · かぎ · じかん · あじ · よる の かぜ. Watch the two dots (dakuten 浊音): か → が, し → じ, せ → ぜ. Open the script only after you try.",
+   "seconds": 60,
+   "script": "かぜ kaze wind 风 · かぎ kagi key 钥匙 · じかん jikan time 时间 · あじ aji taste 味道 · よる の かぜ yoru no kaze the night wind 夜里的风"
+  },
+  {
+   "id": "t11",
+   "type": "cards",
+   "deck": "cantonese",
+   "tags": [
+    "sat05y"
+   ]
+  },
+  {
+   "id": "t12",
+   "type": "speaking",
+   "prompt": "Cantonese contrast + Jyutping, about 1 min. Say both lines and explain the difference: 可唔可以遲啲再傾？ vs 遲啲再覆你。 Then say 我開緊會。 and give its Jyutping from memory. Open the script only after you try.",
+   "seconds": 60,
+   "script": "可唔可以遲啲再傾？ ho2 m4 ho2 ji5 ci4 di1 zoi3 king1 = Can we talk later? (a request to talk later 可不可以晚点再聊？)\n遲啲再覆你。 ci4 di1 zoi3 fuk1 nei5 = I'll get back to you later. (a promise to reply 稍后再回复你。)\nDifference: 傾 king1 = talk/chat, so the first is asking for a later conversation; 覆 fuk1 = reply, so the second promises a reply.\n我開緊會。 ngo5 hoi1 gan2 wui2 = I'm in a meeting. 我正在开会。"
+  },
+  {
+   "id": "t13",
+   "type": "cards",
+   "deck": "cantonese",
+   "tags": [
+    "sat05ry"
+   ]
+  },
+  {
+   "id": "t14",
+   "type": "speaking",
+   "prompt": "60 seconds, workplace English: say what you finished this week and what's first on Monday. Point → reason → example. Try to use one line from your Hard cards (for example “compared with”, “I noticed a clear pattern”, “took the initiative”). Say it aloud before opening the script.",
+   "seconds": 60,
+   "script": "Point: This week I finished checking the visa files for the new intake, and on Monday I'll start the follow-up list.\nReason: Finishing the check first means the follow-up list is based on clean data, compared with last month, when we followed up before checking.\nExample: I noticed a clear pattern: most missing documents were the same two items, so I took the initiative to flag this to the team and suggest one checklist for both."
+  },
+  {
+   "id": "t15",
+   "type": "quiz",
+   "questions": [
     {
-      "id": "t0",
-      "type": "speaking",
-      "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
-      "seconds": 30,
-      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
+     "id": "q1",
+     "type": "tone",
+     "q": "Tone number for 事 in 有咩事呀？",
+     "answer": 6,
+     "explain": "事 si6, low flat 低平调. Not 試 si3 (mid) and not 時 si4 (falling)."
     },
     {
-      "id": "t1",
-      "type": "cards",
-      "deck": "japanese",
-      "tags": [
-        "thu10j"
-      ]
+     "id": "q2",
+     "type": "mc",
+     "q": "“Quantified” means…",
+     "options": [
+      "starting to become visible or better understood",
+      "measured and given a number",
+      "a link between two things"
+     ],
+     "answer": 1,
+     "explain": "quantified = measured and given a number (en-0193). emerging = starting to become visible (en-0194); correlation = a link between two things (en-0192)."
     },
     {
-      "id": "t2",
-      "type": "cards",
-      "deck": "japanese",
-      "tags": [
-        "thu10jb"
-      ]
+     "id": "q3",
+     "type": "mc",
+     "q": "“I noticed a clear pattern: …” is…",
+     "options": [
+      "the insight hook: it introduces the finding",
+      "a check-back to confirm a process",
+      "a way to pass a task to someone else"
+     ],
+     "answer": 0,
+     "explain": "“I noticed a clear pattern:” + the finding is your insight hook (en-0060). The check-back is “Just to confirm I've got this right…” (en-0191); passing a task on is “get something off your plate” (en-0185)."
     },
     {
-      "id": "t3",
-      "type": "cards",
-      "deck": "japanese",
-      "tags": [
-        "recapthu10j"
-      ]
+     "id": "q4",
+     "type": "mc",
+     "q": "“Miffed” means…",
+     "options": [
+      "tired and anxious with too many things at once",
+      "measured and given a number",
+      "slightly annoyed by how someone treated you"
+     ],
+     "answer": 2,
+     "explain": "miffed = slightly annoyed (en-0189). frazzled = too many things at once (en-0186); quantified = measured and given a number (en-0193)."
     },
     {
-      "id": "t4",
-      "type": "reading",
-      "title": "Read without romaji first (only kana you know). The same Hard and recap words, in a new order.",
-      "lang": "ja-JP",
-      "lines": [
-        {
-          "text": "ぎ と げ",
-          "gloss": "gi to ge",
-          "translation": "gi and ge · ぎ 和 げ"
-        },
-        {
-          "text": "あじ",
-          "gloss": "aji",
-          "translation": "taste · 味道"
-        },
-        {
-          "text": "かぎ と じかん",
-          "gloss": "kagi to jikan",
-          "translation": "key and time · 钥匙和时间"
-        },
-        {
-          "text": "よる の かぜ",
-          "gloss": "yoru no kaze",
-          "translation": "the night wind · 夜晚的风"
-        },
-        {
-          "text": "ひがし の やま",
-          "gloss": "higashi no yama",
-          "translation": "the mountain in the east · 东边的山"
-        }
-      ]
+     "id": "q5",
+     "type": "typed",
+     "q": "Jyutping for 我開緊會。(spaces between syllables)",
+     "answer": [
+      "ngo5 hoi1 gan2 wui2",
+      "ngo5hoi1gan2wui2"
+     ],
+     "explain": "我 ngo5 開 hoi1 緊 gan2 會 wui2. 開緊 marks that you are in the middle of the meeting. 我正在开会。"
     },
     {
-      "id": "t5",
-      "type": "speaking",
-      "prompt": "Write + read, about 3 min. Write the first Hard set once each, saying each aloud as you write: ぎ げ やま よる ひがし. Then the second Hard set: ざ ず ぞ かぜ. Then read the 5 lines twice, slow then normal speed. Watch the two dots (dakuten) on ぎ げ ざ ず ぞ. If you say one line as a sentence, give the point first (what it means), then the kana. Open the script only after you try.",
-      "seconds": 180,
-      "script": "ぎ gi · げ ge · やま yama · よる yoru · ひがし higashi\nざ za · ず zu · ぞ zo · かぜ kaze\nぎ と げ (gi to ge) — gi and ge\nあじ (aji) — taste 味道\nかぎ と じかん (kagi to jikan) — key and time 钥匙和时间\nよる の かぜ (yoru no kaze) — the night wind 夜晚的风\nひがし の やま (higashi no yama) — the mountain in the east 东边的山"
+     "id": "q6",
+     "type": "mc",
+     "q": "遲啲再覆你。 means…",
+     "options": [
+      "I'll get back to you later (a promise to reply)",
+      "Can we talk later? (a request to talk later)",
+      "Have you received it yet?"
+     ],
+     "answer": 0,
+     "explain": "遲啲再覆你 = I'll get back to you later (覆 fuk1 = reply, yue-0075). 可唔可以遲啲再傾？ = Can we talk later? (傾 king1 = talk, yue-0082). 你收到未呀？ = Have you received it yet? (yue-0081)."
     },
     {
-      "id": "t6",
-      "type": "quiz",
-      "questions": [
-        {
-          "id": "q1",
-          "type": "mc",
-          "q": "Which tone is 事 si6?",
-          "options": [
-            "Mid level (3)",
-            "Low flat (6)",
-            "Falling (4)"
-          ],
-          "answer": 1,
-          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
-        },
-        {
-          "id": "q2",
-          "type": "mc",
-          "q": "Which one is zu?",
-          "options": [
-            "す",
-            "ず",
-            "ぞ"
-          ],
-          "answer": 1,
-          "explain": "ず = す plus two dots (dakuten). ぞ is zo."
-        },
-        {
-          "id": "q3",
-          "type": "typed",
-          "q": "Write taste (aji) in hiragana.",
-          "answer": [
-            "あじ"
-          ],
-          "explain": "あ a + じ ji = あじ aji, taste 味道."
-        },
-        {
-          "id": "q4",
-          "type": "mc",
-          "q": "ひがし means…",
-          "options": [
-            "west 西",
-            "east 东",
-            "key 钥匙"
-          ],
-          "answer": 1,
-          "explain": "ひがし higashi = east 东. かぎ is key."
-        },
-        {
-          "id": "q5",
-          "type": "typed",
-          "q": "Write 'gi and ge' in hiragana, with と in the middle.",
-          "answer": [
-            "ぎ と げ",
-            "ぎとげ"
-          ],
-          "explain": "ぎ gi + と to + げ ge. Both ぎ and げ are き / け plus two dots."
-        }
-      ]
+     "id": "q7",
+     "type": "typed",
+     "q": "Romanise ず.",
+     "answer": [
+      "zu"
+     ],
+     "explain": "ず zu (す + two dots). ぞ = zo. Keep ず zu apart from ぞ zo and ぜ ze."
     },
     {
-      "id": "t7",
-      "type": "cards",
-      "deck": "japanese",
-      "tags": [
-        "thu10j"
-      ]
+     "id": "q8",
+     "type": "mc",
+     "q": "따뜻한 걸로 주세요 means…",
+     "options": [
+      "the receipt, please",
+      "ice, please",
+      "the hot one, please"
+     ],
+     "answer": 2,
+     "explain": "따뜻한 걸로 주세요 ttatteuthan geollo juseyo = the hot one, please (ko-0107). 영수증 주세요 = the receipt, please; 얼음 = ice."
     }
-  ]
+   ]
+  },
+  {
+   "id": "t16",
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed09b"
+   ]
+  },
+  {
+   "id": "t17",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "thu10jb"
+   ]
+  }
+ ]
 }
