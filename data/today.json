@@ -1,135 +1,94 @@
 {
  "schema": "studyhub.today.v1",
- "date": "2026-12-12",
- "slot": "weekend_test",
+ "date": "2026-12-14",
+ "slot": "evening",
  "tracks": [
-  "english",
-  "korean",
-  "japanese",
-  "cantonese"
+  "japanese"
  ],
- "minutes": 30,
+ "minutes": 20,
  "new_cards_limit": 0,
- "note": "Saturday weekly test (周六周测), Hard-first, no new cards. Low-energy minimum = Hard cards only (~15 min). 事 si6 ×3 → English Hard + recap → Korean Hard + recap → Japanese kana Hard + recap → Cantonese Hard + recap → 60-sec workplace line (point → reason → example) → 8-Q mixed quiz → Hard cards again. Please rate every card, then Copy summary. 周末愉快，加油！🦉",
+ "note": "Monday B, Japanese light maintenance（日语轻维护）. 事 si6 ×3, then Hard-first: ざ ず (both Hard on Sat 12; ず = zu, not zo), then ぎ げ ぞ かぜ. Say each aloud before flipping and rate every card Hard / Good. Recap: かぎ じ ぜ じかん あじ, plus unconfirmed やま よる ひがし. Read 5 short lines in a new order, then write + read. 5-Q quiz, then the Hard set again. No new cards (Sat 12 quiz 5/8); だ行 still waits. Evening research follows at 21:05, so keep it to 20 min. 先难后易，加油！🦉",
  "tasks": [
   {
    "id": "t0",
    "type": "speaking",
-   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, and not falling like 時 si4. Stay on it until three are clean.",
+   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
    "seconds": 30,
    "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
   },
   {
    "id": "t1",
    "type": "cards",
-   "deck": "english",
+   "deck": "japanese",
    "tags": [
-    "wed09b"
+    "mon14jb"
    ]
   },
   {
    "id": "t2",
    "type": "cards",
-   "deck": "english",
+   "deck": "japanese",
    "tags": [
-    "wed09c"
+    "mon14j"
    ]
   },
   {
    "id": "t3",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed09a"
-   ]
+   "type": "speaking",
+   "prompt": "From memory, about 1 min: ず or ぞ? Say ず = zu, then ぞ = zo, then say them as a pair three times: ず ぞ · ず ぞ · ず ぞ. Then say ざ za and かぜ kaze. Open the script only after you try. Rate ざ and ず Hard / Good again if you like.",
+   "seconds": 60,
+   "script": "ず zu (す + two dots) · ぞ zo (そ + two dots)\nず ぞ · ず ぞ · ず ぞ (zu zo)\nざ za · かぜ kaze (wind 风)"
   },
   {
    "id": "t4",
    "type": "cards",
-   "deck": "english",
+   "deck": "japanese",
    "tags": [
-    "recapwed09"
+    "recapmon14j"
    ]
   },
   {
    "id": "t5",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "sat05k"
+   "type": "reading",
+   "title": "Read without romaji first (only kana you know). The same Hard and recap words, in a new order for Monday.",
+   "lang": "ja-JP",
+   "lines": [
+    {
+     "text": "かぜ の よる",
+     "gloss": "kaze no yoru",
+     "translation": "a windy night · 有风的夜晚"
+    },
+    {
+     "text": "ず と ぞ",
+     "gloss": "zu to zo",
+     "translation": "zu and zo · ず 和 ぞ"
+    },
+    {
+     "text": "やま の ひがし",
+     "gloss": "yama no higashi",
+     "translation": "east of the mountain · 山的东边"
+    },
+    {
+     "text": "じかん と あじ",
+     "gloss": "jikan to aji",
+     "translation": "time and taste · 时间和味道"
+    },
+    {
+     "text": "ざ ぎ げ",
+     "gloss": "za gi ge",
+     "translation": "za, gi, ge · three voiced kana 三个浊音"
+    }
    ]
   },
   {
    "id": "t6",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "sat05rk"
-   ]
+   "type": "speaking",
+   "prompt": "Write + read, about 3 min. Write the Hard set once each, saying each aloud as you write: ざ ず, then ぎ げ ぞ かぜ. Then read the 5 lines twice, slow then normal speed. Watch the two dots (dakuten), and keep ず (zu) apart from ぞ (zo). If you say one line as a sentence, give the point first (what it means), then the kana. Open the script only after you try.",
+   "seconds": 180,
+   "script": "ざ za · ず zu · ぎ gi · げ ge · ぞ zo · かぜ kaze\nかぜ の よる (kaze no yoru) — a windy night 有风的夜晚\nず と ぞ (zu to zo) — zu and zo ず 和 ぞ\nやま の ひがし (yama no higashi) — east of the mountain 山的东边\nじかん と あじ (jikan to aji) — time and taste 时间和味道\nざ ぎ げ (za gi ge) — za, gi, ge"
   },
   {
    "id": "t7",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "thu10j"
-   ]
-  },
-  {
-   "id": "t8",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "thu10jb"
-   ]
-  },
-  {
-   "id": "t9",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "recapthu10j"
-   ]
-  },
-  {
-   "id": "t10",
-   "type": "speaking",
-   "prompt": "Japanese reading, about 1 min. Read each word aloud, then say its meaning: かぜ · かぎ · じかん · あじ · よる の かぜ. Watch the two dots (dakuten 浊音): か → が, し → じ, せ → ぜ. Open the script only after you try.",
-   "seconds": 60,
-   "script": "かぜ kaze wind 风 · かぎ kagi key 钥匙 · じかん jikan time 时间 · あじ aji taste 味道 · よる の かぜ yoru no kaze the night wind 夜里的风"
-  },
-  {
-   "id": "t11",
-   "type": "cards",
-   "deck": "cantonese",
-   "tags": [
-    "sat05y"
-   ]
-  },
-  {
-   "id": "t12",
-   "type": "speaking",
-   "prompt": "Cantonese contrast + Jyutping, about 1 min. Say both lines and explain the difference: 可唔可以遲啲再傾？ vs 遲啲再覆你。 Then say 我開緊會。 and give its Jyutping from memory. Open the script only after you try.",
-   "seconds": 60,
-   "script": "可唔可以遲啲再傾？ ho2 m4 ho2 ji5 ci4 di1 zoi3 king1 = Can we talk later? (a request to talk later 可不可以晚点再聊？)\n遲啲再覆你。 ci4 di1 zoi3 fuk1 nei5 = I'll get back to you later. (a promise to reply 稍后再回复你。)\nDifference: 傾 king1 = talk/chat, so the first is asking for a later conversation; 覆 fuk1 = reply, so the second promises a reply.\n我開緊會。 ngo5 hoi1 gan2 wui2 = I'm in a meeting. 我正在开会。"
-  },
-  {
-   "id": "t13",
-   "type": "cards",
-   "deck": "cantonese",
-   "tags": [
-    "sat05ry"
-   ]
-  },
-  {
-   "id": "t14",
-   "type": "speaking",
-   "prompt": "60 seconds, workplace English: say what you finished this week and what's first on Monday. Point → reason → example. Try to use one line from your Hard cards (for example “compared with”, “I noticed a clear pattern”, “took the initiative”). Say it aloud before opening the script.",
-   "seconds": 60,
-   "script": "Point: This week I finished checking the visa files for the new intake, and on Monday I'll start the follow-up list.\nReason: Finishing the check first means the follow-up list is based on clean data, compared with last month, when we followed up before checking.\nExample: I noticed a clear pattern: most missing documents were the same two items, so I took the initiative to flag this to the team and suggest one checklist for both."
-  },
-  {
-   "id": "t15",
    "type": "quiz",
    "questions": [
     {
@@ -142,98 +101,62 @@
     {
      "id": "q2",
      "type": "mc",
-     "q": "“Quantified” means…",
+     "q": "Which kana is zu?",
      "options": [
-      "starting to become visible or better understood",
-      "measured and given a number",
-      "a link between two things"
+      "ぞ",
+      "ず",
+      "ぜ"
      ],
      "answer": 1,
-     "explain": "quantified = measured and given a number (en-0193). emerging = starting to become visible (en-0194); correlation = a link between two things (en-0192)."
+     "explain": "ず = zu (す + two dots). ぞ = zo, ぜ = ze. On Sat 12, ず was read as zo."
     },
     {
      "id": "q3",
-     "type": "mc",
-     "q": "“I noticed a clear pattern: …” is…",
-     "options": [
-      "the insight hook: it introduces the finding",
-      "a check-back to confirm a process",
-      "a way to pass a task to someone else"
+     "type": "typed",
+     "q": "Romanise かぜ.",
+     "answer": [
+      "kaze"
      ],
-     "answer": 0,
-     "explain": "“I noticed a clear pattern:” + the finding is your insight hook (en-0060). The check-back is “Just to confirm I've got this right…” (en-0191); passing a task on is “get something off your plate” (en-0185)."
+     "explain": "か ka + ぜ ze = かぜ kaze, wind 风."
     },
     {
      "id": "q4",
      "type": "mc",
-     "q": "“Miffed” means…",
+     "q": "ぎ is…",
      "options": [
-      "tired and anxious with too many things at once",
-      "measured and given a number",
-      "slightly annoyed by how someone treated you"
+      "き plus two dots (dakuten)",
+      "け plus two dots",
+      "か plus a small circle"
      ],
-     "answer": 2,
-     "explain": "miffed = slightly annoyed (en-0189). frazzled = too many things at once (en-0186); quantified = measured and given a number (en-0193)."
+     "answer": 0,
+     "explain": "き ki + ゛ = ぎ gi. げ ge is け + ゛."
     },
     {
      "id": "q5",
      "type": "typed",
-     "q": "Jyutping for 我開緊會。(spaces between syllables)",
+     "q": "Write 'zu and zo' in hiragana, with と in the middle.",
      "answer": [
-      "ngo5 hoi1 gan2 wui2",
-      "ngo5hoi1gan2wui2"
+      "ず と ぞ",
+      "ずとぞ"
      ],
-     "explain": "我 ngo5 開 hoi1 緊 gan2 會 wui2. 開緊 marks that you are in the middle of the meeting. 我正在开会。"
-    },
-    {
-     "id": "q6",
-     "type": "mc",
-     "q": "遲啲再覆你。 means…",
-     "options": [
-      "I'll get back to you later (a promise to reply)",
-      "Can we talk later? (a request to talk later)",
-      "Have you received it yet?"
-     ],
-     "answer": 0,
-     "explain": "遲啲再覆你 = I'll get back to you later (覆 fuk1 = reply, yue-0075). 可唔可以遲啲再傾？ = Can we talk later? (傾 king1 = talk, yue-0082). 你收到未呀？ = Have you received it yet? (yue-0081)."
-    },
-    {
-     "id": "q7",
-     "type": "typed",
-     "q": "Romanise ず.",
-     "answer": [
-      "zu"
-     ],
-     "explain": "ず zu (す + two dots). ぞ = zo. Keep ず zu apart from ぞ zo and ぜ ze."
-    },
-    {
-     "id": "q8",
-     "type": "mc",
-     "q": "따뜻한 걸로 주세요 means…",
-     "options": [
-      "the receipt, please",
-      "ice, please",
-      "the hot one, please"
-     ],
-     "answer": 2,
-     "explain": "따뜻한 걸로 주세요 ttatteuthan geollo juseyo = the hot one, please (ko-0107). 영수증 주세요 = the receipt, please; 얼음 = ice."
+     "explain": "ず zu + と to + ぞ zo."
     }
    ]
   },
   {
-   "id": "t16",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed09b"
-   ]
-  },
-  {
-   "id": "t17",
+   "id": "t8",
    "type": "cards",
    "deck": "japanese",
    "tags": [
-    "thu10jb"
+    "mon14jb"
+   ]
+  },
+  {
+   "id": "t9",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "mon14j"
    ]
   }
  ]
