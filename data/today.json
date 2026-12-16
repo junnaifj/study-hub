@@ -1,13 +1,13 @@
 {
  "schema": "studyhub.today.v1",
  "date": "2026-12-16",
- "slot": "morning",
+ "slot": "evening",
  "tracks": [
-  "english"
+  "cantonese"
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3. Then BBC 6 Minute English ep-261210 “The future of Vietnam’s coffee” (~6 min; listen on the BBC Learning English page, which has the audio and transcript). Notice function / fess up / busted / erratic / unbearable / frame of mind. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate (both Hard Tue 15); set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0194, 0059, 0186, 0192, 0060, 0062 (en-0186, 0192 still unconfirmed). Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191 (Sat 12; unconfirmed). Output: 30–60 sec Wednesday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example. 5-Q quiz, then the Hard pair again. No new cards. Please rate every card, then Copy summary. 周三加油！🦉",
+ "note": "Wednesday B, Cantonese speaking（粤语口语）, light maintenance（轻量维持）. 事 si6 ×3 first. Hard-first sat05y: yue-0073 我傳咗俾你啦 / yue-0082 可唔可以遲啲再傾？ / yue-0083 我開緊會. Weak spots（薄弱点）: contrast 遲啲再覆你 (= I'll reply later) vs 可唔可以遲啲再傾？ (= can we talk later); Jyutping 我開緊會 = ngo5 hoi1 gan2 wui2. Recap sat05ry yue-0075–0081. Shadow once, short workplace exchange with the Hard lines, record once and re-record once. No new lines until the Hard three settle. 5-Q quiz, end with Hard lines again. Audio in chat: wed16_yue_lines.mp3. 加油！🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,67 +18,69 @@
   },
   {
    "id": "t1",
-   "type": "link",
-   "title": "BBC 6 Minute English: “The future of Vietnam’s coffee” (ep-261210; listen ~6 min; notice function / fess up / busted / erratic / unbearable / frame of mind)",
-   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
-   "minutes": 6
+   "type": "cards",
+   "deck": "cantonese",
+   "tags": [
+    "sat05y"
+   ]
   },
   {
    "id": "t2",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed16h"
-   ]
+   "type": "speaking",
+   "prompt": "Weak-spot check（薄弱点检查）. Say both aloud before opening the script: 遲啲再覆你。 is a promise (I'll get back to you later); 可唔可以遲啲再傾？ is a request (can we talk later?). Then say the Jyutping of 我開緊會 once, syllable by syllable: ngo5 hoi1 gan2 wui2. Watch wui2 (tone 2, rising), not wui6.",
+   "seconds": 60,
+   "script": "遲啲再覆你。 ci4 di1 zoi3 fuk1 nei5 · I'll get back to you later. · 稍后再回复你。（promise to reply）\n可唔可以遲啲再傾？ ho2 m4 ho2 ji5 ci4 di1 zoi3 king1 · Can we talk later? · 可不可以晚点再聊？（request to talk later, not a promise to reply）\n\nJyutping: 我開緊會。 ngo5 hoi1 gan2 wui2 · I'm in a meeting. · 我正在开会。\n我 ngo5 · 開 hoi1 · 緊 gan2 · 會 wui2"
   },
   {
    "id": "t3",
    "type": "cards",
-   "deck": "english",
+   "deck": "cantonese",
    "tags": [
-    "wed09a"
+    "sat05ry"
    ]
   },
   {
    "id": "t4",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed09b"
+   "type": "reading",
+   "title": "Shadow these workplace lines once (Hub Play may be silent — use the mp3 in chat: wed16_yue_lines.mp3). Characters first, then Jyutping.",
+   "lang": "zh-HK",
+   "lines": [
+    {
+     "text": "我傳咗俾你啦。",
+     "gloss": "ngo5 cyun4 zo2 bei2 nei5 laa1",
+     "translation": "I've sent it over to you. · 已经发给你了。"
+    },
+    {
+     "text": "你收到未呀？",
+     "gloss": "nei5 sau1 dou2 mei6 aa3",
+     "translation": "Have you received it yet? · 你收到了没有？"
+    },
+    {
+     "text": "可唔可以遲啲再傾？",
+     "gloss": "ho2 m4 ho2 ji5 ci4 di1 zoi3 king1",
+     "translation": "Can we talk later? · 可不可以晚点再聊？"
+    },
+    {
+     "text": "我開緊會。",
+     "gloss": "ngo5 hoi1 gan2 wui2",
+     "translation": "I'm in a meeting. · 我正在开会。"
+    },
+    {
+     "text": "遲啲再覆你。",
+     "gloss": "ci4 di1 zoi3 fuk1 nei5",
+     "translation": "I'll get back to you later. · 稍后再回复你。"
+    }
    ]
   },
   {
    "id": "t5",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed09c"
-   ]
+   "type": "speaking",
+   "prompt": "Short workplace exchange with the Hard lines. Say it aloud before opening the script. Point first（先说重点）: you have sent it and ask if they got it; they ask to talk later because they are in a meeting; then you promise to get back later. Record once, then re-record once a little slower, keeping the low flat 事-style tones steady. If you can, finish with one line in your own words saying what you will do next.",
+   "seconds": 120,
+   "script": "You: 我傳咗俾你啦。你收到未呀？\n(ngo5 cyun4 zo2 bei2 nei5 laa1. nei5 sau1 dou2 mei6 aa3.)\nI've sent it over to you. Have you received it yet?\n\nThem: 可唔可以遲啲再傾？我開緊會。\n(ho2 m4 ho2 ji5 ci4 di1 zoi3 king1. ngo5 hoi1 gan2 wui2.)\nCan we talk later? I'm in a meeting.\n\nYou: 好，遲啲再覆你。\n(hou2, ci4 di1 zoi3 fuk1 nei5.)\nOK, I'll get back to you later.\n\nOptional own line: 我今日搞掂佢。\n(ngo5 gam1 jat6 gaau2 dim6 keoi5.)\nI'll get it done today."
   },
   {
    "id": "t6",
-   "type": "speaking",
-   "prompt": "From memory: run through the cards again. Cue yourself with the situation only. For the lines, say them in 3 beats where you can (point / reason / example). For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. Rate each card Hard / Good. No peeking first, then check the script.",
-   "seconds": 90,
-   "script": "Set 1 (wed16h)\nemerging — coming into view after being hidden, allowing a better understanding or development\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\nemerging — coming into view after being hidden, allowing a better understanding or development\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
-  },
-  {
-   "id": "t7",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed16r"
-   ]
-  },
-  {
-   "id": "t8",
-   "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Wednesday standup（周三晨会汇报）. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Say it aloud before opening the script. Use your real Wednesday if you like.",
-   "seconds": 60,
-   "script": "Point: Here's my Wednesday update: yesterday I replied to most of the pending emails, but one case is still waiting for a document, so today I'll chase that first.\nReason: I want to get that document in before I update the tracker, so the tracker shows where every case really stands.\nExample: One small ask: if the document hasn't arrived by this afternoon, could I check with you before I follow up again?"
-  },
-  {
-   "id": "t9",
    "type": "quiz",
    "questions": [
     {
@@ -96,59 +98,57 @@
     {
      "id": "q2",
      "type": "mc",
-     "q": "Today's Wednesday standup should cover…",
+     "q": "我傳咗俾你啦 means…",
      "options": [
-      "yesterday's leftover, today's focus, and any ask",
-      "only next year's plans",
-      "a list of everything you did last month"
+      "Please take a look.",
+      "I've sent it over to you.",
+      "Are you free now?"
      ],
-     "answer": 0,
-     "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Keep it 30–60 sec."
+     "answer": 1,
+     "explain": "傳咗 cyun4 zo2 = have sent. 已经发给你了。(yue-0073)"
     },
     {
      "id": "q3",
      "type": "mc",
-     "q": "Best order when you explain something?",
+     "q": "遲啲再覆你 means…",
      "options": [
-      "Example → Reason → Point",
-      "Point → Reason → Example",
-      "Reason → Point"
+      "Can we talk later?",
+      "I'll get back to you later.",
+      "Have you received it yet?"
      ],
      "answer": 1,
-     "explain": "先说重点，再讲原因，最后举例。"
+     "explain": "覆 fuk1 = reply — a promise to get back (yue-0075). 可唔可以遲啲再傾？ is a request to talk later, not a promise to reply (yue-0082)."
     },
     {
      "id": "q4",
-     "type": "mc",
-     "q": "“Get something off your plate” means…",
-     "options": [
-      "finish your lunch quickly",
-      "pass a task from your workload to someone else to deal with",
-      "put a new task on your to-do list"
+     "type": "typed",
+     "q": "Jyutping for 我開緊會。(spaces between syllables)",
+     "answer": [
+      "ngo5 hoi1 gan2 wui2",
+      "ngo5hoi1gan2wui2"
      ],
-     "answer": 1,
-     "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
+     "explain": "我 ngo5 開 hoi1 緊 gan2 會 wui2. 開緊 marks that you are in the middle of the meeting. (yue-0083)"
     },
     {
      "id": "q5",
      "type": "mc",
-     "q": "“Emerging” means…",
+     "q": "可唔可以遲啲再傾？ is…",
      "options": [
-      "starting to become visible or better understood",
-      "already finished and filed",
-      "measured and given a number"
+      "a promise that you will reply later",
+      "saying you are in a meeting now",
+      "a request to talk later, not a promise to reply"
      ],
-     "answer": 0,
-     "explain": "emerging = 正在显现的、新出现的 (en-0194). quantified = 被量化 (en-0193)."
+     "answer": 2,
+     "explain": "可唔可以遲啲再傾 is a request to talk later (yue-0082). 遲啲再覆你 is the promise to reply; 我開緊會 means you are in a meeting now."
     }
    ]
   },
   {
-   "id": "t10",
+   "id": "t7",
    "type": "cards",
-   "deck": "english",
+   "deck": "cantonese",
    "tags": [
-    "wed16h"
+    "sat05y"
    ]
   }
  ]
