@@ -7,7 +7,7 @@
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3. No BBC today: no episode newer than ep-261210 “The future of Vietnam’s coffee” is up, and that one doesn't fit work, so read a short Wednesday check-in instead. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate (both Hard Tue 15); set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0194, 0059, 0186, 0192, 0060, 0062 (en-0186, 0192 still unconfirmed). Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191 (Sat 12; unconfirmed). Output: 30–60 sec Wednesday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example. 5-Q quiz, then the Hard pair again. No new cards. Please rate every card, then Copy summary. 周三加油！🦉",
+ "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3. Then BBC 6 Minute English ep-261210 “The future of Vietnam’s coffee” (~6 min; listen on the BBC Learning English page, which has the audio and transcript). Notice function / fess up / busted / erratic / unbearable / frame of mind. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate (both Hard Tue 15); set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0194, 0059, 0186, 0192, 0060, 0062 (en-0186, 0192 still unconfirmed). Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191 (Sat 12; unconfirmed). Output: 30–60 sec Wednesday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example. 5-Q quiz, then the Hard pair again. No new cards. Please rate every card, then Copy summary. 周三加油！🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,21 +18,10 @@
   },
   {
    "id": "t1",
-   "type": "reading",
-   "title": "No BBC today (no newer episode than ep-261210, and that one doesn't fit work). Read this short Wednesday check-in once, aloud (notice the shape: yesterday's leftover / today's focus / any ask). Then go on to the cards.",
-   "lang": "en-GB",
-   "lines": [
-    {
-     "text": "Here's my Wednesday check-in.",
-     "gloss": "周三进度说明",
-     "translation": "A short update in the middle of the week."
-    },
-    {
-     "text": "Yesterday I replied to most of the pending emails, but one case is still waiting for a document, so today I'll chase that first and then update the tracker. If the document hasn't arrived by this afternoon, could I check with you before I follow up again?",
-     "gloss": "昨天回复了大部分待处理的邮件，但还有一个个案在等一份文件，所以今天先去催这份文件，然后更新追踪表。如果下午文件还没到，我再跟进之前可以先问问你吗？",
-     "translation": "Yesterday's leftover → today's focus → a polite ask."
-    }
-   ]
+   "type": "link",
+   "title": "BBC 6 Minute English: “The future of Vietnam’s coffee” (ep-261210; listen ~6 min; notice function / fess up / busted / erratic / unbearable / frame of mind)",
+   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
+   "minutes": 6
   },
   {
    "id": "t2",
