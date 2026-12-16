@@ -2640,7 +2640,8 @@
         "sat05r",
         "recapmon07",
         "recaptue08",
-        "recapwed09"
+        "recapwed09",
+        "wed16h"
       ]
     },
     {
@@ -2778,7 +2779,8 @@
         "sat05r",
         "recapmon07",
         "recaptue08",
-        "recapwed09"
+        "recapwed09",
+        "wed16r"
       ]
     },
     {
@@ -2854,7 +2856,8 @@
         "sat05a",
         "mon07b",
         "tue08b",
-        "wed09b"
+        "wed09b",
+        "wed16h"
       ]
     }
   ]
