@@ -1,13 +1,13 @@
 {
  "schema": "studyhub.today.v1",
  "date": "2026-12-17",
- "slot": "morning",
+ "slot": "evening",
  "tracks": [
-  "english"
+  "japanese"
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Thursday A, workplace English（职场英语）: 事 si6 ×3. No BBC on Thursdays, so read a short Thursday check-in instead. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0194, 0059, 0186, 0192, 0060, 0062 (en-0186, 0192 still unconfirmed). Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191 (unconfirmed). Output: 30–60 sec Thursday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example. 5-Q quiz, then the Hard pair again. No new cards. Please rate every card, then Copy summary. 周四加油！🦉",
+ "note": "Thursday B, Japanese light maintenance（日语轻维护）. 事 si6 ×3, then Hard-first: ざ (ja-0100, the one Hard from the Tue 15 catch-up), then ず (ず = zu, not zo), ぎ げ ぞ かぜ. Say each aloud before flipping and rate every card Hard / Good. Short ず vs ぞ read-aloud. Recap: かぎ じ ぜ じかん あじ, plus unconfirmed やま よる ひがし. Read 5 short lines in a new Thursday order, then write + read. 5-Q quiz, then the Hard set again. No new cards; だ行 still waits. Keep it to 20 min. 先难后易，加油！🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,148 +18,146 @@
   },
   {
    "id": "t1",
-   "type": "reading",
-   "title": "Thursday has no BBC warm-up. Read this short Thursday check-in once, aloud (notice the shape: yesterday's leftover / today's focus / any ask). Then go on to the cards.",
-   "lang": "en-GB",
-   "lines": [
-    {
-     "text": "Here's my Thursday check-in.",
-     "gloss": "周四进度说明",
-     "translation": "A short update near the end of the week."
-    },
-    {
-     "text": "Yesterday I chased the missing document and it arrived in the afternoon, so that case is closed. Today I'll update the tracker and prepare a short summary for Friday. Could I have ten minutes with you tomorrow morning to go through the summary before it goes out?",
-     "gloss": "昨天我催了那份缺失的文件，下午文件到了，所以那个个案已经结了。今天我会更新追踪表，并准备一份周五用的简短总结。明天早上我可以占用你十分钟，在总结发出前一起过一遍吗？",
-     "translation": "Yesterday's leftover (done) → today's focus → a polite ask."
-    }
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "mon14jb"
    ]
   },
   {
    "id": "t2",
    "type": "cards",
-   "deck": "english",
+   "deck": "japanese",
    "tags": [
-    "wed16h"
+    "mon14j"
    ]
   },
   {
    "id": "t3",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed09a"
-   ]
+   "type": "speaking",
+   "prompt": "Short ず vs ぞ read-aloud, about 1 min. From memory first: say ず = zu, then ぞ = zo. Then read the pair three times: ず ぞ · ず ぞ · ず ぞ. Finish with ざ za and かぜ kaze. Open the script only after you try.",
+   "seconds": 60,
+   "script": "ず zu (す + two dots) · ぞ zo (そ + two dots)\nず ぞ · ず ぞ · ず ぞ (zu zo)\nざ za · かぜ kaze (wind 风)"
   },
   {
    "id": "t4",
    "type": "cards",
-   "deck": "english",
+   "deck": "japanese",
    "tags": [
-    "wed09b"
+    "recapmon14j"
    ]
   },
   {
    "id": "t5",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed09c"
+   "type": "reading",
+   "title": "Read without romaji first (only kana you know). Same Hard and recap words, in a new Thursday order.",
+   "lang": "ja-JP",
+   "lines": [
+    {
+     "text": "ず と ぞ",
+     "gloss": "zu to zo",
+     "translation": "zu and zo · ず 和 ぞ"
+    },
+    {
+     "text": "よる の かぜ",
+     "gloss": "yoru no kaze",
+     "translation": "the night wind · 夜里的风"
+    },
+    {
+     "text": "ひがし の やま",
+     "gloss": "higashi no yama",
+     "translation": "the eastern mountain · 东边的山"
+    },
+    {
+     "text": "かぎ と じかん",
+     "gloss": "kagi to jikan",
+     "translation": "key and time · 钥匙和时间"
+    },
+    {
+     "text": "ざ ぎ げ",
+     "gloss": "za gi ge",
+     "translation": "za, gi, ge · three voiced kana 三个浊音"
+    }
    ]
   },
   {
    "id": "t6",
    "type": "speaking",
-   "prompt": "From memory: run through the cards again. Cue yourself with the situation only. For the lines, say them in 3 beats where you can (point / reason / example). For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. Rate each card Hard / Good. No peeking first, then check the script.",
-   "seconds": 90,
-   "script": "Set 1 (wed16h)\nemerging — coming into view after being hidden, allowing a better understanding or development\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\nemerging — coming into view after being hidden, allowing a better understanding or development\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
+   "prompt": "Write + read, about 3 min. Write the Hard set once each, saying each aloud as you write: ざ first, then ず, then ぎ げ ぞ かぜ. Then read the Thursday lines twice, slow then normal speed. Watch the two dots (dakuten), and keep ず (zu) apart from ぞ (zo). If you say one line as a sentence, give the point first (what it means), then the kana. Open the script only after you try.",
+   "seconds": 180,
+   "script": "ざ za · ず zu · ぎ gi · げ ge · ぞ zo · かぜ kaze\nず と ぞ (zu to zo) — zu and zo ず 和 ぞ\nよる の かぜ (yoru no kaze) — the night wind 夜里的风\nひがし の やま (higashi no yama) — the eastern mountain 东边的山\nかぎ と じかん (kagi to jikan) — key and time 钥匙和时间\nあじ と ぜ (aji to ze) — taste, and ze 味道，还有 ぜ\nざ ぎ げ (za gi ge) — za, gi, ge"
   },
   {
    "id": "t7",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed16r"
-   ]
-  },
-  {
-   "id": "t8",
-   "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Thursday standup（周四晨会汇报）. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Say it aloud before opening the script. Use your real Thursday if you like.",
-   "seconds": 60,
-   "script": "Point: Here's my Thursday update: yesterday I chased the missing document and it arrived, so that case is closed. Today I'll update the tracker and prepare a short summary for Friday.\nReason: I want the tracker to be up to date before Friday, so the summary is based on the latest status.\nExample: One small ask: could I have ten minutes with you tomorrow morning to go through the summary before it goes out?"
-  },
-  {
-   "id": "t9",
    "type": "quiz",
    "questions": [
     {
      "id": "q1",
-     "type": "mc",
-     "q": "Which tone is 事 si6?",
-     "options": [
-      "Mid level (3)",
-      "Low flat (6)",
-      "Falling (4)"
-     ],
-     "answer": 1,
-     "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+     "type": "tone",
+     "q": "Tone number for 事 in 有咩事呀？",
+     "answer": 6,
+     "explain": "事 si6, low flat 低平调. Not 試 si3 (mid) and not 時 si4 (falling)."
     },
     {
      "id": "q2",
      "type": "mc",
-     "q": "Today's Thursday standup should cover…",
+     "q": "ず is read as…",
      "options": [
-      "yesterday's leftover, today's focus, and any ask",
-      "only next year's plans",
-      "a list of everything you did last month"
+      "zo",
+      "zu",
+      "ze"
      ],
-     "answer": 0,
-     "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Keep it 30–60 sec."
+     "answer": 1,
+     "explain": "ず = zu (す + two dots). ぞ = zo. On Sat 12, ず was read as zo."
     },
     {
      "id": "q3",
-     "type": "mc",
-     "q": "Best order when you explain something?",
-     "options": [
-      "Example → Reason → Point",
-      "Point → Reason → Example",
-      "Reason → Point"
+     "type": "typed",
+     "q": "Romanise ざ.",
+     "answer": [
+      "za"
      ],
-     "answer": 1,
-     "explain": "先说重点，再讲原因，最后举例。"
+     "explain": "ざ = za (さ + two dots). This was the Hard card on the Tue 15 catch-up."
     },
     {
      "id": "q4",
      "type": "mc",
-     "q": "“Just to confirm I've got this right: … Is that correct?” is used to…",
+     "q": "かぜ means…",
      "options": [
-      "check back that you understood a process correctly",
-      "refuse a task politely",
-      "end a meeting early"
+      "key 钥匙",
+      "wind 风",
+      "time 时间"
      ],
-     "answer": 0,
-     "explain": "复述确认：先说 Just to confirm I've got this right，再用一句话复述，最后问 Is that correct? (en-0191)"
+     "answer": 1,
+     "explain": "かぜ kaze = wind 风. かぎ kagi = key 钥匙. じかん jikan = time 时间."
     },
     {
      "id": "q5",
-     "type": "mc",
-     "q": "“Frazzled” means…",
-     "options": [
-      "slightly annoyed by someone's behaviour",
-      "measured and given a number",
-      "tired, nervous or anxious because you have too many things at once"
+     "type": "typed",
+     "q": "Write 'night wind' in hiragana: よる の ___.",
+     "answer": [
+      "かぜ",
+      "よる の かぜ",
+      "よるのかぜ"
      ],
-     "answer": 2,
-     "explain": "frazzled = 事情太多，又累又烦躁 (en-0186). miffed = 有点恼火 (en-0189)."
+     "explain": "よる の かぜ yoru no kaze = the night wind 夜里的风."
     }
    ]
   },
   {
-   "id": "t10",
+   "id": "t8",
    "type": "cards",
-   "deck": "english",
+   "deck": "japanese",
    "tags": [
-    "wed16h"
+    "mon14jb"
+   ]
+  },
+  {
+   "id": "t9",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "mon14j"
    ]
   }
  ]
