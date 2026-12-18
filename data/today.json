@@ -1,13 +1,13 @@
 {
  "schema": "studyhub.today.v1",
- "date": "2026-12-17",
- "slot": "evening",
+ "date": "2026-12-18",
+ "slot": "morning",
  "tracks": [
-  "japanese"
+  "english"
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Thursday B, Japanese light maintenance（日语轻维护）. 事 si6 ×3, then Hard-first: ざ (ja-0100, the one Hard from the Tue 15 catch-up), then ず (ず = zu, not zo), ぎ げ ぞ かぜ. Say each aloud before flipping and rate every card Hard / Good. Short ず vs ぞ read-aloud. Recap: かぎ じ ぜ じかん あじ, plus unconfirmed やま よる ひがし. Read 5 short lines in a new Thursday order, then write + read. 5-Q quiz, then the Hard set again. No new cards; だ行 still waits. Keep it to 20 min. 先难后易，加油！🦉",
+ "note": "Friday A, workplace English（职场英语）: 事 si6 ×3. Then BBC 6 Minute English ep-261217 “How to enjoy winter” (~6 min; listen on the BBC Learning English page, which has the audio and transcript). Notice reformed / limiting / tough it out / productive / fallacy. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0194, 0060, 0062 (en-0186, 0192 still unconfirmed). Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191 (unconfirmed). Output: 30–60 sec Friday wrap 本周完成了什么 / 周一第一件事, point → reason → example. 5-Q quiz (includes one BBC question), then the Hard pair again. No new cards. Please rate every card, then Copy summary. 周五加油！🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,146 +18,136 @@
   },
   {
    "id": "t1",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "mon14jb"
-   ]
+   "type": "link",
+   "title": "BBC 6 Minute English: “How to enjoy winter” (ep-261217; listen ~6 min; notice reformed / limiting / tough it out / productive / fallacy). Quiz in the episode: True or false? Vitamin D is good for our bones, teeth and muscles.",
+   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217",
+   "minutes": 6
   },
   {
    "id": "t2",
    "type": "cards",
-   "deck": "japanese",
+   "deck": "english",
    "tags": [
-    "mon14j"
+    "wed16h"
    ]
   },
   {
    "id": "t3",
-   "type": "speaking",
-   "prompt": "Short ず vs ぞ read-aloud, about 1 min. From memory first: say ず = zu, then ぞ = zo. Then read the pair three times: ず ぞ · ず ぞ · ず ぞ. Finish with ざ za and かぜ kaze. Open the script only after you try.",
-   "seconds": 60,
-   "script": "ず zu (す + two dots) · ぞ zo (そ + two dots)\nず ぞ · ず ぞ · ず ぞ (zu zo)\nざ za · かぜ kaze (wind 风)"
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed09a"
+   ]
   },
   {
    "id": "t4",
    "type": "cards",
-   "deck": "japanese",
+   "deck": "english",
    "tags": [
-    "recapmon14j"
+    "wed09b"
    ]
   },
   {
    "id": "t5",
-   "type": "reading",
-   "title": "Read without romaji first (only kana you know). Same Hard and recap words, in a new Thursday order.",
-   "lang": "ja-JP",
-   "lines": [
-    {
-     "text": "ず と ぞ",
-     "gloss": "zu to zo",
-     "translation": "zu and zo · ず 和 ぞ"
-    },
-    {
-     "text": "よる の かぜ",
-     "gloss": "yoru no kaze",
-     "translation": "the night wind · 夜里的风"
-    },
-    {
-     "text": "ひがし の やま",
-     "gloss": "higashi no yama",
-     "translation": "the eastern mountain · 东边的山"
-    },
-    {
-     "text": "かぎ と じかん",
-     "gloss": "kagi to jikan",
-     "translation": "key and time · 钥匙和时间"
-    },
-    {
-     "text": "ざ ぎ げ",
-     "gloss": "za gi ge",
-     "translation": "za, gi, ge · three voiced kana 三个浊音"
-    }
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed09c"
    ]
   },
   {
    "id": "t6",
    "type": "speaking",
-   "prompt": "Write + read, about 3 min. Write the Hard set once each, saying each aloud as you write: ざ first, then ず, then ぎ げ ぞ かぜ. Then read the Thursday lines twice, slow then normal speed. Watch the two dots (dakuten), and keep ず (zu) apart from ぞ (zo). If you say one line as a sentence, give the point first (what it means), then the kana. Open the script only after you try.",
-   "seconds": 180,
-   "script": "ざ za · ず zu · ぎ gi · げ ge · ぞ zo · かぜ kaze\nず と ぞ (zu to zo) — zu and zo ず 和 ぞ\nよる の かぜ (yoru no kaze) — the night wind 夜里的风\nひがし の やま (higashi no yama) — the eastern mountain 东边的山\nかぎ と じかん (kagi to jikan) — key and time 钥匙和时间\nあじ と ぜ (aji to ze) — taste, and ze 味道，还有 ぜ\nざ ぎ げ (za gi ge) — za, gi, ge"
+   "prompt": "From memory: run through the cards again. Cue yourself with the situation only. For the lines, say them in 3 beats where you can (point / reason / example). For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. Rate each card Hard / Good. No peeking first, then check the script.",
+   "seconds": 90,
+   "script": "Set 1 (wed16h)\nemerging — coming into view after being hidden, allowing a better understanding or development\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
   },
   {
    "id": "t7",
-   "type": "quiz",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "tone",
-     "q": "Tone number for 事 in 有咩事呀？",
-     "answer": 6,
-     "explain": "事 si6, low flat 低平调. Not 試 si3 (mid) and not 時 si4 (falling)."
-    },
-    {
-     "id": "q2",
-     "type": "mc",
-     "q": "ず is read as…",
-     "options": [
-      "zo",
-      "zu",
-      "ze"
-     ],
-     "answer": 1,
-     "explain": "ず = zu (す + two dots). ぞ = zo. On Sat 12, ず was read as zo."
-    },
-    {
-     "id": "q3",
-     "type": "typed",
-     "q": "Romanise ざ.",
-     "answer": [
-      "za"
-     ],
-     "explain": "ざ = za (さ + two dots). This was the Hard card on the Tue 15 catch-up."
-    },
-    {
-     "id": "q4",
-     "type": "mc",
-     "q": "かぜ means…",
-     "options": [
-      "key 钥匙",
-      "wind 风",
-      "time 时间"
-     ],
-     "answer": 1,
-     "explain": "かぜ kaze = wind 风. かぎ kagi = key 钥匙. じかん jikan = time 时间."
-    },
-    {
-     "id": "q5",
-     "type": "typed",
-     "q": "Write 'night wind' in hiragana: よる の ___.",
-     "answer": [
-      "かぜ",
-      "よる の かぜ",
-      "よるのかぜ"
-     ],
-     "explain": "よる の かぜ yoru no kaze = the night wind 夜里的风."
-    }
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed16r"
    ]
   },
   {
    "id": "t8",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "mon14jb"
-   ]
+   "type": "speaking",
+   "prompt": "Workplace output, 30–60 sec: Friday wrap（周五收尾）. Cover what you finished this week 本周完成了什么 / what's first on Monday 周一第一件事. Point → reason → example. Say it aloud before opening the script. Use your real week if you like.",
+   "seconds": 60,
+   "script": "Point: Here's my Friday wrap: this week I closed the open cases from Monday and sent the updated tracker round for review.\nReason: I wanted everyone to see the same status before the weekend, so nothing gets lost over the break.\nExample: On Monday, the first thing I'll do is go through any comments on the tracker and confirm the next steps with the team."
   },
   {
    "id": "t9",
+   "type": "quiz",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "mc",
+     "q": "Which tone is 事 si6?",
+     "options": [
+      "Mid level (3)",
+      "Low flat (6)",
+      "Falling (4)"
+     ],
+     "answer": 1,
+     "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+    },
+    {
+     "id": "q2",
+     "type": "mc",
+     "q": "BBC “How to enjoy winter”: true or false? Vitamin D is good for our bones, teeth and muscles.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "explain": "True. 维生素D有助于骨骼、牙齿和肌肉健康。Beth confirms the answer near the end."
+    },
+    {
+     "id": "q3",
+     "type": "mc",
+     "q": "In the BBC episode, “tough it out” means…",
+     "options": [
+      "deal with a difficult situation without help",
+      "stop doing something you used to do",
+      "a belief many people think is true but is actually wrong"
+     ],
+     "answer": 0,
+     "explain": "tough it out = 硬撑过去、不靠别人帮助地应付难事。A fallacy = 谬误 (a false belief many people hold). Reformed = 改过的、不再做以前的事。"
+    },
+    {
+     "id": "q4",
+     "type": "mc",
+     "q": "Today's Friday wrap should cover…",
+     "options": [
+      "what you finished this week, and what's first on Monday",
+      "only next year's plans",
+      "a list of everything you did last month"
+     ],
+     "answer": 0,
+     "explain": "本周完成了什么 / 周一第一件事。Point → reason → example. Keep it 30–60 sec."
+    },
+    {
+     "id": "q5",
+     "type": "mc",
+     "q": "“Get something off your plate” means…",
+     "options": [
+      "finish your lunch quickly",
+      "pass a task from your workload to someone else to deal with",
+      "put a new task on your to-do list"
+     ],
+     "answer": 1,
+     "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
+    }
+   ]
+  },
+  {
+   "id": "t10",
    "type": "cards",
-   "deck": "japanese",
+   "deck": "english",
    "tags": [
-    "mon14j"
+    "wed16h"
    ]
   }
  ]
