@@ -1,623 +1,164 @@
 {
-  "schema": "studyhub.today.v1",
-  "date": "2026-12-19",
-  "slot": "morning",
-  "tracks": [
-    "english",
-    "japanese",
-    "korean"
-  ],
-  "minutes": 80,
-  "new_cards_limit": 0,
-  "note": "Combined at your request（按你的要求合并）. Part 1, mornings: Thursday morning English, then Friday morning English, including the BBC episode “How to enjoy winter”. Part 2, evenings: Thursday evening Japanese, then Friday evening Korean. Every task from all four sessions is kept. 事 si6 is at the start of each part of a day. No new cards. Please rate every card, then Copy summary. 两天的都在这里，慢慢来 🦉",
-  "tasks": [
+ "schema": "studyhub.today.v1",
+ "date": "2026-12-21",
+ "slot": "evening",
+ "tracks": [
+  "japanese"
+ ],
+ "minutes": 20,
+ "new_cards_limit": 0,
+ "note": "Monday B, Japanese light maintenance（日语轻维护）. 事 si6 ×3, then Hard-first dakuten: the four you rated Hard this morning, ざ (ja-0100), ず (ja-0102, ず = zu, not zo), ぎ (ja-0087), げ (ja-0089), then ぞ (ja-0104) and かぜ (ja-0105). Say each aloud before flipping and rate every card Hard / Good. Short ず vs ぞ read-aloud. Recap: かぎ じ ぜ じかん あじ, plus unconfirmed やま よる ひがし. Read 5 short lines in a new Monday order, then write + read. 5-Q quiz (ざ missed in this morning's quiz, so it comes back), then the Hard set again. No new cards; だ行 still waits. Keep it to 20 min. 浊音别怕，猫头鹰盯着你呢 🦉",
+ "tasks": [
+  {
+   "id": "t0",
+   "type": "speaking",
+   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
+   "seconds": 30,
+   "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
+  },
+  {
+   "id": "t1",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "mon14jb"
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "mon14j"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "speaking",
+   "prompt": "Short ず vs ぞ read-aloud, about 1 min. From memory first: say ず = zu, then ぞ = zo. Then read the pair three times: ぞ ず · ぞ ず · ぞ ず (zo first tonight). Finish with the two Hard ones from this morning: ざ za and ぎ げ gi ge. Open the script only after you try.",
+   "seconds": 60,
+   "script": "ず zu (す + two dots) · ぞ zo (そ + two dots)\nぞ ず · ぞ ず · ぞ ず (zo zu)\nざ za · ぎ gi · げ ge"
+  },
+  {
+   "id": "t4",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "recapmon14j"
+   ]
+  },
+  {
+   "id": "t5",
+   "type": "reading",
+   "title": "Read without romaji first (only kana you know). Same Hard and recap words, in a new Monday order.",
+   "lang": "ja-JP",
+   "lines": [
     {
-      "id": "t0",
-      "type": "speaking",
-      "prompt": "Thursday morning · English: Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
-      "seconds": 30,
-      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
+     "text": "かぜ の じかん",
+     "gloss": "kaze no jikan",
+     "translation": "wind time · 风的时间"
     },
     {
-      "id": "t1",
-      "type": "reading",
-      "title": "Thursday morning · English: Thursday has no BBC warm-up. Read this short Thursday check-in once, aloud (notice the shape: yesterday's leftover / today's focus / any ask). Then go on to the cards.",
-      "lang": "en-GB",
-      "lines": [
-        {
-          "text": "Here's my Thursday check-in.",
-          "gloss": "周四进度说明",
-          "translation": "A short update near the end of the week."
-        },
-        {
-          "text": "Yesterday I chased the missing document and it arrived in the afternoon, so that case is closed. Today I'll update the tracker and prepare a short summary for Friday. Could I have ten minutes with you tomorrow morning to go through the summary before it goes out?",
-          "gloss": "昨天我催了那份缺失的文件，下午文件到了，所以那个个案已经结了。今天我会更新追踪表，并准备一份周五用的简短总结。明天早上我可以占用你十分钟，在总结发出前一起过一遍吗？",
-          "translation": "Yesterday's leftover (done) → today's focus → a polite ask."
-        }
-      ]
+     "text": "やま の かぎ",
+     "gloss": "yama no kagi",
+     "translation": "the mountain key · 山里的钥匙"
     },
     {
-      "id": "t2",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed16h"
-      ],
-      "title": "Thursday morning · English: English flashcards (wed16h)"
+     "text": "あじ と かぜ",
+     "gloss": "aji to kaze",
+     "translation": "taste and wind · 味道和风"
     },
     {
-      "id": "t3",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed09a"
-      ],
-      "title": "Thursday morning · English: English flashcards (wed09a)"
+     "text": "ひがし の よる",
+     "gloss": "higashi no yoru",
+     "translation": "the eastern night · 东边的夜晚"
     },
     {
-      "id": "t4",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed09b"
-      ],
-      "title": "Thursday morning · English: English flashcards (wed09b)"
-    },
-    {
-      "id": "t5",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed09c"
-      ],
-      "title": "Thursday morning · English: English flashcards (wed09c)"
-    },
-    {
-      "id": "t6",
-      "type": "speaking",
-      "prompt": "Thursday morning · English: From memory: run through the cards again. Cue yourself with the situation only. For the lines, say them in 3 beats where you can (point / reason / example). For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. Rate each card Hard / Good. No peeking first, then check the script.",
-      "seconds": 90,
-      "script": "Set 1 (wed16h)\nemerging — coming into view after being hidden, allowing a better understanding or development\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\nemerging — coming into view after being hidden, allowing a better understanding or development\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
-    },
-    {
-      "id": "t7",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed16r"
-      ],
-      "title": "Thursday morning · English: English flashcards (wed16r)"
-    },
-    {
-      "id": "t8",
-      "type": "speaking",
-      "prompt": "Thursday morning · English: Workplace output, 30–60 sec: Thursday standup（周四晨会汇报）. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Say it aloud before opening the script. Use your real Thursday if you like.",
-      "seconds": 60,
-      "script": "Point: Here's my Thursday update: yesterday I chased the missing document and it arrived, so that case is closed. Today I'll update the tracker and prepare a short summary for Friday.\nReason: I want the tracker to be up to date before Friday, so the summary is based on the latest status.\nExample: One small ask: could I have ten minutes with you tomorrow morning to go through the summary before it goes out?"
-    },
-    {
-      "id": "t9",
-      "type": "quiz",
-      "questions": [
-        {
-          "id": "q1",
-          "type": "mc",
-          "q": "Thursday morning · English: Which tone is 事 si6?",
-          "options": [
-            "Mid level (3)",
-            "Low flat (6)",
-            "Falling (4)"
-          ],
-          "answer": 1,
-          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
-        },
-        {
-          "id": "q2",
-          "type": "mc",
-          "q": "Thursday morning · English: Today's Thursday standup should cover…",
-          "options": [
-            "yesterday's leftover, today's focus, and any ask",
-            "only next year's plans",
-            "a list of everything you did last month"
-          ],
-          "answer": 0,
-          "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Keep it 30–60 sec."
-        },
-        {
-          "id": "q3",
-          "type": "mc",
-          "q": "Thursday morning · English: Best order when you explain something?",
-          "options": [
-            "Example → Reason → Point",
-            "Point → Reason → Example",
-            "Reason → Point"
-          ],
-          "answer": 1,
-          "explain": "先说重点，再讲原因，最后举例。"
-        },
-        {
-          "id": "q4",
-          "type": "mc",
-          "q": "Thursday morning · English: “Just to confirm I've got this right: … Is that correct?” is used to…",
-          "options": [
-            "check back that you understood a process correctly",
-            "refuse a task politely",
-            "end a meeting early"
-          ],
-          "answer": 0,
-          "explain": "复述确认：先说 Just to confirm I've got this right，再用一句话复述，最后问 Is that correct? (en-0191)"
-        },
-        {
-          "id": "q5",
-          "type": "mc",
-          "q": "Thursday morning · English: “Frazzled” means…",
-          "options": [
-            "slightly annoyed by someone's behaviour",
-            "measured and given a number",
-            "tired, nervous or anxious because you have too many things at once"
-          ],
-          "answer": 2,
-          "explain": "frazzled = 事情太多，又累又烦躁 (en-0186). miffed = 有点恼火 (en-0189)."
-        }
-      ],
-      "title": "Thursday morning · English: quiz"
-    },
-    {
-      "id": "t10",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed16h"
-      ],
-      "title": "Thursday morning · English: English flashcards (wed16h)"
-    },
-    {
-      "id": "t11",
-      "type": "speaking",
-      "prompt": "Friday morning · English: Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
-      "seconds": 30,
-      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
-    },
-    {
-      "id": "t12",
-      "type": "link",
-      "title": "Friday morning · English: BBC 6 Minute English: “How to enjoy winter” (ep-261217; listen ~6 min; notice reformed / limiting / tough it out / productive / fallacy). Quiz in the episode: True or false? Vitamin D is good for our bones, teeth and muscles.",
-      "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217",
-      "minutes": 6
-    },
-    {
-      "id": "t13",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed16h"
-      ],
-      "title": "Friday morning · English: English flashcards (wed16h)"
-    },
-    {
-      "id": "t14",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed09a"
-      ],
-      "title": "Friday morning · English: English flashcards (wed09a)"
-    },
-    {
-      "id": "t15",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed09b"
-      ],
-      "title": "Friday morning · English: English flashcards (wed09b)"
-    },
-    {
-      "id": "t16",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed09c"
-      ],
-      "title": "Friday morning · English: English flashcards (wed09c)"
-    },
-    {
-      "id": "t17",
-      "type": "speaking",
-      "prompt": "Friday morning · English: From memory: run through the cards again. Cue yourself with the situation only. For the lines, say them in 3 beats where you can (point / reason / example). For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. Rate each card Hard / Good. No peeking first, then check the script.",
-      "seconds": 90,
-      "script": "Set 1 (wed16h)\nemerging — coming into view after being hidden, allowing a better understanding or development\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nemerging — coming into view after being hidden, allowing a better understanding or development\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
-    },
-    {
-      "id": "t18",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed16r"
-      ],
-      "title": "Friday morning · English: English flashcards (wed16r)"
-    },
-    {
-      "id": "t19",
-      "type": "speaking",
-      "prompt": "Friday morning · English: Workplace output, 30–60 sec: Friday wrap（周五收尾）. Cover what you finished this week 本周完成了什么 / what's first on Monday 周一第一件事. Point → reason → example. Say it aloud before opening the script. Use your real week if you like.",
-      "seconds": 60,
-      "script": "Point: Here's my Friday wrap: this week I closed the open cases from Monday and sent the updated tracker round for review.\nReason: I wanted everyone to see the same status before the weekend, so nothing gets lost over the break.\nExample: On Monday, the first thing I'll do is go through any comments on the tracker and confirm the next steps with the team."
-    },
-    {
-      "id": "t20",
-      "type": "quiz",
-      "questions": [
-        {
-          "id": "q6",
-          "type": "mc",
-          "q": "Friday morning · English: Which tone is 事 si6?",
-          "options": [
-            "Mid level (3)",
-            "Low flat (6)",
-            "Falling (4)"
-          ],
-          "answer": 1,
-          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
-        },
-        {
-          "id": "q7",
-          "type": "mc",
-          "q": "Friday morning · English: BBC “How to enjoy winter”: true or false? Vitamin D is good for our bones, teeth and muscles.",
-          "options": [
-            "True",
-            "False"
-          ],
-          "answer": 0,
-          "explain": "True. 维生素D有助于骨骼、牙齿和肌肉健康。Beth confirms the answer near the end."
-        },
-        {
-          "id": "q8",
-          "type": "mc",
-          "q": "Friday morning · English: In the BBC episode, “tough it out” means…",
-          "options": [
-            "deal with a difficult situation without help",
-            "stop doing something you used to do",
-            "a belief many people think is true but is actually wrong"
-          ],
-          "answer": 0,
-          "explain": "tough it out = 硬撑过去、不靠别人帮助地应付难事。A fallacy = 谬误 (a false belief many people hold). Reformed = 改过的、不再做以前的事。"
-        },
-        {
-          "id": "q9",
-          "type": "mc",
-          "q": "Friday morning · English: Today's Friday wrap should cover…",
-          "options": [
-            "what you finished this week, and what's first on Monday",
-            "only next year's plans",
-            "a list of everything you did last month"
-          ],
-          "answer": 0,
-          "explain": "本周完成了什么 / 周一第一件事。Point → reason → example. Keep it 30–60 sec."
-        },
-        {
-          "id": "q10",
-          "type": "mc",
-          "q": "Friday morning · English: “Get something off your plate” means…",
-          "options": [
-            "finish your lunch quickly",
-            "pass a task from your workload to someone else to deal with",
-            "put a new task on your to-do list"
-          ],
-          "answer": 1,
-          "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
-        }
-      ],
-      "title": "Friday morning · English: quiz"
-    },
-    {
-      "id": "t21",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed16h"
-      ],
-      "title": "Friday morning · English: English flashcards (wed16h)"
-    },
-    {
-      "id": "t22",
-      "type": "speaking",
-      "prompt": "Thursday evening · Japanese: Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
-      "seconds": 30,
-      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
-    },
-    {
-      "id": "t23",
-      "type": "cards",
-      "deck": "japanese",
-      "tags": [
-        "mon14jb"
-      ],
-      "title": "Thursday evening · Japanese: Japanese flashcards (mon14jb)"
-    },
-    {
-      "id": "t24",
-      "type": "cards",
-      "deck": "japanese",
-      "tags": [
-        "mon14j"
-      ],
-      "title": "Thursday evening · Japanese: Japanese flashcards (mon14j)"
-    },
-    {
-      "id": "t25",
-      "type": "speaking",
-      "prompt": "Thursday evening · Japanese: Short ず vs ぞ read-aloud, about 1 min. From memory first: say ず = zu, then ぞ = zo. Then read the pair three times: ず ぞ · ず ぞ · ず ぞ. Finish with ざ za and かぜ kaze. Open the script only after you try.",
-      "seconds": 60,
-      "script": "ず zu (す + two dots) · ぞ zo (そ + two dots)\nず ぞ · ず ぞ · ず ぞ (zu zo)\nざ za · かぜ kaze (wind 风)"
-    },
-    {
-      "id": "t26",
-      "type": "cards",
-      "deck": "japanese",
-      "tags": [
-        "recapmon14j"
-      ],
-      "title": "Thursday evening · Japanese: Japanese flashcards (recapmon14j)"
-    },
-    {
-      "id": "t27",
-      "type": "reading",
-      "title": "Thursday evening · Japanese: Read without romaji first (only kana you know). Same Hard and recap words, in a new Thursday order.",
-      "lang": "ja-JP",
-      "lines": [
-        {
-          "text": "ず と ぞ",
-          "gloss": "zu to zo",
-          "translation": "zu and zo · ず 和 ぞ"
-        },
-        {
-          "text": "よる の かぜ",
-          "gloss": "yoru no kaze",
-          "translation": "the night wind · 夜里的风"
-        },
-        {
-          "text": "ひがし の やま",
-          "gloss": "higashi no yama",
-          "translation": "the eastern mountain · 东边的山"
-        },
-        {
-          "text": "かぎ と じかん",
-          "gloss": "kagi to jikan",
-          "translation": "key and time · 钥匙和时间"
-        },
-        {
-          "text": "ざ ぎ げ",
-          "gloss": "za gi ge",
-          "translation": "za, gi, ge · three voiced kana 三个浊音"
-        }
-      ]
-    },
-    {
-      "id": "t28",
-      "type": "speaking",
-      "prompt": "Thursday evening · Japanese: Write + read, about 3 min. Write the Hard set once each, saying each aloud as you write: ざ first, then ず, then ぎ げ ぞ かぜ. Then read the Thursday lines twice, slow then normal speed. Watch the two dots (dakuten), and keep ず (zu) apart from ぞ (zo). If you say one line as a sentence, give the point first (what it means), then the kana. Open the script only after you try.",
-      "seconds": 180,
-      "script": "ざ za · ず zu · ぎ gi · げ ge · ぞ zo · かぜ kaze\nず と ぞ (zu to zo) — zu and zo ず 和 ぞ\nよる の かぜ (yoru no kaze) — the night wind 夜里的风\nひがし の やま (higashi no yama) — the eastern mountain 东边的山\nかぎ と じかん (kagi to jikan) — key and time 钥匙和时间\nあじ と ぜ (aji to ze) — taste, and ze 味道，还有 ぜ\nざ ぎ げ (za gi ge) — za, gi, ge"
-    },
-    {
-      "id": "t29",
-      "type": "quiz",
-      "questions": [
-        {
-          "id": "q11",
-          "type": "tone",
-          "q": "Thursday evening · Japanese: Tone number for 事 in 有咩事呀？",
-          "answer": 6,
-          "explain": "事 si6, low flat 低平调. Not 試 si3 (mid) and not 時 si4 (falling)."
-        },
-        {
-          "id": "q12",
-          "type": "mc",
-          "q": "Thursday evening · Japanese: ず is read as…",
-          "options": [
-            "zo",
-            "zu",
-            "ze"
-          ],
-          "answer": 1,
-          "explain": "ず = zu (す + two dots). ぞ = zo. On Sat 12, ず was read as zo."
-        },
-        {
-          "id": "q13",
-          "type": "typed",
-          "q": "Thursday evening · Japanese: Romanise ざ.",
-          "answer": [
-            "za"
-          ],
-          "explain": "ざ = za (さ + two dots). This was the Hard card on the Tue 15 catch-up."
-        },
-        {
-          "id": "q14",
-          "type": "mc",
-          "q": "Thursday evening · Japanese: かぜ means…",
-          "options": [
-            "key 钥匙",
-            "wind 风",
-            "time 时间"
-          ],
-          "answer": 1,
-          "explain": "かぜ kaze = wind 风. かぎ kagi = key 钥匙. じかん jikan = time 时间."
-        },
-        {
-          "id": "q15",
-          "type": "typed",
-          "q": "Thursday evening · Japanese: Write 'night wind' in hiragana: よる の ___.",
-          "answer": [
-            "かぜ",
-            "よる の かぜ",
-            "よるのかぜ"
-          ],
-          "explain": "よる の かぜ yoru no kaze = the night wind 夜里的风."
-        }
-      ],
-      "title": "Thursday evening · Japanese: quiz"
-    },
-    {
-      "id": "t30",
-      "type": "cards",
-      "deck": "japanese",
-      "tags": [
-        "mon14jb"
-      ],
-      "title": "Thursday evening · Japanese: Japanese flashcards (mon14jb)"
-    },
-    {
-      "id": "t31",
-      "type": "cards",
-      "deck": "japanese",
-      "tags": [
-        "mon14j"
-      ],
-      "title": "Thursday evening · Japanese: Japanese flashcards (mon14j)"
-    },
-    {
-      "id": "t32",
-      "type": "speaking",
-      "prompt": "Friday evening · Korean: Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
-      "seconds": 30,
-      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
-    },
-    {
-      "id": "t33",
-      "type": "cards",
-      "deck": "korean",
-      "tags": [
-        "sat05k"
-      ],
-      "title": "Friday evening · Korean: Korean flashcards (sat05k)"
-    },
-    {
-      "id": "t34",
-      "type": "cards",
-      "deck": "korean",
-      "tags": [
-        "sat05rk"
-      ],
-      "title": "Friday evening · Korean: Korean flashcards (sat05rk)"
-    },
-    {
-      "id": "t35",
-      "type": "reading",
-      "title": "Friday evening · Korean: Read aloud: café lines (Hangul first, then check the romanisation and gloss). Same café set, Friday order.",
-      "lang": "ko-KR",
-      "lines": [
-        {
-          "text": "여기요. 따뜻한 걸로 주세요.",
-          "gloss": "yeogiyo. ttatteuthan geollo juseyo.",
-          "translation": "Excuse me. The hot one, please. · 喂。请来热的。"
-        },
-        {
-          "text": "얼음 주세요.",
-          "gloss": "eoreum juseyo.",
-          "translation": "Ice, please. · 请加冰。"
-        },
-        {
-          "text": "일곱 개 주세요.",
-          "gloss": "ilgop gae juseyo.",
-          "translation": "Seven, please. · 请给我七个。"
-        },
-        {
-          "text": "영수증 주세요.",
-          "gloss": "yeongsujeung juseyo.",
-          "translation": "The receipt, please. · 请给我收据。"
-        },
-        {
-          "text": "다섯 개 주세요. 여기요.",
-          "gloss": "daseot gae juseyo. yeogiyo.",
-          "translation": "Five, please. Excuse me. · 请给我五个。喂。"
-        },
-        {
-          "text": "여섯 개 주세요.",
-          "gloss": "yeoseot gae juseyo.",
-          "translation": "Six, please. · 请给我六个。"
-        }
-      ]
-    },
-    {
-      "id": "t36",
-      "type": "speaking",
-      "prompt": "Friday evening · Korean: Café speaking, about 2 min. Say the Hard four once each before you look: 따뜻한 걸로 주세요 · 얼음 · 영수증 주세요 · 일곱. Then play the customer: call the staff, ask for the hot one, ask for ice, ask for seven, ask for the receipt. Point → reason → example. Open the script only after you try.",
-      "seconds": 120,
-      "script": "Hard four: 따뜻한 걸로 주세요 ttatteuthan geollo juseyo · 얼음 eoreum · 영수증 주세요 yeongsujeung juseyo · 일곱 ilgop.\nCustomer turn: 여기요. 따뜻한 걸로 주세요. 얼음 주세요. 일곱 개 주세요. 영수증 주세요.\n(Excuse me. The hot one, please. Ice, please. Seven, please. The receipt, please. · 喂。请来热的。请加冰。请给我七个。请给我收据。)\nPoint: 일곱 ends in a p sound.\nReason: ㅂ at the bottom of a block (batchim) is pronounced p.\nExample: 일곱 = ilgop, like 밥 bap and 컵 keop."
-    },
-    {
-      "id": "t37",
-      "type": "quiz",
-      "questions": [
-        {
-          "id": "q16",
-          "type": "mc",
-          "q": "Friday evening · Korean: Which tone is 事 si6?",
-          "options": [
-            "Mid level (3)",
-            "Low flat (6)",
-            "Falling (4)"
-          ],
-          "answer": 1,
-          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
-        },
-        {
-          "id": "q17",
-          "type": "mc",
-          "q": "Friday evening · Korean: 따뜻한 걸로 주세요 means…",
-          "options": [
-            "the receipt, please",
-            "the hot one, please",
-            "ice, please"
-          ],
-          "answer": 1,
-          "explain": "따뜻한 걸로 주세요 ttatteuthan geollo juseyo = the hot one, please. 请来热的。"
-        },
-        {
-          "id": "q18",
-          "type": "typed",
-          "q": "Friday evening · Korean: Write 'ice' in Hangul.",
-          "answer": [
-            "얼음"
-          ],
-          "explain": "얼음 eoreum = ice 冰."
-        },
-        {
-          "id": "q19",
-          "type": "mc",
-          "q": "Friday evening · Korean: 영수증 주세요 means…",
-          "options": [
-            "the receipt, please",
-            "excuse me",
-            "seven, please"
-          ],
-          "answer": 0,
-          "explain": "영수증 주세요 yeongsujeung juseyo = the receipt, please. 请给我收据。"
-        },
-        {
-          "id": "q20",
-          "type": "mc",
-          "q": "Friday evening · Korean: 일곱 means…",
-          "options": [
-            "five",
-            "six",
-            "seven"
-          ],
-          "answer": 2,
-          "explain": "일곱 ilgop = seven 七. Final ㅂ sounds like p."
-        }
-      ],
-      "title": "Friday evening · Korean: quiz"
-    },
-    {
-      "id": "t38",
-      "type": "cards",
-      "deck": "korean",
-      "tags": [
-        "sat05k"
-      ],
-      "title": "Friday evening · Korean: Korean flashcards (sat05k)"
+     "text": "ざ ず ぎ げ",
+     "gloss": "za zu gi ge",
+     "translation": "za, zu, gi, ge · this morning's four Hard 今早四个难的"
     }
-  ]
+   ]
+  },
+  {
+   "id": "t6",
+   "type": "speaking",
+   "prompt": "Write + read, about 3 min. Write the four Hard kana once each, saying each aloud as you write: ざ, ず, ぎ, げ. Then ぞ and かぜ. Then read the Monday lines twice, slow then normal speed. Watch the two dots (dakuten), keep ず (zu) apart from ぞ (zo). If you say one line as a sentence, give the point first (what it means), then the kana. Open the script only after you try.",
+   "seconds": 180,
+   "script": "ざ za · ず zu · ぎ gi · げ ge · ぞ zo · かぜ kaze\nかぜ の じかん (kaze no jikan) — wind time 风的时间\nやま の かぎ (yama no kagi) — the mountain key 山里的钥匙\nあじ と かぜ (aji to kaze) — taste and wind 味道和风\nひがし の よる (higashi no yoru) — the eastern night 东边的夜晚\nざ ず ぎ げ (za zu gi ge) — za, zu, gi, ge\nじ と ぜ (ji to ze) — ji and ze じ 和 ぜ"
+  },
+  {
+   "id": "t7",
+   "type": "quiz",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "tone",
+     "q": "Tone number for 事 in 有咩事呀？",
+     "answer": 6,
+     "explain": "事 si6, low flat 低平调. Not 試 si3 (mid) and not 時 si4 (falling)."
+    },
+    {
+     "id": "q2",
+     "type": "typed",
+     "q": "Romanise ざ.",
+     "answer": [
+      "za"
+     ],
+     "explain": "ざ = za (さ + two dots). Missed in this morning's quiz (q13), so here it is again."
+    },
+    {
+     "id": "q3",
+     "type": "mc",
+     "q": "ず is read as…",
+     "options": [
+      "zo",
+      "ze",
+      "zu"
+     ],
+     "answer": 2,
+     "explain": "ず = zu (す + two dots). ぞ = zo. Keep them apart."
+    },
+    {
+     "id": "q4",
+     "type": "mc",
+     "q": "げ is read as…",
+     "options": [
+      "ge",
+      "gi",
+      "ke"
+     ],
+     "answer": 0,
+     "explain": "げ = ge (け + two dots). ぎ = gi (き + two dots)."
+    },
+    {
+     "id": "q5",
+     "type": "typed",
+     "q": "Write 'the mountain key' in hiragana: やま の ___.",
+     "answer": [
+      "かぎ",
+      "やま の かぎ",
+      "やまのかぎ"
+     ],
+     "explain": "やま の かぎ yama no kagi = the mountain key 山里的钥匙. かぜ kaze = wind 风."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "mon14jb"
+   ]
+  },
+  {
+   "id": "t9",
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "mon14j"
+   ]
+  }
+ ]
 }
