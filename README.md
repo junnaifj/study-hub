@@ -9,6 +9,7 @@ study-hub/
   index.html
   styles.css
   app.js
+  AGENTS.md
   assets/owl.svg
   data/today.json
   data/goals.json
@@ -40,7 +41,7 @@ From this directory, run `python3 -m http.server 8000`, then visit `http://local
 
 ## Everyday use
 
-- **Today:** open your resources, read the passage, reveal its gloss, practise speaking and tick off tasks. Each task has an independent completion checkbox. A fully answered quiz is also marked complete automatically; a completed flashcard queue offers a completion button. A reading passage can play one line or the whole passage. The line being read is highlighted, and playback stops if you leave the page or start another clip. Reading speed is 0.7x, 0.85x or 1x, starting at 0.85x, and is remembered on this device. After you finish, Session review stays on Today for this lesson: every quiz question with your answer, the correct answer, a right or wrong mark and the explanation; cards rated Again or Hard; and each reading line with its gloss and translation. The groups collapse. **Review these as flashcards** practises those questions in the card queue.
+- **Today:** open your resources, read the passage, reveal its gloss, practise speaking and tick off tasks. Keep this page clear: hide any `cards` task with no due or allowed-fresh cards, count only the remaining visible tasks in the progress bar, and do not mark those hidden 0-due card tasks as skipped in Copy summary. Each language should have at most one `cards` task in `data/today.json`. Each task has an independent completion checkbox. A fully answered quiz is also marked complete automatically; a completed flashcard queue offers a completion button. A reading passage can play one line or the whole passage. The line being read is highlighted, and playback stops if you leave the page or start another clip. Reading speed is 0.7x, 0.85x or 1x, starting at 0.85x, and is remembered on this device. After you finish, Session review stays on Today for this lesson: every quiz question with your answer, the correct answer, a right or wrong mark and the explanation; cards rated Again or Hard; and each reading line with its gloss and translation. The groups collapse. **Review these as flashcards** practises those questions in the card queue.
 - **Cards:** filter by language and topic. The topic list includes **This lesson’s quiz**, which turns the lesson’s quiz questions into flashcards (the question on the front, the correct answer and explanation on the back). Play speaks the question in the lesson’s main language. Due cards appear before new cards. Reveal a card, then choose Again, Hard, Good or Easy. Again puts the card at the back of the current queue. Space flips; 1–4 rates the revealed card when focus is outside an input or control. A focused flip button also works with Space or Enter. Quiz-card ratings use the same schedule and come back when due, including in the ordinary card queue. They are stored as `quiz:<date>:<slot>:<question id>` and are left out of the five-line tutor summary.
 - **Quiz:** answer one question at a time, then read the explanation. Typed answers ignore case, spaces and punctuation using Unicode normalisation. Jyutping letters and tones are checked separately. Completed answers are retained for the lesson; reloading does not reset a quiz.
 - **Speaking:** start or pause the countdown. Recording is optional and separate from the countdown. Stop recording, listen back and download the audio if you wish to keep it. Add one line of self-feedback.
@@ -65,7 +66,7 @@ Required top-level fields: `schema`, `date` (YYYY-MM-DD), `slot`, `tracks`, `min
 - `tracks`: one or more of `english`, `cantonese`, `japanese`, `korean`.
 - Every task has a unique non-empty string `id` and one of these types:
   - `link`: `title`, `url` (http/https), `minutes`.
-  - `cards`: `deck` (a supported track), `tags` (array, including an empty array when no tag restriction is needed). Multiple tags match cards with any of those tags.
+  - `cards`: `deck` (a supported track), `tags` (array, including an empty array when no tag restriction is needed). Multiple tags match cards with any of those tags. Combine each language's flashcard tags into at most one `cards` task per language; do not split one language into multiple card-task buttons or add a duplicate `cards` task at the end of a lesson.
   - `reading`: `title`, `lang`, `lines`; each line has `text`, with optional `gloss` and `translation`.
   - `speaking`: `prompt`, optional positive integer `seconds` (defaults to 60).
   - `quiz`: `questions`; each question has a unique `id` across the lesson, `type`, `q`, `answer`, `explain`.
