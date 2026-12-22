@@ -276,8 +276,20 @@
     return integer(value) ? value : Math.max(0,Math.round(value));
   }
   function sessionRecord(){const d=draft();return {date:lesson.date,slot:lesson.slot,tracks:[...lesson.tracks],minutes:sessionMinutes(),tasks_done:lesson.tasks.filter(t=>d.done.includes(t.id)).map(t=>t.id),quiz:quizResult(),speaking_self_note:lesson.tasks.filter(t=>t.type==='speaking').map(t=>d.speaking[t.id]||'').filter(Boolean).join(' | '),notes:d.notes};}
+  function dueCountForCardTask(t){
+    if(!t||t.type!=='cards'||!lesson)return 0;
+    const today=day(),tags=t.tags||[];
+    const filtered=allCards().filter(c=>c.track===t.deck&&(!tags.length||tags.some(tag=>c.tags.includes(tag))));
+    const due=filtered.filter(c=>own(db.cards,c.id)&&db.cards[c.id].due<=today).length;
+    const introduced=db._ui.introduced[sessionKey()]||[];
+    const remaining=Math.max(0,lesson.new_cards_limit-introduced.length);
+    const fresh=filtered.filter(c=>!own(db.cards,c.id)).slice(0,remaining).length;
+    return due+fresh;
+  }
+  function isActionableTask(t){return t.type!=='cards'||dueCountForCardTask(t)>0;}
+  function actionableTasks(){return lesson.tasks.filter(isActionableTask);}
   function summary(){
-    const s=sessionRecord(),d=draft(),skipped=lesson.tasks.filter(t=>!s.tasks_done.includes(t.id)).map(t=>t.id),counts={again:0,hard:0,good:0,easy:0};d.ratings.forEach(r=>counts[r.rating]++);
+    const s=sessionRecord(),d=draft(),skipped=actionableTasks().filter(t=>!s.tasks_done.includes(t.id)).map(t=>t.id),counts={again:0,hard:0,good:0,easy:0};d.ratings.forEach(r=>counts[r.rating]++);
     const hard=[...new Set(d.ratings.filter(r=>['again','hard'].includes(r.rating)).map(r=>r.id))];
     return `STUDYHUB ${s.date} ${s.slot} | ${s.minutes} min | tasks ${s.tasks_done.join(',')||'none'} done, ${skipped.join(',')||'none'} skipped\nquiz ${s.quiz.score}/${s.quiz.total} wrong: ${s.quiz.wrong.join(', ')||'none'}\ncards: ${d.ratings.length} reviewed (again ${counts.again}, hard ${counts.hard}, good ${counts.good}, easy ${counts.easy}), new ${d.new.length}\nhard cards: ${hard.join(', ')||'none'}\nnote: ${[s.speaking_self_note,s.notes].filter(Boolean).join(' | ').replace(/\s+/g,' ').trim()}`;
   }
@@ -327,7 +339,7 @@
   function taskTitle(t){return t.title || ({cards:`${LABELS[t.deck]} flashcards`,speaking:'Find your voice',quiz:lesson.slot==='weekend_test'?'Your weekly test':'A little knowledge check'}[t.type]);}
   function taskDetail(t){return {link:`${t.minutes} min · Watch or listen`,cards:`${(t.tags||[]).join(' · ')||'Daily review'} · Spaced practice`,reading:`${t.lines?.length||0} lines · Read at your pace`,speaking:`${t.seconds||60} sec · Speak, then reflect`,quiz:`${t.questions?.length||0} questions · Check your understanding`}[t.type];}
   function renderToday(){
-    const d=draft(),done=lesson.tasks.filter(t=>d.done.includes(t.id)).length,total=lesson.tasks.length,pct=total?done/total*100:0;
+    const d=draft(),visible=actionableTasks(),done=visible.filter(t=>d.done.includes(t.id)).length,total=visible.length,pct=total?done/total*100:0;
     const dateLabel=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',timeZone:'Asia/Hong_Kong'}).format(new Date(lesson.date+'T12:00:00Z'));
     const heroTitle=lesson.slot==='morning'?'A little practice, a brighter day.':lesson.slot==='evening'?'A quiet moment to practise.':'See how far you’ve come.';
     return heading('Today','Small steps. More confidence.',`<span class="date-pill">${icon('today')}${dateLabel}</span>`)+
@@ -335,7 +347,7 @@
       (lesson.date!==day()?`<div class="notice">This lesson is dated ${esc(lesson.date)}. Today is ${day()} in Hong Kong. Import or reload a newer lesson when available.</div>`:'')+
       `<section class="card hero"><div class="hero-top"><div><div class="eyebrow">${SLOTS[lesson.slot]}</div><h2>${heroTitle}</h2></div><img class="owl-note" src="assets/owl.svg" alt="Fine-line owl"></div><p class="note">${esc(lesson.note)}</p><div class="chips">${chips(lesson.tracks)}</div><div class="session-meta">${icon('clock')}<span>About ${lesson.minutes} minutes</span><span class="dot"></span><span>${total} small steps</span></div><div style="margin-top:23px" class="progress-track" role="progressbar" aria-label="Tasks completed" aria-valuenow="${done}" aria-valuemin="0" aria-valuemax="${total||1}"><div class="progress-fill" style="width:${pct}%"></div></div><div class="progress-caption"><span>${done===total&&total?'All steps complete. Nicely done.':'One thing at a time.'}</span><span>${done} of ${total} complete</span></div></section>
       <div class="section-heading"><h2>Your practice</h2><span class="muted">A little of everything</span></div>
-      <section class="card task-list" aria-label="Daily task checklist">${lesson.tasks.map(t=>`<div class="task-row ${d.done.includes(t.id)?'completed':''}"><label class="check-hit"><input class="task-check" type="checkbox" data-task-check="${esc(t.id)}" aria-label="Mark ${esc(taskTitle(t))} complete" ${d.done.includes(t.id)?'checked':''}></label><span class="task-symbol ${t.type}">${icon(t.type)}</span><div class="task-main"><div class="task-title">${esc(taskTitle(t))}</div><div class="task-detail">${esc(taskDetail(t))}</div></div><button class="task-open" data-open-task="${esc(t.id)}" aria-label="Open ${esc(taskTitle(t))}">${icon('arrow')}</button></div>`).join('')}</section>
+      <section class="card task-list" aria-label="Daily task checklist">${visible.map(t=>`<div class="task-row ${d.done.includes(t.id)?'completed':''}"><label class="check-hit"><input class="task-check" type="checkbox" data-task-check="${esc(t.id)}" aria-label="Mark ${esc(taskTitle(t))} complete" ${d.done.includes(t.id)?'checked':''}></label><span class="task-symbol ${t.type}">${icon(t.type)}</span><div class="task-main"><div class="task-title">${esc(taskTitle(t))}</div><div class="task-detail">${esc(taskDetail(t))}</div></div><button class="task-open" data-open-task="${esc(t.id)}" aria-label="Open ${esc(taskTitle(t))}">${icon('arrow')}</button></div>`).join('')}</section>
       ${lesson.tasks.filter(t=>['reading','speaking','link'].includes(t.type)).map(renderTask).join('')}
       <div class="field session-notes"><label for="session-note">Anything else for Tone Police? <span class="muted">Optional</span></label><textarea id="session-note" placeholder="One thing you noticed today…">${esc(d.notes)}</textarea></div>
       <div class="finish-wrap"><button id="finish-session" class="button primary full">Finish session ${icon('check')}</button><p class="finish-foot">Save your progress. Make tomorrow a little easier.</p></div>
@@ -557,7 +569,8 @@
   function renderFinishSummary() {
     const s=sessionRecord();lastSummary=summary();
     const review=$('#finish-review');if(review)review.innerHTML=renderSessionReview();
-    $('#finish-content').innerHTML=`<p class="muted">${s.tasks_done.length} of ${lesson.tasks.length} tasks · ${s.minutes} minutes · Quiz ${s.quiz.score}/${s.quiz.total}</p><pre class="summary">${esc(lastSummary)}</pre>`;
+    const visible=actionableTasks();
+    $('#finish-content').innerHTML=`<p class="muted">${visible.filter(t=>s.tasks_done.includes(t.id)).length} of ${visible.length} tasks · ${s.minutes} minutes · Quiz ${s.quiz.score}/${s.quiz.total}</p><pre class="summary">${esc(lastSummary)}</pre>`;
   }
   function finish(){
     tick();
