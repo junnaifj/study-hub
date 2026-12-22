@@ -1,131 +1,143 @@
 {
-  "schema": "studyhub.today.v1",
-  "date": "2026-12-22",
-  "slot": "morning",
-  "tracks": [
-    "english"
-  ],
-  "minutes": 20,
-  "new_cards_limit": 0,
-  "note": "Tuesday A, workplace English（职场英语）: 事 si6 ×3. No BBC on Tuesdays, so read a short Tuesday meeting turn aloud instead. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0194, 0059, 0186, 0192, 0060, 0062 (en-0186, 0192 still unconfirmed). Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191 (unconfirmed). Output: 30–60 sec Tuesday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz, then the Hard pair again. No new cards. Please rate every card, then Copy summary. 周二加油！🦉",
-  "tasks": [
+ "schema": "studyhub.today.v1",
+ "date": "2026-12-22",
+ "slot": "evening",
+ "tracks": [
+  "korean"
+ ],
+ "minutes": 20,
+ "new_cards_limit": 0,
+ "note": "Tuesday B, Korean light maintenance（韩语轻维护）. 事 si6 ×3, then one Korean flashcards block, Hard-first: start with 다섯 (ko-0116) and 다섯 개 주세요 (ko-0118), which slipped to Hard on Monday, then 영수증 주세요 / 따뜻한 걸로 주세요 / 얼음 / 일곱 (일곱 final ㅂ → p). Say each aloud before flipping and rate every card Hard / Good. Recap in the same block: 여기요 (ko-0122) and 여섯 (ko-0123), still unconfirmed. Then café lines in a new Tuesday order, one short customer turn (point → reason → example), and a 5-Q quiz. No new cards tonight; the Hard set comes first. Keep it to 20 min. 다섯 개 주세요，猫头鹰在柜台等你 🦉",
+ "tasks": [
+  {
+   "id": "t0",
+   "type": "speaking",
+   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
+   "seconds": 30,
+   "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
+  },
+  {
+   "id": "t1",
+   "type": "cards",
+   "deck": "korean",
+   "tags": [
+    "sat05rk",
+    "sat05k"
+   ],
+   "title": "Korean flashcards (Hard first: 다섯 / 다섯 개 주세요, then the café four, then recap 여기요 / 여섯)"
+  },
+  {
+   "id": "t2",
+   "type": "reading",
+   "title": "Read aloud: café lines (Hangul first, then check the romanisation and gloss). Same café set, new Tuesday order, starting from 다섯 개 주세요.",
+   "lang": "ko-KR",
+   "lines": [
     {
-      "id": "t0",
-      "type": "speaking",
-      "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
-      "seconds": 30,
-      "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
+     "text": "여기요. 다섯 개 주세요.",
+     "gloss": "yeogiyo. daseot gae juseyo.",
+     "translation": "Excuse me. Five, please. · 喂。请给我五个。"
     },
     {
-      "id": "t1",
-      "type": "reading",
-      "title": "No BBC today (Tue). Read this short Tuesday meeting turn once, aloud (notice the shape: yesterday's leftover / today's focus / any ask, and the check-back at the end). Then go on to the cards.",
-      "lang": "en-GB",
-      "lines": [
-        {
-          "text": "Morning, everyone. Here's my Tuesday update.",
-          "gloss": "大家早上好。这是我的周二进展。",
-          "translation": "A short meeting turn at the start of a team standup."
-        },
-        {
-          "text": "Yesterday I started checking the client records, but a few entries are still missing contact details. Today I'll finish those checks and send the list to the team. If the list needs a second pair of eyes, could I take something else off my plate so I can focus on it? Just to confirm I've got this right: I send the list by three, and you review it before tomorrow's meeting. Is that correct?",
-          "gloss": "昨天我开始核对客户资料，但还有几条缺联系方式。今天我会完成核对，把清单发给团队。如果清单需要有人再看一遍，我可以把别的事情交出去，专心做这个吗？我想确认一下我理解得对不对：我三点前发清单，你在明天开会前看一遍。对吗？",
-          "translation": "Yesterday's leftover → today's focus → a polite ask → a check-back (en-0191)."
-        }
-      ]
+     "text": "여섯 개 주세요.",
+     "gloss": "yeoseot gae juseyo.",
+     "translation": "Six, please. · 请给我六个。"
     },
     {
-      "id": "t2",
-      "type": "cards",
-      "deck": "english",
-      "tags": [
-        "wed16h",
-        "wed09a",
-        "wed09b",
-        "wed09c",
-        "wed16r"
-      ],
-      "title": "English flashcards (Hard first, then recap)"
+     "text": "따뜻한 걸로 주세요.",
+     "gloss": "ttatteuthan geollo juseyo.",
+     "translation": "The hot one, please. · 请来热的。"
     },
     {
-      "id": "t3",
-      "type": "speaking",
-      "prompt": "From memory: run through the cards again. Cue yourself with the situation only. For the lines, say them in 3 beats where you can (point / reason / example). For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. Rate each card Hard / Good. No peeking first, then check the script.",
-      "seconds": 90,
-      "script": "Set 1 (wed16h)\nemerging — coming into view after being hidden, allowing a better understanding or development\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\nemerging — coming into view after being hidden, allowing a better understanding or development\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nPoint: I took the initiative.\nReason: I wanted to flag the pattern to the team.\nExample: I suggested a narrower buffer."
+     "text": "얼음 주세요.",
+     "gloss": "eoreum juseyo.",
+     "translation": "Ice, please. · 请加冰。"
     },
     {
-      "id": "t4",
-      "type": "speaking",
-      "prompt": "Workplace output, 30–60 sec: Tuesday standup（周二晨会汇报）. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud before opening the script. Use your real Tuesday if you like.",
-      "seconds": 60,
-      "script": "Point: Here's my Tuesday update: yesterday I started checking the client records, but a few entries are still missing contact details, so today I'll finish those checks and send the list to the team.\nReason: The missing details matter, because the team needs complete records before tomorrow's meeting.\nExample: One small ask: if the list needs a careful second check, could someone take the weekly summary off my plate today? Just to confirm I've got this right: I send the list by three, and you review it before the meeting. Is that correct?"
+     "text": "일곱 개 주세요.",
+     "gloss": "ilgop gae juseyo.",
+     "translation": "Seven, please. · 请给我七个。"
     },
     {
-      "id": "t5",
-      "type": "quiz",
-      "questions": [
-        {
-          "id": "q1",
-          "type": "mc",
-          "q": "Which tone is 事 si6?",
-          "options": [
-            "Mid level (3)",
-            "Low flat (6)",
-            "Falling (4)"
-          ],
-          "answer": 1,
-          "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
-        },
-        {
-          "id": "q2",
-          "type": "mc",
-          "q": "Today's Tuesday standup should cover…",
-          "options": [
-            "yesterday's leftover, today's focus, and any ask",
-            "only next month's plans",
-            "a full list of last quarter's tasks"
-          ],
-          "answer": 0,
-          "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
-        },
-        {
-          "id": "q3",
-          "type": "mc",
-          "q": "“Get something off your plate” means…",
-          "options": [
-            "finish eating before a meeting",
-            "pass a task from your workload to someone else to deal with",
-            "start a new project without being asked"
-          ],
-          "answer": 1,
-          "explain": "把任务从自己的待办里交给别人处理 (en-0185)。"
-        },
-        {
-          "id": "q4",
-          "type": "mc",
-          "q": "“Just to confirm I've got this right: … Is that correct?” is used to…",
-          "options": [
-            "end a meeting early",
-            "disagree with a colleague's idea",
-            "check back that you understood a process correctly"
-          ],
-          "answer": 2,
-          "explain": "复述确认 (en-0191)：先说 Just to confirm I've got this right，再用一句话复述，最后问 Is that correct?"
-        },
-        {
-          "id": "q5",
-          "type": "mc",
-          "q": "“Emerging” means…",
-          "options": [
-            "starting to become visible or better understood",
-            "finished and no longer changing",
-            "measured and given a number"
-          ],
-          "answer": 0,
-          "explain": "emerging = 正在显现的、新出现的 (en-0194)。quantified = 被量化 (en-0193)."
-        }
-      ]
+     "text": "영수증 주세요.",
+     "gloss": "yeongsujeung juseyo.",
+     "translation": "The receipt, please. · 请给我收据。"
+    },
+    {
+     "text": "다섯. 여섯. 일곱.",
+     "gloss": "daseot. yeoseot. ilgop.",
+     "translation": "Five. Six. Seven. · 五。六。七。"
     }
-  ]
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "speaking",
+   "prompt": "Café speaking, about 2 min. Say the two slipped Hard cards once each before you look: 다섯 · 다섯 개 주세요. Then play the customer: call the staff, ask for five, ask for the hot one, ask for ice, ask for seven, ask for the receipt. Then explain in English why 다섯 ends in a t sound: point → reason → example. Open the script only after you try.",
+   "seconds": 120,
+   "script": "Slipped Hard: 다섯 daseot (five 五) · 다섯 개 주세요 daseot gae juseyo (five, please 请给我五个).\nCustomer turn: 여기요. 다섯 개 주세요. 따뜻한 걸로 주세요. 얼음 주세요. 일곱 개 주세요. 영수증 주세요.\n(Excuse me. Five, please. The hot one, please. Ice, please. Seven, please. The receipt, please. · 喂。请给我五个。请来热的。请加冰。请给我七个。请给我收据。)\nExplanation: Point: 다섯 ends in a t sound. Reason: ㅅ at the bottom of a block (batchim) is pronounced t. Example: 다섯 = daseot, and 여섯 yeoseot ends the same way."
+  },
+  {
+   "id": "t4",
+   "type": "quiz",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "mc",
+     "q": "Which tone is 事 si6?",
+     "options": [
+      "Mid level (3)",
+      "Low flat (6)",
+      "Falling (4)"
+     ],
+     "answer": 1,
+     "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+    },
+    {
+     "id": "q2",
+     "type": "typed",
+     "q": "Write 'five' in Hangul.",
+     "answer": [
+      "다섯"
+     ],
+     "explain": "다섯 daseot = five 五. It slipped to Hard on Monday, so say it once more."
+    },
+    {
+     "id": "q3",
+     "type": "mc",
+     "q": "다섯 개 주세요 means…",
+     "options": [
+      "five, please",
+      "the receipt, please",
+      "excuse me"
+     ],
+     "answer": 0,
+     "explain": "다섯 개 주세요 daseot gae juseyo = five, please. 请给我五个。개 is the counter."
+    },
+    {
+     "id": "q4",
+     "type": "mc",
+     "q": "The final sound of 다섯 is…",
+     "options": [
+      "p",
+      "m",
+      "t"
+     ],
+     "answer": 2,
+     "explain": "ㅅ at the bottom of a block sounds like t: 다섯 = daseot. 여섯 yeoseot ends the same way. 일곱 ends in p; 얼음 ends in m."
+    },
+    {
+     "id": "q5",
+     "type": "mc",
+     "q": "여기요 means…",
+     "options": [
+      "six",
+      "excuse me (to call staff)",
+      "ice"
+     ],
+     "answer": 1,
+     "explain": "여기요 yeogiyo = excuse me, to call staff. 喂，这边。여섯 six; 얼음 ice."
+    }
+   ]
+  }
+ ]
 }
