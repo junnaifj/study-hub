@@ -1,13 +1,13 @@
 {
  "schema": "studyhub.today.v1",
- "date": "2026-12-22",
- "slot": "evening",
+ "date": "2026-12-23",
+ "slot": "morning",
  "tracks": [
-  "korean"
+  "english"
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Tuesday B, Korean light maintenance（韩语轻维护）. 事 si6 ×3, then one Korean flashcards block, Hard-first: start with 다섯 (ko-0116) and 다섯 개 주세요 (ko-0118), which slipped to Hard on Monday, then 영수증 주세요 / 따뜻한 걸로 주세요 / 얼음 / 일곱 (일곱 final ㅂ → p). Say each aloud before flipping and rate every card Hard / Good. Recap in the same block: 여기요 (ko-0122) and 여섯 (ko-0123), still unconfirmed. Then café lines in a new Tuesday order, one short customer turn (point → reason → example), and a 5-Q quiz. No new cards tonight; the Hard set comes first. Keep it to 20 min. 다섯 개 주세요，猫头鹰在柜台等你 🦉",
+ "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3. Then BBC 6 Minute English ep-261015 “Why do people buy gold?” (~6 min; listen on the BBC Learning English page, which has the audio and transcript; an episode not used before). Notice asset / safe haven / a hankering for / out of thin air / ethereal. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062 (en-0186, 0192 still unconfirmed). Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Wednesday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz (includes one BBC question). ONE English cards task, no repeat at the end. No new cards. Please rate every card, then Copy summary. 周三加油！🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,66 +18,40 @@
   },
   {
    "id": "t1",
-   "type": "cards",
-   "deck": "korean",
-   "tags": [
-    "sat05rk",
-    "sat05k"
-   ],
-   "title": "Korean flashcards (Hard first: 다섯 / 다섯 개 주세요, then the café four, then recap 여기요 / 여섯)"
+   "type": "link",
+   "title": "BBC 6 Minute English: “Why do people buy gold?” (ep-261015; listen ~6 min; notice asset / safe haven / a hankering for / out of thin air / ethereal). Quiz in the episode: how much gold has been extracted from the earth? a) over 50,000 tonnes b) over 100,000 tonnes c) over 200,000 tonnes",
+   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261015",
+   "minutes": 6
   },
   {
    "id": "t2",
-   "type": "reading",
-   "title": "Read aloud: café lines (Hangul first, then check the romanisation and gloss). Same café set, new Tuesday order, starting from 다섯 개 주세요.",
-   "lang": "ko-KR",
-   "lines": [
-    {
-     "text": "여기요. 다섯 개 주세요.",
-     "gloss": "yeogiyo. daseot gae juseyo.",
-     "translation": "Excuse me. Five, please. · 喂。请给我五个。"
-    },
-    {
-     "text": "여섯 개 주세요.",
-     "gloss": "yeoseot gae juseyo.",
-     "translation": "Six, please. · 请给我六个。"
-    },
-    {
-     "text": "따뜻한 걸로 주세요.",
-     "gloss": "ttatteuthan geollo juseyo.",
-     "translation": "The hot one, please. · 请来热的。"
-    },
-    {
-     "text": "얼음 주세요.",
-     "gloss": "eoreum juseyo.",
-     "translation": "Ice, please. · 请加冰。"
-    },
-    {
-     "text": "일곱 개 주세요.",
-     "gloss": "ilgop gae juseyo.",
-     "translation": "Seven, please. · 请给我七个。"
-    },
-    {
-     "text": "영수증 주세요.",
-     "gloss": "yeongsujeung juseyo.",
-     "translation": "The receipt, please. · 请给我收据。"
-    },
-    {
-     "text": "다섯. 여섯. 일곱.",
-     "gloss": "daseot. yeoseot. ilgop.",
-     "translation": "Five. Six. Seven. · 五。六。七。"
-    }
-   ]
+   "type": "cards",
+   "deck": "english",
+   "tags": [
+    "wed16h",
+    "wed09a",
+    "wed09b",
+    "wed09c",
+    "wed16r"
+   ],
+   "title": "English flashcards (Hard first, then recap en-0191). Say each answer aloud from memory before flipping."
   },
   {
    "id": "t3",
    "type": "speaking",
-   "prompt": "Café speaking, about 2 min. Say the two slipped Hard cards once each before you look: 다섯 · 다섯 개 주세요. Then play the customer: call the staff, ask for five, ask for the hot one, ask for ice, ask for seven, ask for the receipt. Then explain in English why 다섯 ends in a t sound: point → reason → example. Open the script only after you try.",
-   "seconds": 120,
-   "script": "Slipped Hard: 다섯 daseot (five 五) · 다섯 개 주세요 daseot gae juseyo (five, please 请给我五个).\nCustomer turn: 여기요. 다섯 개 주세요. 따뜻한 걸로 주세요. 얼음 주세요. 일곱 개 주세요. 영수증 주세요.\n(Excuse me. Five, please. The hot one, please. Ice, please. Seven, please. The receipt, please. · 喂。请给我五个。请来热的。请加冰。请给我七个。请给我收据。)\nExplanation: Point: 다섯 ends in a t sound. Reason: ㅅ at the bottom of a block (batchim) is pronounced t. Example: 다섯 = daseot, and 여섯 yeoseot ends the same way."
+   "prompt": "From memory: run through the cards again. Cue yourself with the situation only. For the lines, say them in 3 beats where you can (point / reason / example). For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. No peeking first, then check the script.",
+   "seconds": 90,
+   "script": "Set 1 (wed16h)\nemerging — coming into view after being hidden, allowing a better understanding or development\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nI took the initiative to flag this to the team and suggest a narrower buffer.\n\nRecap (wed16r)\nJust to confirm I've got this right: [one-line summary of the process]. Is that correct?"
   },
   {
    "id": "t4",
+   "type": "speaking",
+   "prompt": "Workplace output, 30–60 sec: Wednesday standup（周三晨会汇报）, midweek check. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud before opening the script. Use your real Wednesday if you like.",
+   "seconds": 60,
+   "script": "Point: Here's my Wednesday update: yesterday I finished the first half of the client records check, but the follow-up emails are still open, so today I'll send those and update the tracker.\nReason: We're halfway through the week, and I want the follow-ups closed before Friday so the team has a clean list.\nExample: One small ask: if the tracker needs updating today, could someone take the weekly summary off my plate? Just to confirm I've got this right: I send the follow-ups this morning, and you review the tracker before Friday. Is that correct?"
+  },
+  {
+   "id": "t5",
    "type": "quiz",
    "questions": [
     {
@@ -94,48 +68,51 @@
     },
     {
      "id": "q2",
-     "type": "typed",
-     "q": "Write 'five' in Hangul.",
-     "answer": [
-      "다섯"
+     "type": "mc",
+     "q": "BBC “Why do people buy gold?”: how much gold has been extracted from the earth?",
+     "options": [
+      "Over 50,000 tonnes",
+      "Over 100,000 tonnes",
+      "Over 200,000 tonnes"
      ],
-     "explain": "다섯 daseot = five 五. It slipped to Hard on Monday, so say it once more."
+     "answer": 2,
+     "explain": "Over 200,000 tonnes 超过20万吨. Georgie guessed it and was right."
     },
     {
      "id": "q3",
      "type": "mc",
-     "q": "다섯 개 주세요 means…",
+     "q": "In the BBC episode, “a safe haven” means…",
      "options": [
-      "five, please",
-      "the receipt, please",
-      "excuse me"
+      "something or somewhere protected from harm or loss",
+      "a place where boats are built",
+      "a strong desire for something"
      ],
      "answer": 0,
-     "explain": "다섯 개 주세요 daseot gae juseyo = five, please. 请给我五个。개 is the counter."
+     "explain": "safe haven = 避风港、安全的避险资产。a hankering for = 对某物的强烈渴望."
     },
     {
      "id": "q4",
      "type": "mc",
-     "q": "The final sound of 다섯 is…",
+     "q": "Today's Wednesday standup should cover…",
      "options": [
-      "p",
-      "m",
-      "t"
+      "yesterday's leftover, today's focus, and any ask",
+      "only next year's plans",
+      "a full list of last quarter's tasks"
      ],
-     "answer": 2,
-     "explain": "ㅅ at the bottom of a block sounds like t: 다섯 = daseot. 여섯 yeoseot ends the same way. 일곱 ends in p; 얼음 ends in m."
+     "answer": 0,
+     "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
     },
     {
      "id": "q5",
      "type": "mc",
-     "q": "여기요 means…",
+     "q": "“Get something off your plate” means…",
      "options": [
-      "six",
-      "excuse me (to call staff)",
-      "ice"
+      "finish eating before a meeting",
+      "pass a task from your workload to someone else to deal with",
+      "start a new project without being asked"
      ],
      "answer": 1,
-     "explain": "여기요 yeogiyo = excuse me, to call staff. 喂，这边。여섯 six; 얼음 ice."
+     "explain": "把任务从自己的待办里交给别人处理 (en-0185)。"
     }
    ]
   }
