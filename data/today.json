@@ -1,13 +1,13 @@
 {
  "schema": "studyhub.today.v1",
  "date": "2026-12-23",
- "slot": "morning",
+ "slot": "evening",
  "tracks": [
-  "english"
+  "cantonese"
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3. Then BBC 6 Minute English ep-261015 “Why do people buy gold?” (~6 min; listen on the BBC Learning English page, which has the audio and transcript; an episode not used before). Notice asset / safe haven / a hankering for / out of thin air / ethereal. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062 (en-0186, 0192 still unconfirmed). Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Wednesday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz (includes one BBC question). ONE English cards task, no repeat at the end. No new cards. Please rate every card, then Copy summary. 周三加油！🦉",
+ "note": "Wednesday B, Cantonese speaking（粤语口语）, light maintenance（轻量维持）. 事 si6 ×3 first. ONE Cantonese flashcards block: Hard-first sat05y yue-0073 我傳咗俾你啦 / yue-0082 可唔可以遲啲再傾？ / yue-0083 我開緊會, then the recap sat05ry yue-0075–0081 in the same block. Say each line aloud before flipping and rate every card. Weak spots（薄弱点）: 遲啲再覆你 (= I'll reply later, a promise) vs 可唔可以遲啲再傾？ (= can we talk later, a request); Jyutping 我開緊會 = ngo5 hoi1 gan2 wui2 (wui2 rising). Shadow the lines once (audio in chat: wed23_yue_lines.mp3), then a short workplace exchange using the Hard lines: record once, re-record once. End with a 5-Q quiz covering the two old misses. No new lines tonight; the Hard three come first. If the flashcards button is missing, those cards are not due yet: say the lines aloud from the shadowing list instead. Keep it to 20 min. 猫头鹰在听你讲粤语 🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,37 +18,85 @@
   },
   {
    "id": "t1",
-   "type": "link",
-   "title": "BBC 6 Minute English: “Why do people buy gold?” (ep-261015; listen ~6 min; notice asset / safe haven / a hankering for / out of thin air / ethereal). Quiz in the episode: how much gold has been extracted from the earth? a) over 50,000 tonnes b) over 100,000 tonnes c) over 200,000 tonnes",
-   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261015",
-   "minutes": 6
+   "type": "cards",
+   "deck": "cantonese",
+   "tags": [
+    "sat05y",
+    "sat05ry"
+   ],
+   "title": "Cantonese flashcards: Hard first (我傳咗俾你啦 / 可唔可以遲啲再傾？ / 我開緊會), then recap yue-0075–0081. Say each line aloud before flipping."
   },
   {
    "id": "t2",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed16h",
-    "wed09a",
-    "wed09b",
-    "wed09c",
-    "wed16r"
-   ],
-   "title": "English flashcards (Hard first, then recap en-0191). Say each answer aloud from memory before flipping."
+   "type": "speaking",
+   "prompt": "Weak-spot check（薄弱点检查）. Say both aloud before opening the script: 遲啲再覆你。 is a promise (I'll get back to you later); 可唔可以遲啲再傾？ is a request (can we talk later?). Then say the Jyutping of 我開緊會 syllable by syllable: ngo5 hoi1 gan2 wui2. Watch wui2 (tone 2, rising), not wui6.",
+   "seconds": 60,
+   "script": "遲啲再覆你。 ci4 di1 zoi3 fuk1 nei5 · I'll get back to you later. · 稍后再回复你。（promise to reply）\n可唔可以遲啲再傾？ ho2 m4 ho2 ji5 ci4 di1 zoi3 king1 · Can we talk later? · 可不可以晚点再聊？（request to talk later, not a promise to reply）\n\nJyutping: 我開緊會。 ngo5 hoi1 gan2 wui2 · I'm in a meeting. · 我正在开会。\n我 ngo5 · 開 hoi1 · 緊 gan2 · 會 wui2"
   },
   {
    "id": "t3",
-   "type": "speaking",
-   "prompt": "From memory: run through the cards again. Cue yourself with the situation only. For the lines, say them in 3 beats where you can (point / reason / example). For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. No peeking first, then check the script.",
-   "seconds": 90,
-   "script": "Set 1 (wed16h)\nemerging — coming into view after being hidden, allowing a better understanding or development\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\nI derive insights from street-level imagery.\nI'd describe myself as detail-oriented and curious. Then prove it with one example.\nmiffed — slightly annoyed by someone's behaviour towards you\nquantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\nThen I mapped where older residents were active compared with MTR stations.\nfrazzled — tired, nervous or anxious because you have too many things at the same time\ncorrelation — a relationship between two or more things\nI noticed a clear pattern: most activity happened within two to three MTR stations.\nI took the initiative to flag this to the team and suggest a narrower buffer.\n\nRecap (wed16r)\nJust to confirm I've got this right: [one-line summary of the process]. Is that correct?"
+   "type": "reading",
+   "title": "Shadow once（跟读一遍）: workplace lines, Hard three first, then the recap lines (Hub Play may be silent — use the mp3 in chat: wed23_yue_lines.mp3). Characters first, then Jyutping.",
+   "lang": "zh-HK",
+   "lines": [
+    {
+     "text": "我傳咗俾你啦。",
+     "gloss": "ngo5 cyun4 zo2 bei2 nei5 laa1",
+     "translation": "I've sent it over to you. · 已经发给你了。"
+    },
+    {
+     "text": "可唔可以遲啲再傾？",
+     "gloss": "ho2 m4 ho2 ji5 ci4 di1 zoi3 king1",
+     "translation": "Can we talk later? · 可不可以晚点再聊？"
+    },
+    {
+     "text": "我開緊會。",
+     "gloss": "ngo5 hoi1 gan2 wui2",
+     "translation": "I'm in a meeting. · 我正在开会。"
+    },
+    {
+     "text": "你收到未呀？",
+     "gloss": "nei5 sau1 dou2 mei6 aa3",
+     "translation": "Have you received it yet? · 你收到了没有？"
+    },
+    {
+     "text": "遲啲再覆你。",
+     "gloss": "ci4 di1 zoi3 fuk1 nei5",
+     "translation": "I'll get back to you later. · 稍后再回复你。"
+    },
+    {
+     "text": "等我睇清楚先。",
+     "gloss": "dang2 ngo5 tai2 cing1 co2 sin1",
+     "translation": "Let me check it carefully first. · 让我先看清楚。"
+    },
+    {
+     "text": "可唔可以一齊對吓？",
+     "gloss": "ho2 m4 ho2 ji5 jat1 cai4 deoi3 haa5",
+     "translation": "Can we check this together? · 可不可以一起对一下？"
+    },
+    {
+     "text": "我同你確認吓。",
+     "gloss": "ngo5 tung4 nei5 kok3 jing6 haa5",
+     "translation": "I'll confirm with you. · 我跟你确认一下。"
+    },
+    {
+     "text": "我今日搞掂佢。",
+     "gloss": "ngo5 gam1 jat6 gaau2 dim6 keoi5",
+     "translation": "I'll get it done today. · 我今天搞定它。"
+    },
+    {
+     "text": "有咩問題隨時搵我。",
+     "gloss": "jau5 me1 man6 tai4 ceoi4 si4 wan2 ngo5",
+     "translation": "Find me anytime if there is any problem. · 有问题随时找我。"
+    }
+   ]
   },
   {
    "id": "t4",
    "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Wednesday standup（周三晨会汇报）, midweek check. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud before opening the script. Use your real Wednesday if you like.",
-   "seconds": 60,
-   "script": "Point: Here's my Wednesday update: yesterday I finished the first half of the client records check, but the follow-up emails are still open, so today I'll send those and update the tracker.\nReason: We're halfway through the week, and I want the follow-ups closed before Friday so the team has a clean list.\nExample: One small ask: if the tracker needs updating today, could someone take the weekly summary off my plate? Just to confirm I've got this right: I send the follow-ups this morning, and you review the tracker before Friday. Is that correct?"
+   "prompt": "Short workplace exchange using the Hard lines. Say it aloud before opening the script. Point first（先说重点）: you have sent it and ask if they got it; they ask to talk later because they are in a meeting; then you promise to get back later. Record once, then re-record once a little slower, keeping 會 wui2 rising. If you can, finish with one line in your own words saying what you will do next.",
+   "seconds": 120,
+   "script": "You: 我傳咗俾你啦。你收到未呀？\n(ngo5 cyun4 zo2 bei2 nei5 laa1. nei5 sau1 dou2 mei6 aa3.)\nI've sent it over to you. Have you received it yet?\n\nThem: 可唔可以遲啲再傾？我開緊會。\n(ho2 m4 ho2 ji5 ci4 di1 zoi3 king1. ngo5 hoi1 gan2 wui2.)\nCan we talk later? I'm in a meeting.\n\nYou: 好，遲啲再覆你。等我睇清楚先。\n(hou2, ci4 di1 zoi3 fuk1 nei5. dang2 ngo5 tai2 cing1 co2 sin1.)\nOK, I'll get back to you later. Let me check it carefully first.\n\nOptional own line: 我今日搞掂佢。有咩問題隨時搵我。\n(ngo5 gam1 jat6 gaau2 dim6 keoi5. jau5 me1 man6 tai4 ceoi4 si4 wan2 ngo5.)\nI'll get it done today. Find me anytime if there is any problem."
   },
   {
    "id": "t5",
@@ -69,50 +117,48 @@
     {
      "id": "q2",
      "type": "mc",
-     "q": "BBC “Why do people buy gold?”: how much gold has been extracted from the earth?",
+     "q": "我傳咗俾你啦 means…",
      "options": [
-      "Over 50,000 tonnes",
-      "Over 100,000 tonnes",
-      "Over 200,000 tonnes"
+      "Please take a look.",
+      "I've sent it over to you.",
+      "Are you free now?"
      ],
-     "answer": 2,
-     "explain": "Over 200,000 tonnes 超过20万吨. Georgie guessed it and was right."
+     "answer": 1,
+     "explain": "傳咗 cyun4 zo2 = have sent. 已经发给你了。(yue-0073)"
     },
     {
      "id": "q3",
-     "type": "mc",
-     "q": "In the BBC episode, “a safe haven” means…",
-     "options": [
-      "something or somewhere protected from harm or loss",
-      "a place where boats are built",
-      "a strong desire for something"
+     "type": "typed",
+     "q": "Jyutping for 我開緊會。(spaces between syllables)",
+     "answer": [
+      "ngo5 hoi1 gan2 wui2",
+      "ngo5hoi1gan2wui2"
      ],
-     "answer": 0,
-     "explain": "safe haven = 避风港、安全的避险资产。a hankering for = 对某物的强烈渴望."
+     "explain": "我 ngo5 開 hoi1 緊 gan2 會 wui2 (wui2 rising). 開緊 marks that you are in the middle of the meeting. This one slipped last Wednesday. (yue-0083)"
     },
     {
      "id": "q4",
      "type": "mc",
-     "q": "Today's Wednesday standup should cover…",
+     "q": "可唔可以遲啲再傾？ is…",
      "options": [
-      "yesterday's leftover, today's focus, and any ask",
-      "only next year's plans",
-      "a full list of last quarter's tasks"
+      "a promise that you will reply later",
+      "saying you are in a meeting now",
+      "a request to talk later, not a promise to reply"
      ],
-     "answer": 0,
-     "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
+     "answer": 2,
+     "explain": "可唔可以遲啲再傾？ is a request to talk later (yue-0082). This one slipped last Wednesday. 遲啲再覆你 is the promise to reply; 我開緊會 means you are in a meeting now."
     },
     {
      "id": "q5",
      "type": "mc",
-     "q": "“Get something off your plate” means…",
+     "q": "你收到未呀？ means…",
      "options": [
-      "finish eating before a meeting",
-      "pass a task from your workload to someone else to deal with",
-      "start a new project without being asked"
+      "Have you received it yet?",
+      "I'll confirm with you.",
+      "Let me check it carefully first."
      ],
-     "answer": 1,
-     "explain": "把任务从自己的待办里交给别人处理 (en-0185)。"
+     "answer": 0,
+     "explain": "收到 sau1 dou2 = received; 未 mei6 = not yet. 你收到了没有？(yue-0081)"
     }
    ]
   }
