@@ -3,11 +3,12 @@
  "date": "2026-12-24",
  "slot": "morning",
  "tracks": [
+  "cantonese",
   "english"
  ],
- "minutes": 20,
+ "minutes": 40,
  "new_cards_limit": 0,
- "note": "Thursday A, workplace English（职场英语）: 事 si6 ×3. No BBC on Thursdays, so read a short Thursday meeting turn aloud instead. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062. Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Thursday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz. ONE English cards task, no repeat at the end. No new cards. If the flashcards button is missing, those cards are not due yet: do the from-memory run-through from the cue list instead. Please rate every card you see, then Copy summary. 周四加油！🦉",
+ "note": "Combined at your request（合并练习）: last night's Cantonese speaking（昨晚粤语口语）+ this morning's workplace English（今早职场英语）. 事 si6 ×3 once, at the start. Cantonese first: ONE Cantonese flashcards block (Hard first: 我傳咗俾你啦 / 可唔可以遲啲再傾？ / 我開緊會, then recap), weak spots (遲啲再覆你 = promise to reply vs 可唔可以遲啲再傾？ = request to talk later; 我開緊會 = ngo5 hoi1 gan2 wui2), shadow once with the mp3 in chat, short workplace exchange, Cantonese quiz. Then English: Thursday meeting-turn reading, ONE English flashcards block (Hard first, then recap en-0191), from-memory cue list, Thursday standup, English quiz. If a flashcards button is missing, those cards are not due yet: say the lines from the shadowing list / cue list instead. No new cards. Copy summary once at the end. 猫头鹰把两节课合成一节了 🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,8 +19,155 @@
   },
   {
    "id": "t1",
+   "type": "cards",
+   "deck": "cantonese",
+   "tags": [
+    "sat05y",
+    "sat05ry"
+   ],
+   "title": "Last night · Cantonese: Cantonese flashcards: Hard first (我傳咗俾你啦 / 可唔可以遲啲再傾？ / 我開緊會), then recap yue-0075–0081. Say each line aloud before flipping."
+  },
+  {
+   "id": "t2",
+   "type": "speaking",
+   "prompt": "Last night · Cantonese: Weak-spot check（薄弱点检查）. Say both aloud before opening the script: 遲啲再覆你。 is a promise (I'll get back to you later); 可唔可以遲啲再傾？ is a request (can we talk later?). Then say the Jyutping of 我開緊會 syllable by syllable: ngo5 hoi1 gan2 wui2. Watch wui2 (tone 2, rising), not wui6.",
+   "seconds": 60,
+   "script": "遲啲再覆你。 ci4 di1 zoi3 fuk1 nei5 · I'll get back to you later. · 稍后再回复你。（promise to reply）\n可唔可以遲啲再傾？ ho2 m4 ho2 ji5 ci4 di1 zoi3 king1 · Can we talk later? · 可不可以晚点再聊？（request to talk later, not a promise to reply）\n\nJyutping: 我開緊會。 ngo5 hoi1 gan2 wui2 · I'm in a meeting. · 我正在开会。\n我 ngo5 · 開 hoi1 · 緊 gan2 · 會 wui2"
+  },
+  {
+   "id": "t3",
    "type": "reading",
-   "title": "No BBC today (Thu). Read this short Thursday meeting turn once, aloud, with voice playback (notice the shape: yesterday's leftover / today's focus / any ask, and the check-back at the end). Then go on to the cards.",
+   "title": "Last night · Cantonese: Shadow once（跟读一遍）: workplace lines, Hard three first, then the recap lines (Hub Play may be silent — use the mp3 in chat: wed23_yue_lines.mp3). Characters first, then Jyutping.",
+   "lang": "zh-HK",
+   "lines": [
+    {
+     "text": "我傳咗俾你啦。",
+     "gloss": "ngo5 cyun4 zo2 bei2 nei5 laa1",
+     "translation": "I've sent it over to you. · 已经发给你了。"
+    },
+    {
+     "text": "可唔可以遲啲再傾？",
+     "gloss": "ho2 m4 ho2 ji5 ci4 di1 zoi3 king1",
+     "translation": "Can we talk later? · 可不可以晚点再聊？"
+    },
+    {
+     "text": "我開緊會。",
+     "gloss": "ngo5 hoi1 gan2 wui2",
+     "translation": "I'm in a meeting. · 我正在开会。"
+    },
+    {
+     "text": "你收到未呀？",
+     "gloss": "nei5 sau1 dou2 mei6 aa3",
+     "translation": "Have you received it yet? · 你收到了没有？"
+    },
+    {
+     "text": "遲啲再覆你。",
+     "gloss": "ci4 di1 zoi3 fuk1 nei5",
+     "translation": "I'll get back to you later. · 稍后再回复你。"
+    },
+    {
+     "text": "等我睇清楚先。",
+     "gloss": "dang2 ngo5 tai2 cing1 co2 sin1",
+     "translation": "Let me check it carefully first. · 让我先看清楚。"
+    },
+    {
+     "text": "可唔可以一齊對吓？",
+     "gloss": "ho2 m4 ho2 ji5 jat1 cai4 deoi3 haa5",
+     "translation": "Can we check this together? · 可不可以一起对一下？"
+    },
+    {
+     "text": "我同你確認吓。",
+     "gloss": "ngo5 tung4 nei5 kok3 jing6 haa5",
+     "translation": "I'll confirm with you. · 我跟你确认一下。"
+    },
+    {
+     "text": "我今日搞掂佢。",
+     "gloss": "ngo5 gam1 jat6 gaau2 dim6 keoi5",
+     "translation": "I'll get it done today. · 我今天搞定它。"
+    },
+    {
+     "text": "有咩問題隨時搵我。",
+     "gloss": "jau5 me1 man6 tai4 ceoi4 si4 wan2 ngo5",
+     "translation": "Find me anytime if there is any problem. · 有问题随时找我。"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "speaking",
+   "prompt": "Last night · Cantonese: Short workplace exchange using the Hard lines. Say it aloud before opening the script. Point first（先说重点）: you have sent it and ask if they got it; they ask to talk later because they are in a meeting; then you promise to get back later. Record once, then re-record once a little slower, keeping 會 wui2 rising. If you can, finish with one line in your own words saying what you will do next.",
+   "seconds": 120,
+   "script": "You: 我傳咗俾你啦。你收到未呀？\n(ngo5 cyun4 zo2 bei2 nei5 laa1. nei5 sau1 dou2 mei6 aa3.)\nI've sent it over to you. Have you received it yet?\n\nThem: 可唔可以遲啲再傾？我開緊會。\n(ho2 m4 ho2 ji5 ci4 di1 zoi3 king1. ngo5 hoi1 gan2 wui2.)\nCan we talk later? I'm in a meeting.\n\nYou: 好，遲啲再覆你。等我睇清楚先。\n(hou2, ci4 di1 zoi3 fuk1 nei5. dang2 ngo5 tai2 cing1 co2 sin1.)\nOK, I'll get back to you later. Let me check it carefully first.\n\nOptional own line: 我今日搞掂佢。有咩問題隨時搵我。\n(ngo5 gam1 jat6 gaau2 dim6 keoi5. jau5 me1 man6 tai4 ceoi4 si4 wan2 ngo5.)\nI'll get it done today. Find me anytime if there is any problem."
+  },
+  {
+   "id": "t5",
+   "type": "quiz",
+   "questions": [
+    {
+     "id": "yue-q1",
+     "type": "mc",
+     "q": "Which tone is 事 si6?",
+     "options": [
+      "Mid level (3)",
+      "Low flat (6)",
+      "Falling (4)"
+     ],
+     "answer": 1,
+     "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+    },
+    {
+     "id": "yue-q2",
+     "type": "mc",
+     "q": "我傳咗俾你啦 means…",
+     "options": [
+      "Please take a look.",
+      "I've sent it over to you.",
+      "Are you free now?"
+     ],
+     "answer": 1,
+     "explain": "傳咗 cyun4 zo2 = have sent. 已经发给你了。(yue-0073)"
+    },
+    {
+     "id": "yue-q3",
+     "type": "typed",
+     "q": "Jyutping for 我開緊會。(spaces between syllables)",
+     "answer": [
+      "ngo5 hoi1 gan2 wui2",
+      "ngo5hoi1gan2wui2"
+     ],
+     "explain": "我 ngo5 開 hoi1 緊 gan2 會 wui2 (wui2 rising). 開緊 marks that you are in the middle of the meeting. This one slipped last Wednesday. (yue-0083)"
+    },
+    {
+     "id": "yue-q4",
+     "type": "mc",
+     "q": "可唔可以遲啲再傾？ is…",
+     "options": [
+      "a promise that you will reply later",
+      "saying you are in a meeting now",
+      "a request to talk later, not a promise to reply"
+     ],
+     "answer": 2,
+     "explain": "可唔可以遲啲再傾？ is a request to talk later (yue-0082). This one slipped last Wednesday. 遲啲再覆你 is the promise to reply; 我開緊會 means you are in a meeting now."
+    },
+    {
+     "id": "yue-q5",
+     "type": "mc",
+     "q": "你收到未呀？ means…",
+     "options": [
+      "Have you received it yet?",
+      "I'll confirm with you.",
+      "Let me check it carefully first."
+     ],
+     "answer": 0,
+     "explain": "收到 sau1 dou2 = received; 未 mei6 = not yet. 你收到了没有？(yue-0081)"
+    }
+   ],
+   "title": "Last night · Cantonese quiz"
+  },
+  {
+   "id": "t6",
+   "type": "reading",
+   "title": "This morning · English: No BBC today (Thu). Read this short Thursday meeting turn once, aloud, with voice playback (notice the shape: yesterday's leftover / today's focus / any ask, and the check-back at the end). Then go on to the cards.",
    "lang": "en-GB",
    "lines": [
     {
@@ -35,7 +183,7 @@
    ]
   },
   {
-   "id": "t2",
+   "id": "t7",
    "type": "cards",
    "deck": "english",
    "tags": [
@@ -45,28 +193,28 @@
     "wed09c",
     "wed16r"
    ],
-   "title": "English flashcards (Hard first, then recap en-0191). Say each answer aloud from memory before flipping."
+   "title": "This morning · English: English flashcards (Hard first, then recap en-0191). Say each answer aloud from memory before flipping."
   },
   {
-   "id": "t3",
+   "id": "t8",
    "type": "speaking",
-   "prompt": "From memory: run through the set again, one beat at a time. Use only the cue below each number; say the answer aloud before checking the script. For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. If the flashcards button above was missing, this is your recall practice today, so rate yourself honestly: Hard if it did not come out from memory.",
+   "prompt": "This morning · English: From memory: run through the set again, one beat at a time. Use only the cue below each number; say the answer aloud before checking the script. For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. If the flashcards button above was missing, this is your recall practice today, so rate yourself honestly: Hard if it did not come out from memory.",
    "seconds": 120,
    "script": "Cues (say first) → answers\n\nSet 1 (wed16h)\n1. A research word: starting to become visible or better understood. → emerging — coming into view after being hidden, allowing a better understanding or development\n2. Workplace: pass a task from your workload to someone else. → get something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\n3. Say the formal line: you get findings from street-level imagery. → I derive insights from street-level imagery.\n4. How would you describe yourself? → I'd describe myself as detail-oriented and curious. Then prove it with one example.\n5. Workplace: slightly annoyed by how someone treated you. → miffed — slightly annoyed by someone's behaviour towards you\n6. Workplace / research word: measured and given a number. → quantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\n7. STAR Action, step 2: you compared older residents with MTR stations. → Then I mapped where older residents were active compared with MTR stations.\n8. Workplace: tired and anxious because you have too many things at once. → frazzled — tired, nervous or anxious because you have too many things at the same time\n9. A link or relationship between two things. → correlation — a relationship between two or more things\n10. STAR Action: the insight hook. → I noticed a clear pattern: most activity happened within two to three MTR stations.\n11. STAR Action: you raised it without being asked. → I took the initiative to flag this to the team and suggest a narrower buffer.\n\nRecap (wed16r)\n12. Check-back after you hear a process. Cue: confirm → Just to confirm I've got this right: [one-line summary of the process]. Is that correct?"
   },
   {
-   "id": "t4",
+   "id": "t9",
    "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Thursday standup（周四晨会汇报）, end-of-week check. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Thursday if you like.",
+   "prompt": "This morning · English: Workplace output, 30–60 sec: Thursday standup（周四晨会汇报）, end-of-week check. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Thursday if you like.",
    "seconds": 60,
    "script": "Point: Here's my Thursday update: yesterday I sent the follow-up emails, but two replies are still waiting, so today I'll chase those and finish the tracker before the end of the week.\nReason: I want everything closed by Friday, because the team will plan next week from the tracker on Monday.\nExample: One small ask: could someone take the meeting notes off my plate this afternoon, so I can focus on the replies? Just to confirm I've got this right: I close the tracker by Friday noon, and you check it before Monday. Is that correct?"
   },
   {
-   "id": "t5",
+   "id": "t10",
    "type": "quiz",
    "questions": [
     {
-     "id": "q1",
+     "id": "en-q1",
      "type": "mc",
      "q": "Which tone is 事 si6?",
      "options": [
@@ -78,7 +226,7 @@
      "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
     },
     {
-     "id": "q2",
+     "id": "en-q2",
      "type": "mc",
      "q": "Today's Thursday standup should cover…",
      "options": [
@@ -90,7 +238,7 @@
      "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
     },
     {
-     "id": "q3",
+     "id": "en-q3",
      "type": "mc",
      "q": "“Could someone take the meeting notes off my plate?” is…",
      "options": [
@@ -102,7 +250,7 @@
      "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
     },
     {
-     "id": "q4",
+     "id": "en-q4",
      "type": "mc",
      "q": "“Just to confirm I've got this right: … Is that correct?” is used to…",
      "options": [
@@ -114,7 +262,7 @@
      "explain": "复述确认 (en-0191)：先说 Just to confirm I've got this right，再用一句话复述，最后问 Is that correct?"
     },
     {
-     "id": "q5",
+     "id": "en-q5",
      "type": "mc",
      "q": "“Frazzled” means…",
      "options": [
@@ -125,7 +273,8 @@
      "answer": 1,
      "explain": "frazzled = 事情太多，又累又烦躁 (en-0186)。miffed = 有点恼火 (en-0189)."
     }
-   ]
+   ],
+   "title": "This morning · English quiz"
   }
  ]
 }
