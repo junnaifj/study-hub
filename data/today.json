@@ -1,13 +1,13 @@
 {
  "schema": "studyhub.today.v1",
  "date": "2026-12-25",
- "slot": "morning",
+ "slot": "evening",
  "tracks": [
-  "english"
+  "korean"
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Friday A, workplace English（职场英语）: 事 si6 ×3. Then BBC 6 Minute English ep-261224 “What makes a good gift?” (~6 min; listen on the BBC Learning English page, which has the audio and transcript; an episode not used before). Notice recipient / unsolicited / wish list. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062. Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Friday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz (includes one BBC gift question). ONE English cards task, no repeat at the end. No new cards. If the flashcards button is missing, those cards are not due yet: do the from-memory run-through from the cue list instead. Please rate every card you see, then Copy summary. 周五加油，圣诞也别放过这些 Hard 卡！🦉",
+ "note": "Friday B, Korean light maintenance（韩语轻维护）. 事 si6 ×3, then ONE Korean flashcards block, Hard-first: 다섯 (ko-0116) and 다섯 개 주세요 (ko-0118), then 영수증 주세요 / 따뜻한 걸로 주세요 / 얼음 / 일곱 (일곱 final ㅂ → p). Say each aloud before flipping and rate every card Hard / Good. Recap of Tuesday in the same block: 여기요 (ko-0122) and 여섯 (ko-0123), still unconfirmed. If the flashcards button is missing, those cards are not due yet: do the from-memory cue list instead. Then café lines in a new Friday order, Hangul first, one short customer turn (point → reason → example), and a 5-Q quiz. No new cards tonight. Keep it to 20 min, then Copy summary. 일곱 개 주세요，猫头鹰把收据也收好了 🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,37 +18,75 @@
   },
   {
    "id": "t1",
-   "type": "link",
-   "title": "BBC 6 Minute English: “What makes a good gift?” (ep-261224; listen ~6 min; notice recipient / unsolicited / wish list). Quiz in the episode: True or false? People prefer to receive an object, like a pair of socks, as a gift, rather than an experience like concert tickets.",
-   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261224",
-   "minutes": 6
+   "type": "cards",
+   "deck": "korean",
+   "tags": [
+    "sat05rk",
+    "sat05k"
+   ],
+   "title": "Korean flashcards (Hard first: 다섯 / 다섯 개 주세요, then 영수증 주세요 / 따뜻한 걸로 주세요 / 얼음 / 일곱; then Tuesday recap 여기요 / 여섯). Say each aloud before flipping."
   },
   {
    "id": "t2",
-   "type": "cards",
-   "deck": "english",
-   "tags": [
-    "wed16h",
-    "wed09a",
-    "wed09b",
-    "wed09c",
-    "wed16r"
-   ],
-   "title": "English flashcards (Hard first, then recap en-0191). Say each answer aloud from memory before flipping."
+   "type": "speaking",
+   "prompt": "From-memory run-through（凭记忆过一遍）, about 2 min. Use the cue list: look at the Hangul, say the romanisation and meaning aloud, then check the script. Start with 다섯. If the flashcards button above was missing, this is your card review tonight.",
+   "seconds": 120,
+   "script": "Cue list → answers:\n다섯 → daseot · five 五 (final ㅅ → t)\n다섯 개 주세요 → daseot gae juseyo · five, please 请给我五个\n영수증 주세요 → yeongsujeung juseyo · the receipt, please 请给我收据\n따뜻한 걸로 주세요 → ttatteuthan geollo juseyo · the hot one, please 请来热的\n얼음 → eoreum · ice 冰 (final ㅁ → m)\n일곱 → ilgop · seven 七 (final ㅂ → p)\n여기요 → yeogiyo · excuse me, to call staff 喂，这边\n여섯 → yeoseot · six 六 (final ㅅ → t, same as 다섯)"
   },
   {
    "id": "t3",
-   "type": "speaking",
-   "prompt": "From memory: run through the set again, one beat at a time. Use only the cue below each number; say the answer aloud before checking the script. For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. If the flashcards button above was missing, this is your recall practice today, so rate yourself honestly: Hard if it did not come out from memory.",
-   "seconds": 120,
-   "script": "Cues (say first) → answers\n\nSet 1 (wed16h)\n1. A research word: starting to become visible or better understood. → emerging — coming into view after being hidden, allowing a better understanding or development\n2. Workplace: pass a task from your workload to someone else. → get something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\n3. Say the formal line: you get findings from street-level imagery. → I derive insights from street-level imagery.\n4. How would you describe yourself? → I'd describe myself as detail-oriented and curious. Then prove it with one example.\n5. Workplace: slightly annoyed by how someone treated you. → miffed — slightly annoyed by someone's behaviour towards you\n6. Workplace / research word: measured and given a number. → quantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\n7. STAR Action, step 2: you compared older residents with MTR stations. → Then I mapped where older residents were active compared with MTR stations.\n8. Workplace: tired and anxious because you have too many things at once. → frazzled — tired, nervous or anxious because you have too many things at the same time\n9. A link or relationship between two things. → correlation — a relationship between two or more things\n10. STAR Action: the insight hook. → I noticed a clear pattern: most activity happened within two to three MTR stations.\n11. STAR Action: you raised it without being asked. → I took the initiative to flag this to the team and suggest a narrower buffer.\n\nRecap (wed16r)\n12. Check-back after you hear a process. Cue: confirm → Just to confirm I've got this right: [one-line summary of the process]. Is that correct?"
+   "type": "reading",
+   "title": "Read aloud, Hangul first（先读韩文）. Same café lines, new Friday order, starting from 일곱 개 주세요. Check the romanisation and gloss after you try.",
+   "lang": "ko-KR",
+   "lines": [
+    {
+     "text": "일곱 개 주세요.",
+     "gloss": "ilgop gae juseyo.",
+     "translation": "Seven, please. · 请给我七个。"
+    },
+    {
+     "text": "영수증 주세요.",
+     "gloss": "yeongsujeung juseyo.",
+     "translation": "The receipt, please. · 请给我收据。"
+    },
+    {
+     "text": "다섯. 여섯. 일곱.",
+     "gloss": "daseot. yeoseot. ilgop.",
+     "translation": "Five. Six. Seven. · 五。六。七。"
+    },
+    {
+     "text": "따뜻한 걸로 주세요.",
+     "gloss": "ttatteuthan geollo juseyo.",
+     "translation": "The hot one, please. · 请来热的。"
+    },
+    {
+     "text": "여기요.",
+     "gloss": "yeogiyo.",
+     "translation": "Excuse me. · 喂，这边。"
+    },
+    {
+     "text": "여섯 개 주세요.",
+     "gloss": "yeoseot gae juseyo.",
+     "translation": "Six, please. · 请给我六个。"
+    },
+    {
+     "text": "얼음 주세요.",
+     "gloss": "eoreum juseyo.",
+     "translation": "Ice, please. · 请加冰。"
+    },
+    {
+     "text": "다섯 개 주세요.",
+     "gloss": "daseot gae juseyo.",
+     "translation": "Five, please. · 请给我五个。"
+    }
+   ]
   },
   {
    "id": "t4",
    "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Friday standup（周五晨会汇报）, end-of-week wrap. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Friday if you like.",
-   "seconds": 60,
-   "script": "Point: Here's my Friday update: yesterday I chased the two waiting replies, but one is still open, so today I'll close that reply and finish the tracker before the weekend.\nReason: I want the week wrapped up, because the team will plan next week from the tracker on Monday.\nExample: One small ask: could someone take the meeting notes off my plate this afternoon, so I can finish the last reply? Just to confirm I've got this right: I close the tracker by Friday noon, and you check it before Monday. Is that correct?"
+   "prompt": "Café speaking, about 2 min. Say 일곱 once before you look. Then play the customer in a new Friday order: call the staff, ask for seven, ask for the hot one, ask for six, ask for ice, ask for five, ask for the receipt. Then explain in English why 일곱 ends in a p sound: point → reason → example. Open the script only after you try.",
+   "seconds": 120,
+   "script": "Hard start: 일곱 ilgop (seven 七).\nCustomer turn: 여기요. 일곱 개 주세요. 따뜻한 걸로 주세요. 여섯 개 주세요. 얼음 주세요. 다섯 개 주세요. 영수증 주세요.\n(Excuse me. Seven, please. The hot one, please. Six, please. Ice, please. Five, please. The receipt, please. · 喂。请给我七个。请来热的。请给我六个。请加冰。请给我五个。请给我收据。)\nExplanation: Point: 일곱 ends in a p sound. Reason: ㅂ at the bottom of a block (batchim) is pronounced p. Example: 일곱 = ilgop, the same ending as 밥 bap and 컵 keop."
   },
   {
    "id": "t5",
@@ -56,62 +94,55 @@
    "questions": [
     {
      "id": "q1",
-     "type": "mc",
-     "q": "Which tone is 事 si6?",
-     "options": [
-      "Mid level (3)",
-      "Low flat (6)",
-      "Falling (4)"
-     ],
-     "answer": 1,
-     "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
+     "type": "tone",
+     "q": "Tone number for 事 in 有咩事呀？",
+     "answer": 6,
+     "explain": "事 si6, low flat 低平调. Not 試 si3 (mid) and not 時 si4 (falling)."
     },
     {
      "id": "q2",
      "type": "mc",
-     "q": "BBC “What makes a good gift?”: True or false? People prefer to receive an object, like a pair of socks, rather than an experience like concert tickets.",
+     "q": "The final sound of 일곱 is…",
      "options": [
-      "True",
-      "False"
+      "t",
+      "p",
+      "m"
      ],
      "answer": 1,
-     "explain": "False 错误. People prefer to receive experiences as gifts 人们更喜欢收到体验类礼物. Phil was right."
+     "explain": "ㅂ at the bottom of a block sounds like p: 일곱 = ilgop. 七。Same ending as 밥 and 컵. 다섯 ends in t; 얼음 ends in m."
     },
     {
      "id": "q3",
-     "type": "mc",
-     "q": "In the BBC episode, “unsolicited” means…",
-     "options": [
-      "asked for, and written on a wish list",
-      "not asked for",
-      "covered in colourful paper"
+     "type": "typed",
+     "q": "Write 'six' in Hangul.",
+     "answer": [
+      "여섯"
      ],
-     "answer": 1,
-     "explain": "unsolicited = 未经请求的、对方没要的. A wish list 心愿清单 is a list of things you want people to buy for you. A recipient 接收者 is the person who receives the gift."
+     "explain": "여섯 yeoseot = six 六. Tuesday recap, still unconfirmed. Final ㅅ → t, same as 다섯."
     },
     {
      "id": "q4",
      "type": "mc",
-     "q": "Today's Friday standup should cover…",
+     "q": "영수증 주세요 means…",
      "options": [
-      "yesterday's leftover, today's focus, and any ask",
-      "only next year's plans",
-      "a full list of last quarter's tasks"
+      "ice, please",
+      "the receipt, please",
+      "the hot one, please"
      ],
-     "answer": 0,
-     "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
+     "answer": 1,
+     "explain": "영수증 주세요 yeongsujeung juseyo = the receipt, please. 请给我收据。얼음 = ice; 따뜻한 걸로 주세요 = the hot one, please."
     },
     {
      "id": "q5",
      "type": "mc",
-     "q": "“Could someone take the meeting notes off my plate?” is…",
+     "q": "다섯 개 주세요 means…",
      "options": [
-      "an offer to take notes for someone else",
-      "a polite ask for someone to take a task from your workload",
-      "a request to cancel the meeting"
+      "five, please",
+      "six, please",
+      "excuse me"
      ],
-     "answer": 1,
-     "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
+     "answer": 0,
+     "explain": "다섯 개 주세요 daseot gae juseyo = five, please. 请给我五个。It slipped to Hard earlier, so say it once more. 여섯 = six; 여기요 = excuse me."
     }
    ]
   }
