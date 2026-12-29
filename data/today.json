@@ -1,13 +1,13 @@
 {
  "schema": "studyhub.today.v1",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "slot": "morning",
  "tracks": [
   "english"
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Monday A, workplace English（职场英语）: 事 si6 ×3. Then BBC 6 Minute English ep-261008 “Are people drinking less alcohol?” (~6 min; listen on the BBC Learning English page, which has the audio and transcript; an episode not used before). Notice sober / societal pressure / Dry January. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062. Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Monday standup 本周重点 / 上周留下的事 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz (includes one BBC Dry January question). ONE English cards task, no repeat at the end. No new cards. If the flashcards button is missing, those cards are not due yet: do the from-memory run-through from the cue list instead. Please rate every card you see, then Copy summary. 周一开工，猫头鹰先盯着这些 Hard 卡 🦉",
+ "note": "Tuesday A, workplace English（职场英语）: 事 si6 ×3. No BBC on Tuesdays, so read a short Tuesday meeting turn aloud instead. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062. Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Tuesday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz, then quiz review. ONE English cards task, no repeat at the end. No new cards. If the flashcards button is missing, those cards are not due yet: do the from-memory run-through from the cue list instead. Please rate every card you see, then Copy summary. 周二，猫头鹰还盯着这些 Hard 卡 🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,10 +18,21 @@
   },
   {
    "id": "t1",
-   "type": "link",
-   "title": "BBC 6 Minute English: “Are people drinking less alcohol?” (ep-261008; listen ~6 min; notice sober / societal pressure / Dry January). Quiz in the episode: Many people give up alcohol for the whole of January. What is the challenge called? a) No-drink New Year b) Alcohol-free January c) Dry January",
-   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261008",
-   "minutes": 6
+   "type": "reading",
+   "title": "No BBC today (Tue). Read this short Tuesday meeting turn once, aloud, with voice playback (notice the shape: yesterday's leftover / today's focus / any ask, and the check-back at the end). Then go on to the cards.",
+   "lang": "en-GB",
+   "lines": [
+    {
+     "text": "Morning, everyone. Here's my Tuesday update.",
+     "gloss": "大家早上好。这是我的周二进展。",
+     "translation": "A short meeting turn early in the working week."
+    },
+    {
+     "text": "Yesterday I drafted the weekly summary, but the figures section is still unfinished. Today I'll check those figures and send the summary before lunch. Could someone take the inbox replies off my plate this morning, so I can focus on the figures? Just to confirm I've got this right: I send the summary by noon, and you look at it before the afternoon catch-up. Is that correct?",
+     "gloss": "昨天我起草了每周总结，但数字部分还没写完。今天我会核对那些数字，并在午饭前发出总结。今天上午能不能有人帮我处理收件箱里的回复，让我专心核对数字？我想确认一下我理解得对不对：我中午前发出总结，你在下午碰头前看一遍。对吗？",
+     "translation": "Yesterday's leftover → today's focus → a polite ask (en-0185) → a check-back (en-0191)."
+    }
+   ]
   },
   {
    "id": "t2",
@@ -46,9 +57,9 @@
   {
    "id": "t4",
    "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Monday standup（周一晨会汇报）. Cover this week's focus 本周重点 / anything left from last week 上周留下的事 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Monday if you like.",
+   "prompt": "Workplace output, 30–60 sec: Tuesday standup（周二晨会汇报）. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Tuesday if you like.",
    "seconds": 60,
-   "script": "Point: Here's my Monday update: this week I'll finish the tracker and close the two open replies.\nReason: I want the week to start clean, because the team plans the next few days from the tracker.\nExample: One thing left from last week is a reply that is still open. One small ask: could someone take the meeting notes off my plate this morning, so I can close that reply? Just to confirm I've got this right: I send the replies by noon, and you check the tracker. Is that correct?"
+   "script": "Point: Here's my Tuesday update: yesterday I drafted the weekly summary, but the figures section is still unfinished, so today I'll check those figures and send the summary before lunch.\nReason: The figures need to be right, because the team uses the summary to plan the rest of the week.\nExample: One small ask: could someone take the inbox replies off my plate this morning, so I can focus on the figures? Just to confirm I've got this right: I send the summary by noon, and you look at it before the afternoon catch-up. Is that correct?"
   },
   {
    "id": "t5",
@@ -69,50 +80,50 @@
     {
      "id": "q2",
      "type": "mc",
-     "q": "BBC “Are people drinking less alcohol?”: Many people give up alcohol for the whole of January. What is the challenge called?",
+     "q": "Today's Tuesday standup should cover…",
      "options": [
-      "No-drink New Year",
-      "Alcohol-free January",
-      "Dry January"
+      "yesterday's leftover, today's focus, and any ask",
+      "only next month's plans",
+      "a new interview STAR story"
      ],
-     "answer": 2,
-     "explain": "Dry January 一月戒酒挑战. The episode answer is Dry January."
+     "answer": 0,
+     "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
     },
     {
      "id": "q3",
      "type": "mc",
-     "q": "In the BBC episode, “sober” means…",
+     "q": "“Could someone take the inbox replies off my plate?” is…",
      "options": [
-      "not drinking alcohol",
-      "feeling pressure because other people expect you to join in",
-      "the usual or common thing to do"
+      "an offer to answer the inbox for someone else",
+      "a polite ask for someone to take a task from your workload",
+      "a request to delete the replies"
      ],
-     "answer": 0,
-     "explain": "sober = 不喝酒的、清醒的. Societal pressure 社会压力 is feeling you should do something because lots of other people expect you to. The norm 常态 is the usual thing to do."
+     "answer": 1,
+     "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
     },
     {
      "id": "q4",
      "type": "mc",
-     "q": "Today's Monday standup should cover…",
+     "q": "“Just to confirm I've got this right: … Is that correct?” is used to…",
      "options": [
-      "this week's focus, anything left from last week, and any ask",
-      "only a full list of last year's tasks",
-      "a new interview STAR story"
+      "end a meeting early",
+      "disagree with a colleague's idea",
+      "check back that you understood a process correctly"
      ],
-     "answer": 0,
-     "explain": "本周重点 / 上周留下的事 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
+     "answer": 2,
+     "explain": "复述确认 (en-0191)：先说 Just to confirm I've got this right，再用一句话复述，最后问 Is that correct?"
     },
     {
      "id": "q5",
      "type": "mc",
-     "q": "“Could someone take the meeting notes off my plate?” is…",
+     "q": "“Emerging” means…",
      "options": [
-      "an offer to take notes for someone else",
-      "a polite ask for someone to take a task from your workload",
-      "a request to cancel the meeting"
+      "starting to become visible or better understood",
+      "finished and no longer changing",
+      "measured and given a number"
      ],
-     "answer": 1,
-     "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
+     "answer": 0,
+     "explain": "emerging = 正在显现的、新出现的 (en-0194)。quantified = 被量化 (en-0193)."
     }
    ]
   }
