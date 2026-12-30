@@ -1,14 +1,13 @@
 {
  "schema": "studyhub.today.v1",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "slot": "morning",
  "tracks": [
-  "english",
-  "japanese"
+  "english"
  ],
- "minutes": 60,
+ "minutes": 20,
  "new_cards_limit": 0,
- "note": "Combined at your request（按你的要求合并）: yesterday's Monday morning workplace English（周一早职场英语）and Monday evening Japanese（周一晚日语）, plus today's Tuesday morning workplace English（周二早职场英语）. If you already finished Monday morning English, you can skip that part. 事 si6 ×3 once, at the very start. Order: Monday morning English (BBC 6 Minute English, ONE English flashcards block for both English sessions, cue list, Monday standup, quiz), then Monday evening Japanese (ONE Japanese flashcards block, cue list, ず vs ぞ, reading, write + read, quiz), then Tuesday morning English (Tuesday meeting turn, from-memory cue list instead of a second English cards button, Tuesday standup, quiz). No new cards. If a flashcards button is missing, those cards are not due yet: use the from-memory cue list instead. Copy summary once at the end. 三节合成一节，猫头鹰按顺序盯着 🦉",
+ "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3. Then BBC 6 Minute English ep-261001 “Why does heartbreak hurt so much?” (~6 min; listen on the BBC Learning English page, which has the audio and transcript; an episode not used before). Notice heartbreak / addicted to / social bonds / longevity. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062. Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Wednesday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz (includes one BBC attachment-theory question), then quiz review. ONE English cards task, no repeat at the end. No new cards. If the flashcards button is missing, those cards are not due yet: do the from-memory run-through from the cue list instead. Please rate every card you see, then Copy summary. 周三，猫头鹰还盯着这些 Hard 卡 🦉",
  "tasks": [
   {
    "id": "t0",
@@ -20,8 +19,8 @@
   {
    "id": "t1",
    "type": "link",
-   "title": "Monday morning · English: BBC 6 Minute English: “Are people drinking less alcohol?” (ep-261008; listen ~6 min; notice sober / societal pressure / Dry January). Quiz in the episode: Many people give up alcohol for the whole of January. What is the challenge called? a) No-drink New Year b) Alcohol-free January c) Dry January",
-   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261008",
+   "title": "BBC 6 Minute English: “Why does heartbreak hurt so much?” (ep-261001; listen ~6 min; the page has the audio and transcript, so you can read along. Notice heartbreak / addicted to / social bonds / longevity). Quiz in the episode: Which theory, developed by psychologists in the 1950s, describes a link between children's early bonds with their parents and their romantic relationships as adults? a) contraction theory b) attachment theory c) superstition theory",
+   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261001",
    "minutes": 6
   },
   {
@@ -35,28 +34,28 @@
     "wed09c",
     "wed16r"
    ],
-   "title": "Monday morning · English: English flashcards (Hard first, then recap en-0191). Say each answer aloud from memory before flipping."
+   "title": "English flashcards (Hard first, then recap en-0191). Say each answer aloud from memory before flipping."
   },
   {
    "id": "t3",
    "type": "speaking",
-   "prompt": "Monday morning · English: From memory: run through the set again, one beat at a time. Use only the cue below each number; say the answer aloud before checking the script. For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. If the flashcards button above was missing, this is your recall practice today, so rate yourself honestly: Hard if it did not come out from memory.",
+   "prompt": "From memory: run through the set again, one beat at a time. Use only the cue below each number; say the answer aloud before checking the script. For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. If the flashcards button above was missing, this is your recall practice today, so rate yourself honestly: Hard if it did not come out from memory.",
    "seconds": 120,
    "script": "Cues (say first) → answers\n\nSet 1 (wed16h)\n1. A research word: starting to become visible or better understood. → emerging — coming into view after being hidden, allowing a better understanding or development\n2. Workplace: pass a task from your workload to someone else. → get something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\n3. Say the formal line: you get findings from street-level imagery. → I derive insights from street-level imagery.\n4. How would you describe yourself? → I'd describe myself as detail-oriented and curious. Then prove it with one example.\n5. Workplace: slightly annoyed by how someone treated you. → miffed — slightly annoyed by someone's behaviour towards you\n6. Workplace / research word: measured and given a number. → quantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\n7. STAR Action, step 2: you compared older residents with MTR stations. → Then I mapped where older residents were active compared with MTR stations.\n8. Workplace: tired and anxious because you have too many things at once. → frazzled — tired, nervous or anxious because you have too many things at the same time\n9. A link or relationship between two things. → correlation — a relationship between two or more things\n10. STAR Action: the insight hook. → I noticed a clear pattern: most activity happened within two to three MTR stations.\n11. STAR Action: you raised it without being asked. → I took the initiative to flag this to the team and suggest a narrower buffer.\n\nRecap (wed16r)\n12. Check-back after you hear a process. Cue: confirm → Just to confirm I've got this right: [one-line summary of the process]. Is that correct?"
   },
   {
    "id": "t4",
    "type": "speaking",
-   "prompt": "Monday morning · English: Workplace output, 30–60 sec: Monday standup（周一晨会汇报）. Cover this week's focus 本周重点 / anything left from last week 上周留下的事 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Monday if you like.",
+   "prompt": "Workplace output, 30–60 sec: Wednesday standup（周三晨会汇报）, midweek check. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Wednesday if you like.",
    "seconds": 60,
-   "script": "Point: Here's my Monday update: this week I'll finish the tracker and close the two open replies.\nReason: I want the week to start clean, because the team plans the next few days from the tracker.\nExample: One thing left from last week is a reply that is still open. One small ask: could someone take the meeting notes off my plate this morning, so I can close that reply? Just to confirm I've got this right: I send the replies by noon, and you check the tracker. Is that correct?"
+   "script": "Point: Here's my Wednesday update: yesterday I checked the client list, but two follow-up notes are still open, so today I'll finish those notes and update the tracker.\nReason: We're halfway through the week, and I want the open notes closed before Friday so the team has a clean list.\nExample: One small ask: could someone take the weekly summary off my plate this afternoon, so I can close those notes? Just to confirm I've got this right: I finish the notes this morning, and you review the tracker before Friday. Is that correct?"
   },
   {
    "id": "t5",
    "type": "quiz",
    "questions": [
     {
-     "id": "mon-en-q1",
+     "id": "q1",
      "type": "mc",
      "q": "Which tone is 事 si6?",
      "options": [
@@ -68,279 +67,61 @@
      "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
     },
     {
-     "id": "mon-en-q2",
+     "id": "q2",
      "type": "mc",
-     "q": "BBC “Are people drinking less alcohol?”: Many people give up alcohol for the whole of January. What is the challenge called?",
+     "q": "BBC “Why does heartbreak hurt so much?”: Which 1950s theory links children's early bonds with their parents to their romantic relationships as adults?",
      "options": [
-      "No-drink New Year",
-      "Alcohol-free January",
-      "Dry January"
+      "Contraction theory",
+      "Attachment theory",
+      "Superstition theory"
      ],
-     "answer": 2,
-     "explain": "Dry January 一月戒酒挑战. The episode answer is Dry January."
+     "answer": 1,
+     "explain": "Attachment theory 依恋理论. Georgie guessed it and was right. Heartbreak 心碎; social bonds 亲密的社会关系; longevity 寿命."
     },
     {
-     "id": "mon-en-q3",
+     "id": "q3",
      "type": "mc",
-     "q": "In the BBC episode, “sober” means…",
+     "q": "In the BBC episode, “longevity” means…",
      "options": [
-      "not drinking alcohol",
-      "feeling pressure because other people expect you to join in",
-      "the usual or common thing to do"
+      "how long you will live",
+      "a previous romantic partner",
+      "a close relationship with family or friends"
      ],
      "answer": 0,
-     "explain": "sober = 不喝酒的、清醒的. Societal pressure 社会压力 is feeling you should do something because lots of other people expect you to. The norm 常态 is the usual thing to do."
+     "explain": "longevity = 寿命、长寿. An ex 前任 is a previous romantic partner. Social bonds 社会纽带 are close relationships."
     },
     {
-     "id": "mon-en-q4",
+     "id": "q4",
      "type": "mc",
-     "q": "Today's Monday standup should cover…",
-     "options": [
-      "this week's focus, anything left from last week, and any ask",
-      "only a full list of last year's tasks",
-      "a new interview STAR story"
-     ],
-     "answer": 0,
-     "explain": "本周重点 / 上周留下的事 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
-    },
-    {
-     "id": "mon-en-q5",
-     "type": "mc",
-     "q": "“Could someone take the meeting notes off my plate?” is…",
-     "options": [
-      "an offer to take notes for someone else",
-      "a polite ask for someone to take a task from your workload",
-      "a request to cancel the meeting"
-     ],
-     "answer": 1,
-     "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
-    }
-   ],
-   "title": "Monday morning · English quiz"
-  },
-  {
-   "id": "t6",
-   "type": "cards",
-   "deck": "japanese",
-   "tags": [
-    "mon14jb",
-    "mon14j",
-    "recapmon14j"
-   ],
-   "title": "Monday evening · Japanese: Japanese flashcards (Hard first: ざ / ず, then ぎ / げ / ぞ / かぜ; then recap やま よる かぎ ひがし じ ぜ じかん あじ). Say each aloud before flipping."
-  },
-  {
-   "id": "t7",
-   "type": "speaking",
-   "prompt": "Monday evening · Japanese: From-memory run-through（凭记忆过一遍）, about 2 min. Use the cue list: look at the kana, say its romanisation and meaning aloud, then check the script. Start with ざ, then ず. If the flashcards button above was missing, this is your card review tonight.",
-   "seconds": 120,
-   "script": "Cue list → answers:\nざ → za (さ + two dots)\nず → zu (す + two dots), not zo\nぎ → gi\nげ → ge\nぞ → zo (そ + two dots)\nかぜ → kaze · wind 风\nやま → yama · mountain 山\nよる → yoru · night 夜\nかぎ → kagi · key 钥匙\nひがし → higashi · east 东\nじ → ji\nぜ → ze\nじかん → jikan · time 时间\nあじ → aji · taste 味道"
-  },
-  {
-   "id": "t8",
-   "type": "speaking",
-   "prompt": "Monday evening · Japanese: Short ず vs ぞ read-aloud（ず 和 ぞ）, about 1 min. From memory first: say ず = zu, then ぞ = zo. Then read the pair three times, ず first tonight: ず ぞ · ず ぞ · ず ぞ. Then say ざ = za once. Finish by explaining in English why ず is not zo: point → reason → example. Open the script only after you try.",
-   "seconds": 60,
-   "script": "ず zu (す + two dots) · ぞ zo (そ + two dots)\nず ぞ · ず ぞ · ず ぞ (zu zo)\nざ za (さ + two dots)\nExplanation: Point: ず is zu, not zo. Reason: ず is す plus two dots, and ぞ is そ plus two dots. Example: ず = zu, ぞ = zo, and かぜ = kaze uses ぜ = ze."
-  },
-  {
-   "id": "t9",
-   "type": "reading",
-   "title": "Monday evening · Japanese: Read without romaji first（先不看罗马音）. Same Hard and recap words, in a new Monday order, starting from よる の かぜ.",
-   "lang": "ja-JP",
-   "lines": [
-    {
-     "text": "よる の かぜ",
-     "gloss": "yoru no kaze",
-     "translation": "the night wind · 夜里的风"
-    },
-    {
-     "text": "ひがし の やま",
-     "gloss": "higashi no yama",
-     "translation": "the eastern mountain · 东边的山"
-    },
-    {
-     "text": "かぎ と じかん",
-     "gloss": "kagi to jikan",
-     "translation": "key and time · 钥匙和时间"
-    },
-    {
-     "text": "あじ と かぜ",
-     "gloss": "aji to kaze",
-     "translation": "taste and wind · 味道和风"
-    },
-    {
-     "text": "ず ざ ぞ",
-     "gloss": "zu za zo",
-     "translation": "zu, za, zo · keep ず apart from ぞ 把 ず 和 ぞ 分开"
-    },
-    {
-     "text": "ぎ げ じ ぜ",
-     "gloss": "gi ge ji ze",
-     "translation": "gi, ge, ji, ze · Hard plus recap 难点加复习"
-    }
-   ]
-  },
-  {
-   "id": "t10",
-   "type": "speaking",
-   "prompt": "Monday evening · Japanese: Write + read（写一写，读一读）, about 3 min. Write ざ once, saying za aloud as you write (さ + two dots). Then write and say ず (zu, not zo), ぎ, げ, ぞ, かぜ. Then read the Monday lines twice, slow then normal speed. If you say one line as a sentence, give the point first (what it means), then the kana. Open the script only after you try.",
-   "seconds": 180,
-   "script": "ざ za · ず zu · ぎ gi · げ ge · ぞ zo · かぜ kaze\nよる の かぜ (yoru no kaze) — the night wind 夜里的风\nひがし の やま (higashi no yama) — the eastern mountain 东边的山\nかぎ と じかん (kagi to jikan) — key and time 钥匙和时间\nあじ と かぜ (aji to kaze) — taste and wind 味道和风\nず ざ ぞ (zu za zo)\nぎ げ じ ぜ (gi ge ji ze)"
-  },
-  {
-   "id": "t11",
-   "type": "quiz",
-   "questions": [
-    {
-     "id": "mon-ja-q1",
-     "type": "tone",
-     "q": "Tone number for 事 in 有咩事呀？",
-     "answer": 6,
-     "explain": "事 si6, low flat 低平调. Not 試 si3 (mid) and not 時 si4 (falling)."
-    },
-    {
-     "id": "mon-ja-q2",
-     "type": "typed",
-     "q": "Romanise ず.",
-     "answer": [
-      "zu"
-     ],
-     "explain": "ず = zu (す + two dots), not zo. ぞ = zo. Thursday you rated ず Hard, so it comes back tonight."
-    },
-    {
-     "id": "mon-ja-q3",
-     "type": "typed",
-     "q": "Romanise ざ.",
-     "answer": [
-      "za"
-     ],
-     "explain": "ざ = za (さ + two dots). Thursday the quiz ざ was correct, but you still rated ざ Hard, so it stays in the Hard set."
-    },
-    {
-     "id": "mon-ja-q4",
-     "type": "mc",
-     "q": "げ is read as…",
-     "options": [
-      "gi",
-      "ge",
-      "ke"
-     ],
-     "answer": 1,
-     "explain": "げ = ge (け + two dots). ぎ = gi (き + two dots)."
-    },
-    {
-     "id": "mon-ja-q5",
-     "type": "typed",
-     "q": "Write 'the night wind' in hiragana: よる の ___.",
-     "answer": [
-      "かぜ",
-      "よる の かぜ",
-      "よるのかぜ"
-     ],
-     "explain": "よる の かぜ yoru no kaze = the night wind 夜里的风. かぜ kaze = wind 风."
-    }
-   ],
-   "title": "Monday evening · Japanese quiz"
-  },
-  {
-   "id": "t12",
-   "type": "reading",
-   "title": "Tuesday morning · English: No BBC today (Tue). Read this short Tuesday meeting turn once, aloud, with voice playback (notice the shape: yesterday's leftover / today's focus / any ask, and the check-back at the end). Then do the from-memory cue list. The English flashcards are in the Monday morning section, so there is no second English cards button here.",
-   "lang": "en-GB",
-   "lines": [
-    {
-     "text": "Morning, everyone. Here's my Tuesday update.",
-     "gloss": "大家早上好。这是我的周二进展。",
-     "translation": "A short meeting turn early in the working week."
-    },
-    {
-     "text": "Yesterday I drafted the weekly summary, but the figures section is still unfinished. Today I'll check those figures and send the summary before lunch. Could someone take the inbox replies off my plate this morning, so I can focus on the figures? Just to confirm I've got this right: I send the summary by noon, and you look at it before the afternoon catch-up. Is that correct?",
-     "gloss": "昨天我起草了每周总结，但数字部分还没写完。今天我会核对那些数字，并在午饭前发出总结。今天上午能不能有人帮我处理收件箱里的回复，让我专心核对数字？我想确认一下我理解得对不对：我中午前发出总结，你在下午碰头前看一遍。对吗？",
-     "translation": "Yesterday's leftover → today's focus → a polite ask (en-0185) → a check-back (en-0191)."
-    }
-   ]
-  },
-  {
-   "id": "t13",
-   "type": "speaking",
-   "prompt": "Tuesday morning · English: From memory: run through the set again, one beat at a time. Use only the cue below each number; say the answer aloud before checking the script. For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. The English flashcards are earlier, in the Monday morning section. If that flashcards button was missing, or you already rated those cards there, this cue list is your recall practice, so rate yourself honestly: Hard if it did not come out from memory.",
-   "seconds": 120,
-   "script": "Cues (say first) → answers\n\nSet 1 (wed16h)\n1. A research word: starting to become visible or better understood. → emerging — coming into view after being hidden, allowing a better understanding or development\n2. Workplace: pass a task from your workload to someone else. → get something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\n3. Say the formal line: you get findings from street-level imagery. → I derive insights from street-level imagery.\n4. How would you describe yourself? → I'd describe myself as detail-oriented and curious. Then prove it with one example.\n5. Workplace: slightly annoyed by how someone treated you. → miffed — slightly annoyed by someone's behaviour towards you\n6. Workplace / research word: measured and given a number. → quantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\n7. STAR Action, step 2: you compared older residents with MTR stations. → Then I mapped where older residents were active compared with MTR stations.\n8. Workplace: tired and anxious because you have too many things at once. → frazzled — tired, nervous or anxious because you have too many things at the same time\n9. A link or relationship between two things. → correlation — a relationship between two or more things\n10. STAR Action: the insight hook. → I noticed a clear pattern: most activity happened within two to three MTR stations.\n11. STAR Action: you raised it without being asked. → I took the initiative to flag this to the team and suggest a narrower buffer.\n\nRecap (wed16r)\n12. Check-back after you hear a process. Cue: confirm → Just to confirm I've got this right: [one-line summary of the process]. Is that correct?"
-  },
-  {
-   "id": "t14",
-   "type": "speaking",
-   "prompt": "Tuesday morning · English: Workplace output, 30–60 sec: Tuesday standup（周二晨会汇报）. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Tuesday if you like.",
-   "seconds": 60,
-   "script": "Point: Here's my Tuesday update: yesterday I drafted the weekly summary, but the figures section is still unfinished, so today I'll check those figures and send the summary before lunch.\nReason: The figures need to be right, because the team uses the summary to plan the rest of the week.\nExample: One small ask: could someone take the inbox replies off my plate this morning, so I can focus on the figures? Just to confirm I've got this right: I send the summary by noon, and you look at it before the afternoon catch-up. Is that correct?"
-  },
-  {
-   "id": "t15",
-   "type": "quiz",
-   "questions": [
-    {
-     "id": "tue-en-q1",
-     "type": "mc",
-     "q": "Which tone is 事 si6?",
-     "options": [
-      "Mid level (3)",
-      "Low flat (6)",
-      "Falling (4)"
-     ],
-     "answer": 1,
-     "explain": "事 si6 is low and flat. 低平调。試 si3 is mid; 時 si4 falls."
-    },
-    {
-     "id": "tue-en-q2",
-     "type": "mc",
-     "q": "Today's Tuesday standup should cover…",
+     "q": "Today's Wednesday standup should cover…",
      "options": [
       "yesterday's leftover, today's focus, and any ask",
-      "only next month's plans",
+      "only next year's plans",
       "a new interview STAR story"
      ],
      "answer": 0,
      "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
     },
     {
-     "id": "tue-en-q3",
+     "id": "q5",
      "type": "mc",
-     "q": "“Could someone take the inbox replies off my plate?” is…",
+     "q": "“Could someone take the weekly summary off my plate?” is…",
      "options": [
-      "an offer to answer the inbox for someone else",
+      "an offer to write the summary for someone else",
       "a polite ask for someone to take a task from your workload",
-      "a request to delete the replies"
+      "a request to delete the summary"
      ],
      "answer": 1,
      "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
-    },
-    {
-     "id": "tue-en-q4",
-     "type": "mc",
-     "q": "“Just to confirm I've got this right: … Is that correct?” is used to…",
-     "options": [
-      "end a meeting early",
-      "disagree with a colleague's idea",
-      "check back that you understood a process correctly"
-     ],
-     "answer": 2,
-     "explain": "复述确认 (en-0191)：先说 Just to confirm I've got this right，再用一句话复述，最后问 Is that correct?"
-    },
-    {
-     "id": "tue-en-q5",
-     "type": "mc",
-     "q": "“Emerging” means…",
-     "options": [
-      "starting to become visible or better understood",
-      "finished and no longer changing",
-      "measured and given a number"
-     ],
-     "answer": 0,
-     "explain": "emerging = 正在显现的、新出现的 (en-0194)。quantified = 被量化 (en-0193)."
     }
-   ],
-   "title": "Tuesday morning · English quiz"
+   ]
+  },
+  {
+   "id": "t6",
+   "type": "speaking",
+   "prompt": "Quiz review（测验回顾）, about 1 min. Check any quiz miss, then say the Hard pair once more from memory: emerging, then get something off your plate. Then the recap check-back, cue: confirm. No second flashcards button: these are the same cards.",
+   "seconds": 60,
+   "script": "Hard again:\nemerging — coming into view after being hidden, allowing a better understanding or development 正在显现的\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with 把任务交给别人处理\nRecap: Just to confirm I've got this right: [one-line summary of the process]. Is that correct?\nBBC if missed: attachment theory 依恋理论; longevity = how long you will live 寿命"
   }
  ]
 }
