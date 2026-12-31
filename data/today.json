@@ -1,13 +1,13 @@
 {
  "schema": "studyhub.today.v1",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "slot": "morning",
  "tracks": [
   "english"
  ],
  "minutes": 20,
  "new_cards_limit": 0,
- "note": "Wednesday A, workplace English（职场英语）: 事 si6 ×3. Then BBC 6 Minute English ep-261001 “Why does heartbreak hurt so much?” (~6 min; listen on the BBC Learning English page, which has the audio and transcript; an episode not used before). Notice heartbreak / addicted to / social bonds / longevity. Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062. Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Wednesday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz (includes one BBC attachment-theory question), then quiz review. ONE English cards task, no repeat at the end. No new cards. If the flashcards button is missing, those cards are not due yet: do the from-memory run-through from the cue list instead. Please rate every card you see, then Copy summary. 周三，猫头鹰还盯着这些 Hard 卡 🦉",
+ "note": "Thursday A, workplace English（职场英语）: 事 si6 ×3. No BBC on Thursdays, so read a short Thursday meeting turn aloud instead (voice playback). Hard-first recall: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062. Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Thursday standup 昨天没做完的 / 今天的重点 / 有什么请求, point → reason → example; use en-0185 or en-0191 once. 5-Q quiz, then quiz review. ONE English cards task, no repeat at the end. No new cards. If the flashcards button is missing, those cards are not due yet: do the from-memory run-through from the cue list instead. Please rate every card you see, then Copy summary. 周四，猫头鹰还盯着这些 Hard 卡 🦉",
  "tasks": [
   {
    "id": "t0",
@@ -18,10 +18,21 @@
   },
   {
    "id": "t1",
-   "type": "link",
-   "title": "BBC 6 Minute English: “Why does heartbreak hurt so much?” (ep-261001; listen ~6 min; the page has the audio and transcript, so you can read along. Notice heartbreak / addicted to / social bonds / longevity). Quiz in the episode: Which theory, developed by psychologists in the 1950s, describes a link between children's early bonds with their parents and their romantic relationships as adults? a) contraction theory b) attachment theory c) superstition theory",
-   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261001",
-   "minutes": 6
+   "type": "reading",
+   "title": "No BBC today (Thu). Read this short Thursday meeting turn once, aloud, with voice playback (notice the shape: yesterday's leftover / today's focus / any ask, and the check-back at the end). Then go on to the cards.",
+   "lang": "en-GB",
+   "lines": [
+    {
+     "text": "Morning, everyone. Here's my Thursday update.",
+     "gloss": "大家早上好。这是我的周四进展。",
+     "translation": "A short meeting turn near the end of the working week."
+    },
+    {
+     "text": "Yesterday I finished the client checklist, but one handover note is still open, so today I'll close that note and tidy the shared folder before Friday. Could someone take the calendar invites off my plate this afternoon, so I can finish the handover note? Just to confirm I've got this right: I send the handover note by 16:00, and you check the shared folder before Friday morning. Is that correct?",
+     "gloss": "昨天我完成了客户清单，但还有一份交接说明没写完，所以今天我会把它写完，并在周五前整理共享文件夹。今天下午能不能有人帮我处理日历邀请，让我专心写完交接说明？我想确认一下我理解得对不对：我 16:00 前发出交接说明，你在周五早上前检查共享文件夹。对吗？",
+     "translation": "Yesterday's leftover → today's focus → a polite ask (en-0185) → a check-back (en-0191)."
+    }
+   ]
   },
   {
    "id": "t2",
@@ -46,9 +57,9 @@
   {
    "id": "t4",
    "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Wednesday standup（周三晨会汇报）, midweek check. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Wednesday if you like.",
+   "prompt": "Workplace output, 30–60 sec: Thursday standup（周四晨会汇报）, end-of-week check. Cover yesterday's leftover 昨天没做完的 / today's focus 今天的重点 / any ask 有什么请求. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening the script. Use your real Thursday if you like.",
    "seconds": 60,
-   "script": "Point: Here's my Wednesday update: yesterday I checked the client list, but two follow-up notes are still open, so today I'll finish those notes and update the tracker.\nReason: We're halfway through the week, and I want the open notes closed before Friday so the team has a clean list.\nExample: One small ask: could someone take the weekly summary off my plate this afternoon, so I can close those notes? Just to confirm I've got this right: I finish the notes this morning, and you review the tracker before Friday. Is that correct?"
+   "script": "Point: Here's my Thursday update: yesterday I finished the client checklist, but one handover note is still open, so today I'll close that note and tidy the shared folder before Friday.\nReason: I want the handover ready before the weekend, because the team will pick up from the shared folder on Friday.\nExample: One small ask: could someone take the calendar invites off my plate this afternoon, so I can finish the handover note? Just to confirm I've got this right: I send the handover note by 16:00, and you check the shared folder before Friday morning. Is that correct?"
   },
   {
    "id": "t5",
@@ -69,50 +80,50 @@
     {
      "id": "q2",
      "type": "mc",
-     "q": "BBC “Why does heartbreak hurt so much?”: Which 1950s theory links children's early bonds with their parents to their romantic relationships as adults?",
-     "options": [
-      "Contraction theory",
-      "Attachment theory",
-      "Superstition theory"
-     ],
-     "answer": 1,
-     "explain": "Attachment theory 依恋理论. Georgie guessed it and was right. Heartbreak 心碎; social bonds 亲密的社会关系; longevity 寿命."
-    },
-    {
-     "id": "q3",
-     "type": "mc",
-     "q": "In the BBC episode, “longevity” means…",
-     "options": [
-      "how long you will live",
-      "a previous romantic partner",
-      "a close relationship with family or friends"
-     ],
-     "answer": 0,
-     "explain": "longevity = 寿命、长寿. An ex 前任 is a previous romantic partner. Social bonds 社会纽带 are close relationships."
-    },
-    {
-     "id": "q4",
-     "type": "mc",
-     "q": "Today's Wednesday standup should cover…",
+     "q": "Today's Thursday standup should cover…",
      "options": [
       "yesterday's leftover, today's focus, and any ask",
       "only next year's plans",
-      "a new interview STAR story"
+      "a full list of last quarter's tasks"
      ],
      "answer": 0,
      "explain": "昨天没做完的 / 今天的重点 / 有什么请求。Point → reason → example. Keep it 30–60 sec."
     },
     {
-     "id": "q5",
+     "id": "q3",
      "type": "mc",
-     "q": "“Could someone take the weekly summary off my plate?” is…",
+     "q": "“Could someone take the calendar invites off my plate?” is…",
      "options": [
-      "an offer to write the summary for someone else",
+      "an offer to send the invites for someone else",
       "a polite ask for someone to take a task from your workload",
-      "a request to delete the summary"
+      "a request to cancel the calendar"
      ],
      "answer": 1,
      "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
+    },
+    {
+     "id": "q4",
+     "type": "mc",
+     "q": "“Just to confirm I've got this right: … Is that correct?” is used to…",
+     "options": [
+      "end a meeting early",
+      "disagree with a colleague's idea",
+      "check back that you understood a process correctly"
+     ],
+     "answer": 2,
+     "explain": "复述确认 (en-0191)：先说 Just to confirm I've got this right，再用一句话复述，最后问 Is that correct?"
+    },
+    {
+     "id": "q5",
+     "type": "mc",
+     "q": "“Emerging” means…",
+     "options": [
+      "already finished and filed away",
+      "starting to become visible or better understood",
+      "slightly annoyed by someone's behaviour"
+     ],
+     "answer": 1,
+     "explain": "emerging = 正在显现的、新出现的 (en-0194)。miffed = 有点恼火 (en-0189)."
     }
    ]
   },
@@ -121,7 +132,7 @@
    "type": "speaking",
    "prompt": "Quiz review（测验回顾）, about 1 min. Check any quiz miss, then say the Hard pair once more from memory: emerging, then get something off your plate. Then the recap check-back, cue: confirm. No second flashcards button: these are the same cards.",
    "seconds": 60,
-   "script": "Hard again:\nemerging — coming into view after being hidden, allowing a better understanding or development 正在显现的\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with 把任务交给别人处理\nRecap: Just to confirm I've got this right: [one-line summary of the process]. Is that correct?\nBBC if missed: attachment theory 依恋理论; longevity = how long you will live 寿命"
+   "script": "Hard again:\nemerging — coming into view after being hidden, allowing a better understanding or development 正在显现的\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with 把任务交给别人处理\nRecap: Just to confirm I've got this right: [one-line summary of the process]. Is that correct?"
   }
  ]
 }
