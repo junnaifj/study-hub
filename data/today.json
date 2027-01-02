@@ -1,30 +1,26 @@
 {
  "schema": "studyhub.today.v1",
- "date": "2027-01-01",
- "slot": "morning",
+ "date": "2027-01-02",
+ "slot": "weekend_test",
  "tracks": [
-  "english"
+  "english",
+  "korean",
+  "japanese",
+  "cantonese"
  ],
- "minutes": 20,
+ "minutes": 30,
  "new_cards_limit": 0,
- "note": "Friday A, workplace English（职场英语）, New Year's Day. A shorter version is fine while travelling. 事 si6 ×3. Then BBC 6 Minute English ep-261231 “Why can alcohol make you anxious?” (~6 min; BBC Learning English page, audio and transcript; not used before). Notice hangxiety / rational / out of character. Hard-first recall, no new cards: set 1 = wed16h en-0194 emerging, en-0185 get something off your plate; set 2 = wed09a en-0055, 0057, 0189, 0193; set 3 = wed09b / wed09c en-0059, 0186, 0192, 0060, 0062. Fronts stay prompt-only; say each aloud from memory before flipping, then one from-memory run-through. Recap wed16r en-0191. Output: 30–60 sec Friday wrap — what I finished this week / what's first on Monday, point → reason → example; use en-0185 or en-0191 once. Full script behind Show full script. 5-Q quiz (includes one BBC question), then quiz review. ONE English cards task, no repeat at the end. If the flashcards button is missing, those cards are not due yet: do the from-memory cue list instead. Please rate every card you see, then Copy summary. 元旦快乐，猫头鹰还盯着这些 Hard 卡 🦉",
+ "note": "Saturday weekly test（周六周测）, Hard-first, no new cards. A shorter low-energy version is fine, Hard cards only (~15 min). 事 si6 ×3 → one English cards block → one Korean cards block → one Japanese cards block → one Cantonese cards block → 60-sec workplace line (point → reason → example) → 8-Q mixed quiz → quiz review + Hard cards said aloud. One cards task per language, no duplicate cards task at the end. Recap inside each language block is the Wed 30 / Thu 31 review set. If a cards button is hidden with 0 due, use that language's cue list and say each aloud before checking. Please rate every card, then Copy summary. 周末愉快，猫头鹰看着你 🦉",
  "tasks": [
   {
    "id": "t0",
    "type": "speaking",
-   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, not falling like 時 si4.",
+   "prompt": "Warm-up: say 事 (si6, low flat tone 低平调) three times in a row. Low and flat, not mid like 試 si3, and not falling like 時 si4.",
    "seconds": 30,
    "script": "事 si6 · 事 si6 · 事 si6 (試 si3 is mid; 時 si4 falls; 事 si6 sits low and flat)"
   },
   {
    "id": "t1",
-   "type": "link",
-   "title": "BBC 6 Minute English: “Why can alcohol make you anxious?” (ep-261231, 31 Dec 2026; listen ~6 min on the BBC Learning English page; notice hangxiety / rational / out of character). Quiz in the episode: True or false? Alcohol affects a part of the brain called the prefrontal cortex.",
-   "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261231",
-   "minutes": 6
-  },
-  {
-   "id": "t2",
    "type": "cards",
    "deck": "english",
    "tags": [
@@ -34,93 +30,173 @@
     "wed09c",
     "wed16r"
    ],
-   "title": "English flashcards (Hard first: emerging / get something off your plate, then the older Hard sets; then recap en-0191). Say each answer aloud from memory before flipping."
+   "title": "English flashcards, one block. Hard first: emerging (en-0194), get something off your plate (en-0185). Then derive insights / describe myself / miffed / quantified, compared with / frazzled / correlation, I noticed a clear pattern / took the initiative. Recap from Wed 30 / Thu 31: Just to confirm I've got this right (en-0191). Say each answer aloud before flipping."
+  },
+  {
+   "id": "t2",
+   "type": "speaking",
+   "prompt": "English from-memory cue list（凭记忆）, about 3 min. Read the cue, say the workplace line or word aloud, then open the script. Hard items first. If the English flashcards button was missing, this is your English card review.",
+   "seconds": 180,
+   "script": "Cue → answer:\nemerging → starting to become visible or better understood 正在显现的 (en-0194)\nget something off your plate → pass a task from your workload to someone else 把任务交出去 (en-0185)\nderive insights from street-level imagery → I derive insights from street-level imagery. 从…中得出洞见 (en-0055)\nHow would you describe yourself? → I'd describe myself as detail-oriented and curious. Then one example. (en-0057)\nmiffed → slightly annoyed 有点恼火 (en-0189)\nquantified → measured and given a number 被量化 (en-0193)\ncompared with → Then I mapped where older residents were active compared with MTR stations. (en-0059)\nfrazzled → tired and anxious with too many things at once 又累又烦躁 (en-0186)\ncorrelation → a link between two things 相关关系 (en-0192)\nI noticed a clear pattern → I noticed a clear pattern: most activity happened within two to three MTR stations. (en-0060)\ntook the initiative → I took the initiative to flag this to the team and suggest a narrower buffer. (en-0062)\nRecap, confirm: Just to confirm I've got this right: [one-line summary]. Is that correct? 复述确认 (en-0191)"
   },
   {
    "id": "t3",
-   "type": "speaking",
-   "prompt": "From memory: run through the set again, one beat at a time. Use only the cue below each number; say the answer aloud before checking the script. For the words and phrases (emerging, get something off your plate, miffed, quantified, frazzled, correlation), say the word and its meaning. If the flashcards button above was missing, this is your recall practice today, so rate yourself honestly: Hard if it did not come out from memory.",
-   "seconds": 120,
-   "script": "Cues (say first) → answers\n\nSet 1 (wed16h)\n1. A research word: starting to become visible or better understood. → emerging — coming into view after being hidden, allowing a better understanding or development\n2. Workplace: pass a task from your workload to someone else. → get something off your plate — pass a task or problem from your workload to someone else for them to deal with\n\nSet 2 (wed09a)\n3. Say the formal line: you get findings from street-level imagery. → I derive insights from street-level imagery.\n4. How would you describe yourself? → I'd describe myself as detail-oriented and curious. Then prove it with one example.\n5. Workplace: slightly annoyed by how someone treated you. → miffed — slightly annoyed by someone's behaviour towards you\n6. Workplace / research word: measured and given a number. → quantified — measured and given a number or a value\n\nSet 3 (wed09b / wed09c)\n7. STAR Action, step 2: you compared older residents with MTR stations. → Then I mapped where older residents were active compared with MTR stations.\n8. Workplace: tired and anxious because you have too many things at once. → frazzled — tired, nervous or anxious because you have too many things at the same time\n9. A link or relationship between two things. → correlation — a relationship between two or more things\n10. STAR Action: the insight hook. → I noticed a clear pattern: most activity happened within two to three MTR stations.\n11. STAR Action: you raised it without being asked. → I took the initiative to flag this to the team and suggest a narrower buffer.\n\nRecap (wed16r)\n12. Check-back after you hear a process. Cue: confirm → Just to confirm I've got this right: [one-line summary of the process]. Is that correct?"
+   "type": "cards",
+   "deck": "korean",
+   "tags": [
+    "sat05rk",
+    "sat05k"
+   ],
+   "title": "Korean flashcards, one block. Hard first: 다섯 (ko-0116) and 다섯 개 주세요 (ko-0118), then 영수증 주세요 / 따뜻한 걸로 주세요 / 얼음 / 일곱 (final ㅂ → p). Recap: 여기요 (ko-0122) and 여섯 (ko-0123). Say each aloud before flipping."
   },
   {
    "id": "t4",
    "type": "speaking",
-   "prompt": "Workplace output, 30–60 sec: Friday wrap（周五收尾）. Cover what I finished this week 这周完成了什么 / what's first on Monday 周一先做什么. Point → reason → example. Use en-0185 (get something off your plate) or en-0191 (Just to confirm I've got this right…) once. Say it aloud from memory before opening Show full script. A shorter version is fine while travelling.",
-   "seconds": 60,
-   "script": "Point: Here's my Friday wrap: this week I finished the client checklist and closed the two waiting replies.\nReason: I want Monday to start clean, because the first thing on Monday is the handover note, and I don't want last week's replies still open.\nExample: What's first on Monday: I'll send the handover note by 11:00. One small ask: could someone take the calendar invites off my plate on Monday morning, so I can finish that note? Just to confirm I've got this right: I send the handover note by Monday 11:00, and you check the shared folder after lunch. Is that correct?"
+   "prompt": "Korean from-memory cue list, about 2 min. Look at the Hangul, say the romanisation and meaning aloud, then open the script. Start with 다섯. If the Korean flashcards button was missing, this is your Korean card review.",
+   "seconds": 120,
+   "script": "Cue → answer:\n다섯 → daseot · five 五 (final ㅅ → t)\n다섯 개 주세요 → daseot gae juseyo · five, please 请给我五个\n영수증 주세요 → yeongsujeung juseyo · the receipt, please 请给我收据\n따뜻한 걸로 주세요 → ttatteuthan geollo juseyo · the hot one, please 请来热的\n얼음 → eoreum · ice 冰 (final ㅁ → m)\n일곱 → ilgop · seven 七 (final ㅂ → p)\n여기요 → yeogiyo · excuse me, to call staff 喂，这边\n여섯 → yeoseot · six 六 (final ㅅ → t, same as 다섯)"
   },
   {
    "id": "t5",
-   "type": "quiz",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "mc",
-     "q": "BBC ep-261231: True or false? Alcohol affects a part of the brain called the prefrontal cortex.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "explain": "True. The episode says alcohol affects the prefrontal cortex, the rational thinking part of the brain. Vocab from the episode: hangxiety = feeling anxious the day after drinking; rational = thinking clearly; out of character = not what you would usually do."
-    },
-    {
-     "id": "q2",
-     "type": "mc",
-     "q": "In the BBC episode, “out of character” means…",
-     "options": [
-      "exactly what you usually do",
-      "not what you would usually do",
-      "a feeling of anxiety the day after drinking"
-     ],
-     "answer": 1,
-     "explain": "out of character = 不像平时的自己. hangxiety = 酒后第二天感到焦虑 (informal)."
-    },
-    {
-     "id": "q3",
-     "type": "mc",
-     "q": "“Could someone take the calendar invites off my plate?” is…",
-     "options": [
-      "an offer to send the invites for someone else",
-      "a polite ask for someone to take a task from your workload",
-      "a request to cancel the calendar"
-     ],
-     "answer": 1,
-     "explain": "get something off your plate = 把任务从自己的待办里交给别人处理 (en-0185)."
-    },
-    {
-     "id": "q4",
-     "type": "mc",
-     "q": "“Just to confirm I've got this right: … Is that correct?” is used to…",
-     "options": [
-      "end a meeting early",
-      "disagree with a colleague's idea",
-      "check back that you understood a process correctly"
-     ],
-     "answer": 2,
-     "explain": "复述确认 (en-0191)：先说 Just to confirm I've got this right，再用一句话复述，最后问 Is that correct?"
-    },
-    {
-     "id": "q5",
-     "type": "mc",
-     "q": "“Emerging” means…",
-     "options": [
-      "already finished and filed away",
-      "starting to become visible or better understood",
-      "slightly annoyed by someone's behaviour"
-     ],
-     "answer": 1,
-     "explain": "emerging = 正在显现的、新出现的 (en-0194)。miffed = 有点恼火 (en-0189)."
-    }
-   ]
+   "type": "cards",
+   "deck": "japanese",
+   "tags": [
+    "mon14jb",
+    "mon14j",
+    "recapmon14j"
+   ],
+   "title": "Japanese flashcards, one block. Hard first: ざ za (ja-0100), then ず zu, not zo (ja-0102), then ぎ / げ / ぞ / かぜ. Recap from Thu 31: やま よる かぎ ひがし じ ぜ じかん あじ. Say each aloud before flipping."
   },
   {
    "id": "t6",
    "type": "speaking",
-   "prompt": "Quiz review（测验回顾）, about 1 min. Check any quiz miss, then say the Hard pair once more from memory: emerging, then get something off your plate. Then the recap check-back, cue: confirm. No second flashcards button: these are the same cards. Then Copy summary.",
+   "prompt": "Japanese reading, about 1 min. Read each word aloud, then say its meaning. Keep ず zu apart from ぞ zo, and keep ざ as za. Open the script only after you try. If the Japanese flashcards button was missing, also run the recap words in the script.",
    "seconds": 60,
-   "script": "Hard again:\nemerging — coming into view after being hidden, allowing a better understanding or development 正在显现的\nget something off your plate — pass a task or problem from your workload to someone else for them to deal with 把任务交给别人处理\nRecap: Just to confirm I've got this right: [one-line summary of the process]. Is that correct?\nBBC if you missed it: True — alcohol affects the prefrontal cortex. hangxiety · rational · out of character."
+   "script": "ざ za · ず zu (not zo) · ぞ zo · ぎ gi · げ ge · かぜ kaze wind 风\nRecap: やま yama mountain 山 · よる yoru night 夜 · かぎ kagi key 钥匙 · ひがし higashi east 东 · じ ji · ぜ ze · じかん jikan time 时间 · あじ aji taste 味道"
+  },
+  {
+   "id": "t7",
+   "type": "cards",
+   "deck": "cantonese",
+   "tags": [
+    "sat05y",
+    "sat05ry"
+   ],
+   "title": "Cantonese flashcards, one block. Hard first: 我傳咗俾你啦 (yue-0073) · 可唔可以遲啲再傾？ (yue-0082) · 我開緊會 (yue-0083). Recap from Wed 30: yue-0075–0081, starting with 遲啲再覆你. Say each line aloud before flipping."
+  },
+  {
+   "id": "t8",
+   "type": "speaking",
+   "prompt": "Cantonese contrast + Jyutping, about 1 min. Say both lines and explain the difference: 可唔可以遲啲再傾？ vs 遲啲再覆你。 Then say 我開緊會。 and give its Jyutping from memory. Open the script only after you try. If the Cantonese flashcards button was missing, also say the recap lines in the script.",
+   "seconds": 90,
+   "script": "可唔可以遲啲再傾？ ho2 m4 ho2 ji5 ci4 di1 zoi3 king1 = Can we talk later? (a request to talk later 可不可以晚点再聊？)\n遲啲再覆你。 ci4 di1 zoi3 fuk1 nei5 = I'll get back to you later. (a promise to reply 稍后再回复你。)\nDifference: 傾 king1 = talk/chat, so the first is asking for a later conversation; 覆 fuk1 = reply, so the second promises a reply.\n我開緊會。 ngo5 hoi1 gan2 wui2 = I'm in a meeting. 會 is wui2, which rises, not wui6. 我正在开会。\nHard: 我傳咗俾你啦。 ngo5 cyun4 zo2 bei2 nei5 laa1 = I've sent it over to you. 已经发给你了。\nRecap: 等我睇清楚先。 dang2 ngo5 tai2 cing1 co2 sin1 = Let me check it carefully first.\n可唔可以一齊對吓？ ho2 m4 ho2 ji5 jat1 cai4 deoi3 haa5 = Can we check this together?\n我同你確認吓。 ngo5 tung4 nei5 kok3 jing6 haa5 = I'll confirm with you.\n我今日搞掂佢。 ngo5 gam1 jat6 gaau2 dim6 keoi5 = I'll get it done today.\n有咩問題隨時搵我。 jau5 me1 man6 tai4 ceoi4 si4 wan2 ngo5 = Find me anytime if there is any problem.\n你收到未呀？ nei5 sau1 dou2 mei6 aa3 = Have you received it yet?"
+  },
+  {
+   "id": "t9",
+   "type": "speaking",
+   "prompt": "60 seconds, workplace English. You're back after the New Year break. Say what is first on your list, and name one emerging issue. Point → reason → example（先说重点，再说原因，最后举例子）. Use get something off your plate or Just to confirm I've got this right once. Say it aloud before opening the script. A shorter version is fine.",
+   "seconds": 60,
+   "script": "Point: The first thing on my list is the Monday handover note, and there's an emerging gap in the shared folder.\nReason: Two files are still missing, compared with last week's checklist, so the note would be incomplete if I start from memory.\nExample: I noticed a clear pattern: the missing files were the same two replies, so I took the initiative to ask for one shared list. Could someone get the calendar invites off my plate this morning, so I can finish the note? Just to confirm I've got this right: one shared list, then the handover note. Is that correct?"
+  },
+  {
+   "id": "t10",
+   "type": "quiz",
+   "title": "Saturday weekly test · 8-question mixed quiz",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "tone",
+     "q": "Tone number for 事 in 有咩事呀？",
+     "answer": 6,
+     "explain": "事 si6, low flat 低平调. Not 試 si3 (mid) and not 時 si4 (falling)."
+    },
+    {
+     "id": "q2",
+     "type": "mc",
+     "q": "“Get something off your plate” means…",
+     "options": [
+      "finish a meal before a meeting",
+      "pass a task from your workload to someone else",
+      "check back that you understood a process"
+     ],
+     "answer": 1,
+     "explain": "get something off your plate = pass a task or problem from your workload to someone else (en-0185) 把任务交出去. The check-back line is Just to confirm I've got this right (en-0191)."
+    },
+    {
+     "id": "q3",
+     "type": "mc",
+     "q": "“Frazzled” means…",
+     "options": [
+      "slightly annoyed by someone's behaviour",
+      "measured and given a number",
+      "tired and anxious because you have too many things at once"
+     ],
+     "answer": 2,
+     "explain": "frazzled = tired, nervous or anxious because you have too many things at the same time (en-0186) 又累又烦躁. miffed = slightly annoyed (en-0189); quantified = measured and given a number (en-0193)."
+    },
+    {
+     "id": "q4",
+     "type": "typed",
+     "q": "Jyutping for 我開緊會。(spaces between syllables)",
+     "answer": [
+      "ngo5 hoi1 gan2 wui2",
+      "ngo5hoi1gan2wui2"
+     ],
+     "explain": "我 ngo5 開 hoi1 緊 gan2 會 wui2. 會 is wui2, which rises, not wui6. 我正在开会。"
+    },
+    {
+     "id": "q5",
+     "type": "mc",
+     "q": "遲啲再覆你。 means…",
+     "options": [
+      "Can we talk later? (a request to talk later)",
+      "I'll get back to you later. (a promise to reply)",
+      "I've sent it over to you."
+     ],
+     "answer": 1,
+     "explain": "遲啲再覆你 = I'll get back to you later (覆 fuk1 = reply, yue-0075). 可唔可以遲啲再傾？ = Can we talk later? (傾 king1 = talk, yue-0082)."
+    },
+    {
+     "id": "q6",
+     "type": "typed",
+     "q": "Romanise ず. Write zu or zo.",
+     "answer": [
+      "zu"
+     ],
+     "explain": "ず zu (す + two dots), not zo. ぞ zo is the other one. Keep ざ as za."
+    },
+    {
+     "id": "q7",
+     "type": "mc",
+     "q": "The final sound of 일곱 is…",
+     "options": [
+      "t",
+      "m",
+      "p"
+     ],
+     "answer": 2,
+     "explain": "ㅂ at the bottom of a block sounds like p: 일곱 = ilgop 七. 다섯 ends in t; 얼음 ends in m."
+    },
+    {
+     "id": "q8",
+     "type": "mc",
+     "q": "여섯 means…",
+     "options": [
+      "five",
+      "six",
+      "seven"
+     ],
+     "answer": 1,
+     "explain": "여섯 yeoseot = six 六. 다섯 = five; 일곱 = seven. 여섯 ends in t, same as 다섯."
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "type": "speaking",
+   "prompt": "Finish: quiz review + Hard cards, about 2 min. Say any quiz item you missed once more, then say the Hard set aloud from memory: emerging, get something off your plate, 다섯 / 다섯 개 주세요, ざ / ず, and 我開緊會. This is spoken recall, not a second flashcards button. Open the script only after you try. Then Copy summary.",
+   "seconds": 120,
+   "script": "Hard set, say aloud:\nemerging = starting to become visible or better understood 正在显现的\nget something off your plate = pass a task from your workload to someone else\n다섯 daseot = five 五 · 다섯 개 주세요 daseot gae juseyo = five, please\nざ za · ず zu (not zo)\n我開緊會。 ngo5 hoi1 gan2 wui2 = I'm in a meeting. 會 is wui2, not wui6.\nAlso keep: Just to confirm I've got this right… · 可唔可以遲啲再傾？ vs 遲啲再覆你 · 일곱 ilgop (final p) · 여섯 yeoseot = six"
   }
  ]
 }
